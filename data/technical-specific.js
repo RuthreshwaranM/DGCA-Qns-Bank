@@ -6501,3 +6501,612 @@ d. The G1000 MFD remains powered while the PFD shuts off
 Explanation: Per the PA-28-181 Supplement, if both Main Battery and Alternator fail, A-FADEC runs for up to 30 minutes on the dedicated FADEC backup battery while the Emergency Battery powers essential flight instruments (PFD/G5/COM1/NAV1) for 30 minutes.
 
 `);
+registerChapterText("technical-specific", "G1000-IMP-1", "G1000 Important Qns Expected – Part 1: System Architecture, LRUs & Reversionary Mode", `
+1. Which Line Replaceable Unit (LRU) is configured as the Primary Flight Display (PFD) in the G1000 NXi system?
+a. GDU 1054
+*b. GDU 1050
+c. GIA 63W
+d. GSU 75
+Explanation: The GDU 1050 is configured as the Primary Flight Display (PFD), while the GDU 1054 is configured as the Multi-Function Display (MFD).
+
+2. Which Line Replaceable Unit (LRU) is configured as the Multi-Function Display (MFD) in the G1000 NXi system?
+a. GDU 1050
+*b. GDU 1054
+c. GMA 1347
+d. GEA 71
+Explanation: The GDU 1054 serves as the Multi-Function Display (MFD) and communicates with the PFD and #2 GIA 63W via High-Speed Data Bus (HSDB) Ethernet.
+
+3. In the G1000 NXi system, how do the #1 and #2 GIA 63W Integrated Avionics Units communicate with each other?
+a. Through a high-speed Ethernet cross-link
+b. Via a dedicated ARINC 429 bus
+*c. They are not paired together and do not communicate with each other directly
+d. Through the GMA 1347 audio panel
+Explanation: Each GIA 63W pairs with its respective display via HSDB Ethernet; the two GIA 63Ws are not paired together and do not communicate directly with each other.
+
+4. Which unit measures the local magnetic field, and from where does it receive its electrical power?
+a. GSU 75; powered by the main battery bus
+*b. GMU 44; powered directly by the GRS/AHRS unit
+c. GEA 71; powered by the essential bus
+d. GIA 63W; powered by the avionics bus
+Explanation: The GMU 44 magnetometer measures the local magnetic field, receives power directly from the GRS/AHRS unit, and communicates via RS-485.
+
+5. Which LRU receives and processes engine and airframe sensor signals for the Engine Indication System (EIS)?
+a. GSU 75
+*b. GEA 71
+c. GMU 44
+d. GTX 345R
+Explanation: The GEA 71 receives and processes signals from engine and airframe sensors and communicates with both GIA 63Ws over an RS-485 digital interface.
+
+6. Within how much time after system power-up should all system annunciations and initialization messages normally clear?
+a. 15 seconds
+b. 30 seconds
+*c. 1 minute
+d. 5 minutes
+Explanation: Upon power-up, test annunciations appear while ADAHRS/AHRS initializes ('ADAHRS/DG ALIGN: Remain Stationary'), and all system annunciations normally clear within 1 minute.
+
+7. What must the pilot do on the MFD Power-up Page after reviewing database currency and effective dates?
+a. Press the CLR key
+*b. Press the ENT key to acknowledge and continue
+c. Press the FMS knob once
+d. Press the Alerts softkey
+Explanation: Reviewing database effective dates and cycles on the MFD Power-up Page is followed by pressing ENT to acknowledge the information and display the Navigation Map Page.
+
+8. If the PFD fails and the system is operating in Reversionary Mode on the MFD, which radios are flagged with a red 'X' as invalid?
+a. NAV2 and COM2
+*b. NAV1 and COM1
+c. Both NAV1/2 and COM1/2
+d. Transponder and DME
+Explanation: Losing the PFD cuts off the #1 GIA 63W–PFD Ethernet path, flagging NAV1 and COM1 invalid on the remaining display while automatically reverting sensor paths.
+
+9. When the MFD fails and the PFD enters Reversionary Mode, which radios are flagged as invalid (red 'X')?
+a. NAV1 and COM1
+*b. NAV2 and COM2
+c. Both COM1 and COM2
+d. GPS1 and GPS2
+Explanation: When the MFD fails, the #2 GIA 63W–MFD Ethernet interface is severed, causing NAV2 and COM2 to be flagged invalid on the PFD.
+
+10. How can Reversionary Mode be manually selected and deselected on the GMA 1347 audio panel?
+a. By pressing and holding the CLR key for 2 seconds
+*b. By pressing the red DISPLAY BACKUP button (press again to deactivate)
+c. By turning the FMS knob to AUX – System Status
+d. By pressing the XPDR Ident softkey
+Explanation: Pressing the red DISPLAY BACKUP button manually activates Reversionary Mode across remaining displays; pressing it again deactivates it.
+
+11. In normal operating mode, from which display can display and key backlighting be adjusted via the PFD Setup Menu?
+a. Either PFD or MFD
+b. MFD only
+*c. PFD only
+d. GMA 1347 audio panel only
+Explanation: In normal operating mode, backlighting adjustments via the PFD Setup Menu are made from the PFD; in Reversionary Mode, they can be made from the remaining display.
+
+12. After how many seconds of inactivity do G1000 softkey sub-levels automatically revert to the previous softkey level?
+a. 15 seconds
+b. 30 seconds
+*c. 45 seconds
+d. 60 seconds
+Explanation: Softkey sub-levels automatically revert to the previous level after 45 seconds of inactivity.
+
+13. Which softkey remains visible across all PFD softkey levels and turns black-on-white when unacknowledged alerts remain?
+a. CDI
+b. OBS
+*c. Alerts
+d. Map/HSI
+Explanation: The Alerts softkey remains visible on all PFD softkey levels and turns black-on-white when messages remain after acknowledgement.
+
+14. On the Aux – System Status Page, how are active LRUs and failed LRUs indicated?
+a. Green circles and yellow triangles
+*b. Green check marks and red or amber 'X's
+c. Cyan 'OK' and red 'FAIL' text
+d. Solid boxes and hollow boxes
+Explanation: Active LRUs are indicated by green check marks, while failed LRUs are indicated by red or amber 'X's.
+
+15. What is the mandatory precaution before inserting or removing an SD card from the GDU 1050/1054 bezel slots?
+a. Select Reversionary Mode first
+*b. Ensure the G1000 system is powered off before inserting the SD card
+c. Pull the #1 GIA 63W circuit breaker
+d. Press ENT while inserting the card
+Explanation: The G1000 NXi Pilot's Guide specifically notes to ensure the system is powered off before inserting an SD card into the top-right bezel slots.
+
+16. Approximately how often is the International Geomagnetic Reference Field (IGRF) Magnetic Field Variation Database updated?
+a. Every 28 days
+b. Every 1 year
+*c. Approximately every 5 years
+d. Every 10 years
+Explanation: The Magnetic Field Variation Database derived from IGRF is updated approximately every 5 years, and the system prompts on startup when an update is available.
+
+17. When an LRU or sensor input fails in the G1000 NXi, what is the standard visual failure flag shown across its associated PFD/MFD window?
+a. A flashing cyan border
+*b. A large red 'X' across the window
+c. A solid amber bar
+d. Dashed green lines
+Explanation: When an LRU or sensor fails, a large red 'X' is displayed across the corresponding window (attitude, airspeed, altitude, VSI, heading, OAT, XPDR, or EIS field).
+
+18. Which LRU interfaces with the pitot-static system and OAT probe to supply airspeed, pressure altitude, vertical speed, and OAT?
+a. GMU 44
+*b. GSU 75 (or GDC 72/74A Air Data Computer)
+c. GEA 71
+d. GMA 1347
+Explanation: The GSU 75 ADAHRS (or optional GDC 72/74A ADC) processes pitot/static pressure and OAT probe data to provide airspeed, altitude, VSI, and OAT.
+
+19. Where on the PFD screen is System Time (e.g., UTC) displayed?
+a. Upper-left corner above NAV1
+b. Upper-right corner above COM1
+*c. Lower-right corner (adjacent to TMR and the Transponder Data Box)
+d. Lower-left corner below OAT
+Explanation: System Time (Local 12-hr, Local 24-hr, or UTC) is displayed in the lower-right corner of the PFD next to TMR and XPDR.
+
+20. What happens when you press and hold the CLR (DFLT MAP) key for 2 seconds on the MFD?
+a. Deletes the active flight plan
+*b. Quickly returns the MFD to the Navigation Map Page
+c. Resets all system defaults
+d. Acknowledges all CAS warnings
+Explanation: Pressing and holding the CLR key for 2 seconds on the MFD immediately displays the Navigation Map Page.
+
+`);
+
+registerChapterText("technical-specific", "G1000-IMP-2", "G1000 Important Qns Expected – Part 2: AHRS Degradation, GPS Integrity & RAIM", `
+1. If the magnetometer (GMU 44) input fails while airborne, what happens to attitude and heading on the PFD?
+a. Both attitude and heading become invalid with red 'X's
+*b. Pitch and roll attitude remain valid, while heading becomes invalid (red 'X')
+c. Heading remains valid from GPS, while attitude becomes invalid
+d. The PFD automatically shuts down
+Explanation: In No-Magnetometer mode, pitch and roll attitude remain valid using GPS/air data aiding, while heading becomes invalid (red 'X') in flight.
+
+2. If ADAHRS/AHRS is already operating in reversionary No-GPS mode and air data input also fails, what is the result?
+a. Attitude remains valid using magnetometer alone
+b. Heading remains valid using vertical speed
+*c. Both attitude and heading become invalid (indicated by red 'X' flags)
+d. The system automatically restores GPS lock
+Explanation: Losing air data while in No-GPS mode leaves the AHRS without required external aiding, causing both attitude and heading to become invalid (red 'X').
+
+3. If air data input fails while the ADAHRS/AHRS is operating in normal mode (with valid GPS and magnetometer), what happens to attitude and heading?
+a. Attitude and heading immediately fail
+*b. Normal attitude and heading outputs remain unaffected because GPS and magnetometer aiding are still available
+c. Heading freezes at magnetic north
+d. The PFD enters Dead Reckoning mode
+Explanation: Failure of air data input has no effect on ADAHRS/AHRS attitude and heading output while operating in normal mode with valid GPS and magnetometer data.
+
+4. If a single GPS receiver fails in flight, how does the GSU 75 ADAHRS respond?
+a. Attitude and heading fail with red 'X's
+*b. It seamlessly transitions to the second GPS receiver and posts an advisory alert message
+c. The pilot must manually select GPS2 on the PFD
+d. It enters coast-on-gyros mode
+Explanation: The system has dual GPS receivers; if one fails, ADAHRS seamlessly transitions to the other GPS receiver and notifies the pilot via an alert message.
+
+5. What does an amber 'DR' (Dead Reckoning) annunciation at the lower-left of the HSI aircraft symbol indicate?
+a. The aircraft is flying a published holding pattern
+*b. The system is using projected position rather than a valid GPS fix to compute navigation and sequence waypoints
+c. Magnetic variation database is expired
+d. The transponder is in Standby
+Explanation: In Dead Reckoning (DR) mode, projected position is used instead of GPS; the GPS CDI is removed, and projected readouts turn amber.
+
+6. When the G1000 enters GPS Dead Reckoning (DR) mode, which PFD navigation readouts change color to amber?
+a. Airspeed, Altitude, and Vertical Speed
+*b. Current Track bug, Wind Data, Ground Speed (GS), Bearing distances, GPS bearing pointers, and Desired Track (DTK)
+c. COM1 and NAV1 active frequencies
+d. OAT and Barometric pressure
+Explanation: In DR mode, the GPS CDI is removed and projected navigation parameters (Track bug, Wind, GS, Bearing distances/pointers, and DTK) turn amber.
+
+7. When GPS integrity is restored after a 'GPS LOI' (Loss of Integrity) condition, how long is 'GPS INTEG OK' displayed to the right of the HSI?
+a. 2 seconds
+*b. 5 seconds
+c. 18 seconds
+d. Until acknowledged via ENT
+Explanation: 'GPS INTEG OK' is displayed to the right of the HSI for 5 seconds when GPS integrity returns within normal limits.
+
+8. What are the RAIM protection limits for Oceanic/Enroute, Terminal, and Non-Precision Approaches respectively?
+a. 5.0 NM, 2.0 NM, and 1.0 NM
+*b. 2.0 NM, 1.0 NM, and 0.3 NM
+c. 1.0 NM, 0.5 NM, and 0.1 NM
+d. 3.0 NM, 1.5 NM, and 0.5 NM
+Explanation: RAIM protection limits are 2.0 NM for oceanic/enroute, 1.0 NM for terminal, and 0.3 NM for non-precision approaches.
+
+9. When RAIM is predicted to be unavailable from the Final Approach Fix (FAF) to the Missed Approach Point (MAP), what action is required?
+a. Continue the approach using Dead Reckoning
+*b. Execute the missed approach procedure
+c. Disable SBAS on the GPS Status Page
+d. Switch CDI to OBS mode
+Explanation: If RAIM is unavailable for the final approach segment, the approach does not become active; if lost when crossing the FAF, a missed approach must be executed.
+
+10. On the Aux – GPS Status Page, what does a hollow satellite signal strength bar indicate, and how long must data be collected before use?
+a. Satellite excluded; 10 seconds
+*b. Receiver found the satellite and is collecting its 30-second orbital data transmission
+c. Differential SBAS active; 5 seconds
+d. Weak signal below horizon; 60 seconds
+Explanation: A hollow bar indicates the receiver has acquired the satellite and is collecting its 30-second data transmission before turning light cyan (usable) or green (in use).
+
+11. On the Aux – GPS Status Page, what does a checkered satellite signal strength bar signify?
+a. SBAS differential correction active
+*b. Receiver has excluded the satellite via Fault Detection and Exclusion (FDE)
+c. Satellite is directly overhead
+d. WAAS/EGNOS is turned off
+Explanation: A checkered bar shows the GPS receiver has excluded that satellite using Fault Detection and Exclusion (FDE).
+
+12. What does the letter 'D' inside a green satellite signal strength bar on the GPS Status Page mean?
+a. Degraded signal
+*b. The satellite is being used as part of differential (SBAS) computations
+c. Data collection incomplete
+d. Doppler shift error
+Explanation: A 'D' indicates that the satellite is actively being used in differential SBAS computations (3D DIFF NAV).
+
+13. If hangar GPS repeater interference causes intermittent loss of attitude and heading on the ground, what distance does Garmin recommend moving the aircraft?
+a. More than 25 yards away
+b. More than 50 yards away
+*c. More than 100 yards away from the source of interference
+d. At least 500 yards away
+Explanation: Moving the aircraft more than 100 yards away from hangar GPS repeaters alleviates ground attitude/heading interference.
+
+14. What operational warning does Garmin issue regarding any waypoint identified as 'NON WGS84 WPT'?
+a. Verify elevation before landing
+*b. Do NOT use GPS to navigate to any active waypoint identified as 'NON WGS84 WPT'
+c. Use only in VFR conditions
+d. Switch HSI to True North
+Explanation: Garmin warns never to use GPS to navigate to a 'NON WGS84 WPT' because its coordinates come from an unknown map datum and may be positioned in error.
+
+15. What does Estimated Position Uncertainty (EPU) on the GPS Status Page represent?
+a. Maximum satellite clock error
+*b. The radius of a circle centered on estimated horizontal position within which actual position has a 95% probability of lying
+c. Vertical terrain clearance buffer
+d. Distance to the nearest RAIM hole
+Explanation: EPU is a statistical error indicator representing the radius of a circle around the estimated horizontal position that contains the true position with 95% probability.
+
+`);
+
+registerChapterText("technical-specific", "G1000-IMP-3", "G1000 Important Qns Expected – Part 3: Flight Instruments, CDI Scaling & Alerts", `
+1. What do the magenta Airspeed Trend Vector and magenta Altitude Trend Vector on the PFD represent?
+a. Wind-corrected speed and terrain clearance
+*b. Predicted airspeed and predicted barometric altitude in 6 seconds at the current rate
+c. Maximum structural limits (Vno and service ceiling)
+d. Target approach speed and MDA
+Explanation: Both magenta trend vectors show the airspeed or barometric altitude predicted in 6 seconds based on the current rate of change.
+
+2. What happens to the indicated airspeed pointer box when the aircraft reaches or exceeds Never Exceed Speed (Vne)?
+a. It flashes amber for 5 seconds
+*b. The pointer changes from black to red (with red/white barber pole above Vne)
+c. The airspeed tape disappears
+d. A voice alert announces 'Overspeed'
+Explanation: The indicated airspeed pointer remains black until reaching Vne, when it turns red (and turns amber if the 6-second trend vector crosses Vne).
+
+3. When indicated airspeed is below 20 knots, how are enabled Vspeed Reference Bugs (GLIDE, Vr, Vx, Vy) displayed on the PFD?
+a. They remain hidden until rotation speed
+*b. They appear in a list at the bottom of the airspeed tape ordered from highest to lowest
+c. They flash cyan on the HSI
+d. They appear only on the MFD
+Explanation: Below 20 KIAS, enabled Vspeed Reference Bugs and their numeric values are listed at the bottom of the airspeed tape from highest to lowest.
+
+4. Why does Garmin issue a WARNING against using a QFE altimeter setting with the G1000 NXi?
+a. The baro knob cannot dial below 29.00 in Hg
+*b. System functions will not operate properly with QFE; use only QNH or standard pressure (29.92 in Hg / 1013 hPa)
+c. QFE causes ADAHRS to enter Dead Reckoning mode
+d. QFE disables the altitude alerter
+Explanation: System functions rely on height above mean sea level (QNH) or standard pressure; using QFE causes improper system operation.
+
+5. Why does Garmin warn pilots not to use geometric (GPS) altitude for compliance with ATC altitude clearances?
+a. GPS altitude is always 500 feet higher than pressure altitude
+*b. The primary barometric altimeter must be used for compliance with all ATC altitude regulations, requirements, and clearances
+c. Geometric altitude is only displayed in meters
+d. GPS altitude stops updating above 10,000 feet
+Explanation: ATC separation and clearances are based on barometric pressure altitude; geometric altitude must never be used for ATC altitude compliance.
+
+6. What visual and aural alerts occur when approaching and capturing a Selected Altitude on the PFD?
+a. Tone at 1000 ft; red box at 200 ft
+*b. Within 1000 ft: black-on-cyan flashing 5 sec (no tone); within 200 ft: aural tone + cyan-on-black flashing 5 sec; ±200 ft deviation after capture: aural tone + amber-on-black flashing 5 sec
+c. Voice callout 'Altitude' at 500 ft
+d. Single chime only at capture
+Explanation: Altitude alerting flashes black-on-cyan at 1000 ft, chimes + flashes cyan-on-black within 200 ft, and chimes + flashes amber-on-black if deviating ±200 ft after capture.
+
+7. When approaching a set Barometric Minimum Descent Altitude / Decision Height (BARO MIN), what color progression occurs?
+a. White at 2500 ft -> Cyan at 100 ft -> Red at MDA/DH
+*b. Cyan within 2500 ft -> White within 100 ft -> Amber at MDA/DH (with 'Minimums, Minimums' voice alert)
+c. Green within 1000 ft -> Amber within 200 ft -> Red at MDA/DH
+d. Flashing cyan at 500 ft -> Solid white at MDA/DH
+Explanation: BARO MIN is cyan within 2500 ft, white within 100 ft, and turns amber at MDA/DH accompanied by the 'Minimums, Minimums' voice alert.
+
+8. When flying an active GPS SBAS approach with vertical guidance and the FAF as the active waypoint, when does a black-on-amber 'LOW ALT' annunciation appear?
+a. Whenever altitude is below 1000 ft AGL
+*b. When current altitude is at least 164 feet below the prescribed FAF altitude
+c. Whenever descent rate exceeds 1000 fpm
+d. When baro is set to 29.92 in Hg
+Explanation: 'LOW ALT' appears to the right of the roll scale when the FAF is active on an SBAS vertical approach and altitude is at least 164 ft below the prescribed FAF altitude.
+
+9. On an ILS approach, what appears to the left of the altimeter if a localizer frequency is tuned without a glideslope signal?
+a. A hollow gray diamond
+b. A red 'X' over the altimeter
+*c. 'NO GS' in place of the glideslope diamond
+d. A flashing amber 'LOC ONLY' box
+Explanation: When a localizer is tuned and no glideslope is received, 'NO GS' is displayed in place of the green glideslope diamond.
+
+10. On an SBAS GPS vertical approach, how does the Glidepath Indicator transition from preview to active?
+a. Cyan diamond to green diamond
+*b. Hollow gray diamond (preview inbound to FAF) to solid magenta diamond (active once FAF is active waypoint)
+c. Flashing white diamond to solid cyan diamond
+d. Magenta chevron to green chevron
+Explanation: A hollow gray diamond previews the glidepath inbound to the FAF and becomes a solid magenta diamond once the FAF is the active waypoint.
+
+11. What are the standard CDI needle/pointer colors and line styles for GPS, VOR1/LOC1, and VOR2/LOC2?
+a. All are green single-line arrows
+*b. GPS = magenta single-line; VOR1/LOC1 = green single-line; VOR2/LOC2 = green double-line
+c. GPS = cyan; VOR1 = green; VOR2 = amber
+d. GPS = green; VOR1 = magenta single-line; VOR2 = magenta double-line
+Explanation: GPS uses a magenta single-line arrow, VOR1/LOC1 uses a green single-line arrow, and VOR2/LOC2 uses a green double-line arrow.
+
+12. On the PFD HSI, what color are the Bearing 1 and Bearing 2 pointers (RMI-style bearing needles)?
+a. Magenta
+b. Green
+*c. Cyan (BRG1 single-line, BRG2 double-line)
+d. Amber
+Explanation: Bearing pointers on the HSI are cyan (single-line for BRG1, double-line for BRG2), separated from the CDI by a white ring.
+
+13. What happens to the Bearing pointer on the HSI if the selected NAV radio is tuned to an ILS localizer frequency?
+a. It points to the runway threshold
+*b. The bearing source and bearing pointer are removed from the HSI
+c. It turns magenta
+d. It flashes amber
+Explanation: When a NAV radio is tuned to an ILS frequency, the bearing pointer and source are removed from the HSI.
+
+14. What are the default automatic GPS CDI full-scale deflections for Departure (DPRT), Terminal (TERM), Enroute (ENR), and Missed Approach (MAPR)?
+a. 1.0 NM, 2.0 NM, 5.0 NM, 1.0 NM
+*b. 0.3 NM, 1.0 NM, 2.0 NM, 0.3 NM
+c. 0.5 NM, 1.0 NM, 2.0 NM, 0.5 NM
+d. 0.3 NM, 0.5 NM, 1.0 NM, 0.3 NM
+Explanation: Automatic GPS CDI scaling is 0.3 NM in Departure and Missed Approach, 1.0 NM in Terminal, and 2.0 NM in Enroute/Oceanic.
+
+15. Which five conditions must be met for the G1000 NXi to automatically switch the CDI from GPS to LOC on a loaded ILS/LOC approach?
+a. Only tuning the ILS frequency is needed
+*b. ILS/LOC approach loaded, FAF is active leg, < 15 NM from FAF, moving toward FAF, valid LOC tuned, and GPS CDI < 1.2x full-scale deflection
+c. Pressing APR on the autopilot
+d. Descending below 3000 ft MSL
+Explanation: Auto-switch from GPS to LOC requires the approach loaded, FAF active leg within 15 NM, heading toward FAF, valid LOC tuned, and GPS CDI < 1.2x full-scale deflection.
+
+16. What happens when OBS Mode is enabled on the PFD while navigating a GPS flight plan?
+a. Waypoints sequence automatically at double speed
+*b. Automatic waypoint sequencing is suspended and Vertical Navigation (VNV) is inhibited
+c. The CDI switches from GPS to VOR1
+d. The flight plan is erased
+Explanation: Enabling OBS Mode suspends automatic waypoint sequencing (holding the active waypoint as reference) and inhibits VNV.
+
+17. When crossing the Missed Approach Point (MAP), what appears on the HSI and what happens to the OBS softkey?
+a. 'MAPR' appears and OBS is disabled
+*b. 'SUSP' appears on the HSI and the OBS softkey changes to 'SUSP' with a green annunciator
+c. 'GO AROUND' flashes in red
+d. CDI switches to NAV1
+Explanation: Crossing the MAP suspends automatic waypoint sequencing, displaying 'SUSP' on the HSI and changing the OBS softkey to 'SUSP' (green annunciator).
+
+18. What turn rate is indicated when the magenta Turn Rate Trend Vector stops at the standard turn rate tick mark above the HSI?
+a. 1.5°/sec (9° in 6 sec)
+*b. 3°/sec (18° predicted heading change in 6 sec)
+c. 4°/sec (24° in 6 sec)
+d. 6°/sec (36° in 6 sec)
+Explanation: A standard-rate turn (3°/sec) aligns the 6-second Turn Rate Trend Vector with the standard turn rate tick mark (18° change in 6 sec).
+
+19. What colors are the Outer (O), Middle (M), and Inner (I) Marker Beacon annunciations to the left of the altimeter?
+a. O = Amber, M = Cyan, I = Green
+*b. O = Cyan, M = Amber, I = White
+c. O = Blue, M = White, I = Amber
+d. O = Green, M = Amber, I = Red
+Explanation: Outer marker (O) is cyan, middle marker (M) is amber, and inner marker (I) is white; visual marker flags cannot be turned off.
+
+20. During an unusual attitude, at what pitch angles do red extreme-pitch chevrons appear, and beyond what pitch/bank limits does the PFD declutter non-essential items?
+a. Chevrons at +30°/-20°; declutter beyond +50°/-30° or 60° bank
+*b. Chevrons at +50°/-30°; declutter beyond +30°/-20° pitch or 65° bank
+c. Chevrons at +40°/-30°; declutter beyond +20°/-20° pitch or 45° bank
+d. Chevrons at +60°/-40°; declutter beyond +45°/-30° pitch or 75° bank
+Explanation: Red extreme-pitch chevrons appear at +50° nose up and -30° nose down; PFD declutter occurs beyond +30°/-20° pitch or 65° bank.
+
+`);
+
+registerChapterText("technical-specific", "G1000-IMP-4", "G1000 Important Qns Expected – Part 4: CNS, Audio Panel (GMA 1347) & Transponder", `
+1. Where on the PFD and MFD screens are NAV and COM frequency boxes located?
+a. COM in upper-left; NAV in upper-right
+*b. NAV in upper-left; COM in upper-right
+c. Both in lower-left corner
+d. Both in center status bar
+Explanation: NAV1/NAV2 frequency boxes are located in the upper-left corner, and COM1/COM2 frequency boxes are in the upper-right corner.
+
+2. How can a pilot quickly tune the emergency frequency 121.500 MHz directly into the active COM field?
+a. Press the XPDR VFR softkey
+*b. Press and hold the COM Frequency Transfer Key for 2 seconds
+c. Press the NAV knob twice
+d. Select COM 1/2 on the audio panel
+Explanation: Pressing and holding the COM Frequency Transfer Key for 2 seconds automatically loads 121.500 MHz into the active COM frequency field.
+
+3. What color indicates the active COM transceiver selected for transmission and the active NAV radio selected for CDI navigation?
+a. Cyan
+*b. Green
+c. Magenta
+d. Amber
+Explanation: The active selected COM and NAV frequencies are displayed in green, while the standby tuning box is outlined in cyan.
+
+4. What channel spacing modes are supported by the G1000 NXi VHF COM radios?
+a. 25 kHz and 50 kHz
+*b. 25 kHz (760 channels) and 8.33 kHz (3040 channels)
+c. 12.5 kHz and 25 kHz
+d. 8.33 kHz only
+Explanation: COM transceivers support 25-kHz spacing (118.000–136.975 MHz) and 8.33-kHz spacing (118.000–136.990 MHz), set on Aux – System Setup 1.
+
+5. If a Push-To-Talk (PTT) key becomes stuck, after how many seconds does the COM transmitter automatically stop transmitting?
+a. 15 seconds
+b. 20 seconds
+*c. 35 seconds
+d. 60 seconds
+Explanation: A stuck PTT cuts off the COM transmitter after 35 seconds of continuous transmission, flashes the COM MIC annunciator, and posts an alert.
+
+6. If the GMA 1347 audio panel fails, how does Audio Panel Fail-Safe Operation route communications?
+a. Routes all audio to the cabin speaker
+*b. Connects the pilot's headset and microphone directly to COM1 (cabin speaker is inoperative)
+c. Routes audio to COM2
+d. Enables copilot intercom only
+Explanation: In Fail-Safe mode, the pilot's headset and mic connect directly to COM1, while cabin speaker audio is unavailable.
+
+7. What happens if a monaural headset is plugged into one of the aircraft's stereo headset jacks?
+a. It damages the GMA 1347 amplifier
+*b. It shorts the right channel to ground, causing stereo headset users to hear audio in the left ear only
+c. It activates Pilot Isolation
+d. It mutes marker beacons
+Explanation: A monaural plug shorts the right stereo channel to ground without damaging the unit, restricting audio to the left ear only.
+
+8. How much COM audio does the GMA 1347 digital clearance recorder store, and how do you play back previous blocks?
+a. 60 seconds; hold PLAY 3 sec
+*b. Up to 2.5 minutes; press PLAY once for latest block, or press twice within 0.5 seconds while playing to step back
+c. 5 minutes; turn PILOT/PASS knob
+d. 90 seconds; press MKR/MUTE twice
+Explanation: The clearance recorder stores up to 2.5 minutes in memory blocks; pressing PLAY plays the latest block and double-pressing within 0.5 sec steps backward.
+
+9. In the Mode S transponder, which digits are valid for entering a 4-digit squawk code?
+a. 0 through 9
+*b. 0 through 7 only
+c. 1 through 8 only
+d. 0 through 7 plus A–F
+Explanation: Transponder squawk codes use octal digits 0 through 7 only (digits 8 and 9 are not available).
+
+10. How long does the transponder IDENT (SPI) pulse remain active, and in which mode is it inhibited?
+a. 10 seconds; inhibited in ON mode
+*b. 18 seconds; inhibited in Standby (STBY) mode
+c. 30 seconds; inhibited on ground
+d. 15 seconds; inhibited on 1200
+Explanation: Pressing IDENT transmits the SPI pulse for 18 seconds ('IDNT' in green) and is inoperative in Standby mode.
+
+11. How does the Transponder Data Box display ALT mode on the ground versus when airborne?
+a. Green ALT on ground; white ALT in air
+*b. White ALT on ground (Mode C altitude reporting inhibited); Green ALT in air (Mode C altitude reporting active)
+c. Amber ALT on ground; cyan ALT in air
+d. Flashing ALT on ground; steady ALT in air
+Explanation: On the ground, ALT mode is white (Mode C replies inhibited); once airborne, it automatically changes to green ALT with full Mode C altitude reporting.
+
+12. What does a white 'R' appearing momentarily in the Transponder Data Box signify?
+a. Receiver fault
+*b. The transponder is replying to an interrogation
+c. RAIM active
+d. Reversionary mode
+Explanation: A white 'R' indicates the transponder is actively replying to ground or airborne interrogations.
+
+13. In DME Tuning, what does selecting 'HOLD' mode accomplish?
+a. Pauses DME distance for 60 seconds
+*b. Keeps the DME paired with the last selected VHF NAV frequency even if the NAV radio is retuned
+c. Switches DME to kilometers
+d. Pairs DME with GPS
+Explanation: HOLD locks the DME receiver onto the previously paired NAV frequency so the pilot can retune the NAV radio while retaining DME distance.
+
+14. In case of a VHF COM tuning failure in one of the GIA 63W units, what frequency is automatically tuned in the affected radio?
+a. 118.000 MHz
+*b. 121.500 MHz
+c. 122.800 MHz
+d. 123.450 MHz
+Explanation: In a COM tuning failure, 121.500 MHz is automatically tuned in the affected radio.
+
+15. When pressing COM1 MIC on the GMA 1347 audio panel, what happens to COM1 receiver audio?
+a. It stays muted until COM1 is pressed
+*b. COM1 receive audio is simultaneously selected automatically
+c. COM2 is also selected
+d. Cabin speaker turns on
+Explanation: Selecting COM1 MIC (or COM2 MIC) automatically selects the corresponding receiver audio.
+
+`);
+
+registerChapterText("technical-specific", "G1000-IMP-5", "G1000 Important Qns Expected – Part 5: EIS, Fuel, Navigation & Warnings", `
+1. Where is the Engine Indication System (EIS) strip located in normal mode versus Reversionary Mode?
+a. Right side of PFD in both modes
+*b. Left side of the MFD in normal mode; left side of the remaining display in Reversionary Mode
+c. Bottom of the PFD in normal mode
+d. Inside the G5 display
+Explanation: EIS is displayed on the left side of the MFD in normal mode and moves to the left side of the remaining display in Reversionary Mode.
+
+2. How does the G1000 EIS Fuel Calculation totalizer (GAL Used / GAL REM) compute fuel remaining?
+a. Directly from the wing fuel tank float sensors
+*b. From fuel flow integration and the pilot-reset starting fuel quantity (does NOT use tank quantity sensors)
+c. From landing gear strut pressure
+d. From GPS trip planning only
+Explanation: The G1000 NXi Pilot's Guide notes that fuel totalizer calculations do NOT use the aircraft fuel quantity sensors; they rely on fuel flow since the last reset.
+
+3. On the MFD Navigation Map, what do the solid green circle, dashed green circle, and solid amber circle of the Fuel Range Ring indicate?
+a. 10, 25, and 50 NM rings
+*b. Solid green = range to zero fuel; dashed green = range to reserve fuel; solid amber = currently operating on reserve fuel
+c. Glide range rings
+d. VOR reception rings
+Explanation: Solid green shows range to fuel exhaustion, dashed green shows range to reserve fuel, and solid amber indicates the aircraft is already on reserve fuel.
+
+4. What is the difference between TOPO terrain shading and REL (Relative Terrain) on the Navigation Map?
+a. TOPO shows radar; REL shows obstacles
+*b. TOPO shows absolute land elevation contours; REL color-codes terrain relative to aircraft altitude (red within 100 ft, amber 100–1000 ft below)
+c. TOPO is for VFR; REL is for IFR
+d. There is no difference
+Explanation: TOPO shows sectional-style elevation contours, while REL shades terrain relative to current aircraft altitude (red within 100 ft below/above, amber 100–1000 ft below).
+
+5. When panning the map with the Range Joystick, after how many seconds of inactivity does the map automatically re-center on the aircraft?
+a. 15 seconds
+b. 30 seconds
+c. 45 seconds
+*d. Approximately 60 seconds
+Explanation: If the map pointer is not moved for ~60 seconds, it disappears and the map re-centers on the aircraft.
+
+6. Because the PFD Inset Map is smaller than the MFD Navigation Map, how does its item declutter range compare to the MFD setting?
+a. Identical to the MFD
+*b. Items are removed on the PFD Inset Map two range levels smaller than the MFD setting
+c. Items are removed two range levels larger
+d. Never declutters
+Explanation: Items on the PFD Inset Map are removed two range levels smaller than the range configured for the MFD Navigation Map.
+
+7. In Vertical Navigation (VNV), how long before Top of Descent (TOD) does 'TOD within 1 minute' appear with the Vertical Deviation Indicator (VDI)?
+a. 5 minutes
+b. 2 minutes
+*c. 1 minute
+d. 30 seconds
+Explanation: At 1 minute before TOD, 'TOD within 1 minute' appears in the PFD Navigation Status Box alongside the 'Vertical track' voice alert and magenta VDI.
+
+8. What warning does Garmin give regarding the GFC 700 Autopilot when flying an approach with vertical guidance (ILS/LPV/VNAV)?
+a. Autopilot disconnects at 1000 ft AGL
+*b. The autopilot will NOT level the aircraft at the MDA/DH even if MDA/DH is set in the Selected Altitude box
+c. Autopilot automatically goes around at DH
+d. Autopilot cannot fly LPV approaches
+Explanation: Garmin warns that when flying an approach with vertical guidance, the autopilot will not level off at MDA/DH even if set in the Selected Altitude box.
+
+9. If the Autopilot is engaged, what happens if the pilot presses the FD key?
+a. Flight Director bars turn off while AP stays on
+*b. The FD key is disabled while the Autopilot is engaged
+c. Both AP and FD disengage
+d. Aircraft enters Go-Around mode
+Explanation: When the Autopilot is engaged, the FD key is disabled (you must disengage the Autopilot first).
+
+10. What does Garmin note about wearing polarized eyewear when viewing the G1000 NXi displays?
+a. It improves contrast
+*b. Use of polarized eyewear may cause the flight displays to appear dim or blank
+c. It causes false auto-dimming
+d. It is required for SVT
+Explanation: Polarized sunglasses can cause the LCD flight displays to appear dim or completely blank at certain angles.
+
+11. Why does Garmin warn against using data link NEXRAD weather for maneuvering in or near hazardous weather?
+a. NEXRAD only works below 5,000 ft
+*b. Due to inherent time delays in gathering, processing, and transmitting data link weather, displayed weather may be older than indicated
+c. NEXRAD disables GPS
+d. NEXRAD shows only cloud tops
+Explanation: Data link weather has inherent transmission latency and must only be used for strategic avoidance, never maneuvering in or near hazardous weather.
+
+12. In the PA-28-181 Archer DX (TAE 125-02-114) G1000 EIS, what is the red warning limit for Propeller RPM and the green operating range for Electrical System Voltage?
+a. RPM > 2700 red; Voltage 12.6–14.0 V green
+*b. RPM > 2300 red; Voltage 25.0–29.9 V green
+c. RPM > 2500 red; Voltage 22.0–24.9 V green
+d. RPM > 2400 red; Voltage 28.0–32.0 V green
+Explanation: Per the PA-28-181 TAE 125-02-114 G1000 Supplement Table 2-2b, RPM is green 0–2300 and red > 2300, while Electrical System Voltage is green 25.0–29.9 V.
+
+13. In the PA-28-181 G1000 CAS system, what aural chimes accompany Master Warning, Master Caution, and Advisory alerts?
+a. Continuous horn for Warning; single chime for Caution
+*b. Repeating 3 chimes for Warning; non-repeating 2 chimes for Caution; non-repeating single chime for Advisory
+c. Voice alert for all CAS messages
+d. Two chimes for Warning; one chime for Caution
+Explanation: Master Warning sounds a repeating 3-chime alert, Master Caution sounds a non-repeating 2-chime alert (suppressed for PITOT HT OFF), and Advisory sounds a single chime.
+
+14. In the PA-28-181 Archer DX, what happens if the pilot activates the FORCE B switch while operating solely on the FADEC backup battery?
+a. It extends battery life to 90 minutes
+*b. It shuts down the engine because only A-FADEC is wired to the FADEC backup battery
+c. It switches the G1000 to Reversionary Mode
+d. It resets the alternator
+Explanation: Per the PA-28-181 Supplement Warning, only A-FADEC is powered by the 30-minute backup battery; activating FORCE B on backup battery cuts FADEC power and shuts down the engine.
+
+15. Where is Flight Data Logging stored on the G1000 NXi, and in what file format?
+a. Internal memory in PDF format
+*b. Automatically recorded as .csv files on an SD card in the top MFD slot
+c. Transmitted to Garmin servers via ADS-B
+d. Stored on the GMA 1347
+Explanation: With an SD card inserted in the top MFD slot, Flight Data Logging automatically records flight and engine parameters as .csv files.
+
+`);
