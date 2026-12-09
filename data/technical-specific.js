@@ -2003,7 +2003,7 @@ Explanation: See the diagram below.
 [image: oilpx.png]
 
 16. Maximum Oil Pressure (cold start < 20 sec):
-*a. 6.5 bar (94 psi)
+*a. 2.3 bar (33.4 psi)
 b. 1.2 bar (14.5 psi)
 c. 1 bar
 d. 6 bar (94 psi)
@@ -2903,4 +2903,3601 @@ Explanation: See the diagram below.
 b. FALSE
 Explanation: See the diagram below.
 [image: alternator.png]
+`);
+registerChapterText("technical-specific", "PA-28-S7", "PA-28-181 G1000 – Section 7: Description & Operation", `
+1. The TAE 125-02-114 engine is best described as:
+a. An air-cooled, horizontally opposed, four-stroke, 4-cylinder, normally aspirated engine
+*b. A liquid-cooled, in-line, four-stroke, 4-cylinder, turbocharged engine
+c. A liquid-cooled, V-type, two-stroke, 4-cylinder, turbocharged engine
+d. An air-cooled, in-line, four-stroke, 4-cylinder, normally aspirated engine
+Explanation: Section 7 describes the TAE 125-02-114 as a liquid cooled in-line four-stroke 4-cylinder turbocharged engine.
+
+2. The displacement of the TAE 125-02-114 engine is:
+a. 1199 ccm
+b. 1791 ccm
+*c. 1991 ccm
+d. 2191 ccm
+Explanation: The engine has a displacement of 1991 ccm.
+
+3. The valve train of the TAE 125-02-114 engine is of which type?
+*a. DOHC (double overhead camshaft)
+b. SOHC (single overhead camshaft)
+c. Pushrod overhead valve
+d. Sleeve valve
+Explanation: Section 7 states the engine has DOHC (double overhead camshaft).
+
+4. The fuel injection system of the TAE 125-02-114 is:
+a. Port injection with a carburetor backup
+b. Throttle body injection
+c. Mechanical pressure carburetor
+*d. Direct injection with common-rail technology
+Explanation: The engine uses direct fuel injection and common-rail technology. Fuel is injected into the cylinders from the rail.
+
+5. The engine of the PA-28-181 with TAE 125-02-114 is controlled by:
+a. A magneto and a mixture control
+*b. A FADEC system
+c. A mechanical fuel control unit
+d. A carburetor with a throttle cable
+Explanation: The engine is controlled by a FADEC (Full Authority Digital Engine Control) system.
+
+6. The propeller is driven through a built-in reduction gearbox with a ratio of:
+a. i = 1.00
+b. i = 2.27
+*c. i = 1.69
+d. i = 0.59
+Explanation: The built-in gearbox has a ratio of i = 1.69.
+
+7. The built-in propeller gearbox is equipped with:
+*a. Mechanical vibration dampening and an overload release
+b. A hydraulic clutch and a torque limiter
+c. An electric clutch and a freewheel
+d. A centrifugal clutch only
+Explanation: The gearbox has mechanical vibration dampening and an overload release.
+
+8. The MTV-6-A propeller has how many blades?
+a. Two
+b. Four
+*c. Three
+d. Five
+Explanation: The constant speed propeller MTV-6-A has three propeller blades.
+
+9. The MTV-6-A constant speed propeller is controlled:
+*a. Electronically by the FADEC
+b. By an oil-operated governor driven by the engine
+c. Manually by a propeller control lever
+d. By a mechanical governor on the gearbox
+Explanation: The propeller is electronically controlled by the FADEC. There is no separate propeller lever.
+
+10. In Section 7, the term "Load" describes:
+a. The weight of the airplane
+b. The fuel flow in percent
+c. The propeller torque in Nm
+*d. The available percentage of maximum engine power
+Explanation: The Note in Section 7 defines "Load" as the available percentage of maximum engine power. It is shown on the CED 125.
+
+11. The engine is operated by the pilot exclusively by means of the:
+a. Throttle and mixture control
+*b. Thrust Lever
+c. Throttle, mixture and propeller control
+d. FADEC Force B switch
+Explanation: Engine operation is by the Thrust Lever alone (Figure 7-1).
+
+12. The friction lock of the Thrust Lever is:
+a. A separate lever on the left side panel
+b. A knob on the instrument panel
+*c. The lower knob on the Thrust Lever
+d. A guarded switch on the overhead panel
+Explanation: The friction lock is the lower knob on the Thrust Lever. It can be operated with the forefinger and middle finger.
+
+13. Due to the Diesel principle, which of the following is NOT required for engine operation?
+*a. Carburetor preheating
+b. An engine-driven high pressure fuel pump
+c. An electrical starter
+d. A FADEC system
+Explanation: Carburetor preheating, magneto ignition, spark plugs and an engine priming system are not required.
+
+14. Magneto ignition, spark plugs and engine priming are not needed on this engine because it works on the:
+a. Otto principle
+*b. Diesel principle
+c. Wankel principle
+d. Brayton principle
+Explanation: Due to the Diesel principle, none of these ignition and priming items are required.
+
+15. The alternate air door on the engine can be opened by the pilot:
+a. To increase engine cooling
+b. To cool the fuel
+*c. In case of a blocked air filter
+d. To warm the cabin
+Explanation: The alternate air door was added so the pilot can open it if the air filter is blocked.
+
+16. The alternate air door control is located:
+*a. To the right of the Thrust Lever
+b. To the left of the Thrust Lever
+c. On the overhead panel
+d. Beside the fuel selector valve
+Explanation: The control is to the right of the Thrust Lever. On the panel it is labelled "Alt. Air Door" and replaces the carburetor heat button.
+
+17. The fuel selector valve is located:
+a. On the right side panel, aft of the copilot seat
+*b. On the left side panel, forward of the pilot's seat
+c. On the centre console between the seats
+d. On the overhead panel
+Explanation: The fuel selector valve is on the left side panel forward of the pilot's seat.
+
+18. The fuel selector valve has which positions?
+a. LEFT, RIGHT, BOTH and OFF
+b. LEFT, RIGHT and BOTH
+*c. LEFT, RIGHT and OFF
+d. MAIN, AUX and OFF
+Explanation: There are 3 positions: LEFT, RIGHT and OFF. There is no BOTH position.
+
+19. To move the fuel selector into the OFF position, the pilot must:
+*a. Lift the safety knob
+b. Pull the guarded switch
+c. Press the Force B switch
+d. Switch off the Engine Master first
+Explanation: The safety knob must be lifted to move the fuel selector into the OFF position.
+
+20. The electric fuel pump:
+a. Replaces the engine-driven pumps completely
+b. Only cools the return fuel
+c. Controls the thermostat of the pre-heater
+*d. Supports the fuel flow to the filter module if required
+Explanation: The electric fuel pump supports the fuel flow to the filter module if required.
+
+21. The thermostat-controlled fuel pre-heater is installed:
+a. Downstream of the common rail
+*b. Upstream of the fuel filter module
+c. Inside the fuel tank
+d. Between the high pressure pump and the rail
+Explanation: A thermostat-controlled fuel pre-heater is installed upstream of the fuel filter module.
+
+22. After the fuel pre-heater, the fuel is supplied to the rail by:
+a. The electric fuel pump only
+b. Gravity feed
+*c. The engine-driven feed pump and the high pressure pump
+d. A venturi in the cowling
+Explanation: After the pre-heater, the engine-driven feed pump and the high pressure pump supply the rail.
+
+23. Surplus fuel from the rail is returned:
+*a. To the filter module, then through the fuel selector valve into the pre-selected tank
+b. Directly to the opposite tank
+c. Into the engine air intake
+d. Overboard through the vent line
+Explanation: Surplus fuel flows to the filter module and then back through the fuel selector valve into the pre-selected tank.
+
+24. The temperature sensor in the fuel filter module controls:
+a. The glow plug operation
+b. The fuel quantity indication
+c. The fuel selector position
+*d. The heat exchange between the fuel feed and return
+Explanation: A temperature sensor in the filter module controls the heat exchange between the fuel feed and return.
+
+25. Why must the fuel temperature information in Section 2 be observed?
+a. Fuel expands and overfills the tanks
+*b. Diesel and kerosene tend to form paraffin at low temperatures
+c. Fuel boils at high altitude
+d. Fuel loses its lubricating oil content
+Explanation: Diesel and kerosene fuel tends to form paraffin at low temperatures, which can block the filters.
+
+26. What is the purpose of the return fuel flow, apart from returning surplus fuel?
+a. It cools the common rail
+b. It cleans the filter module
+*c. It ensures a rapid warm-up of the fuel in the tank in use
+d. It pressurizes the tank
+Explanation: The return fuel ensures a rapid warm-up of the fuel in the tank in use.
+
+27. Which Diesel specification must be used exclusively, according to Section 7?
+*a. DIN EN 590
+b. ASTM D1655
+c. MIL-PRF-5606
+d. ASTM D910
+Explanation: Section 7 says "Diesel according DIN EN 590 has to be used exclusively". Approved fuels are listed in Section 2.
+
+28. Where are the approved fuels for the engine listed?
+a. Section 1
+b. Section 4
+c. Section 6
+*d. Section 2
+Explanation: The Note in Section 7 refers to Section 2 (Limitations) for approved fuels.
+
+29. For the PA-28-181, each standard fuel tank has a capacity of:
+a. 85 l
+*b. 94 l
+c. 189.3 l
+d. 170.4 l
+Explanation: The PA-28-181 has 2 standard tanks of 94 l each. The 85 l tanks apply to the PA-28-151/-161 only.
+
+30. Total usable fuel of the PA-28-181 (2 x 94 l tanks) is:
+a. 162.8 l
+b. 170.4 l
+*c. 181.7 l
+d. 189.3 l
+Explanation: The fuel capacity table gives 181.7 l total usable for the PA-28-181.
+
+31. Total unusable fuel in the PA-28-181 tanks is:
+*a. 7.6 l
+b. 4.5 l
+c. 11.4 l
+d. 15.2 l
+Explanation: Total unusable fuel is 7.6 l.
+
+32. Total fuel capacity (usable plus unusable) of the PA-28-181 is:
+a. 170.4 l
+b. 181.7 l
+c. 162.8 l
+*d. 189.3 l
+Explanation: 181.7 l usable plus 7.6 l unusable gives 189.3 l.
+
+33. In flight with one wing pointing downward continuously (e.g. slipping), the fuel selector should be switched to:
+a. OFF
+*b. The upward pointing fuel tank
+c. The downward pointing fuel tank
+d. Either tank, it makes no difference
+Explanation: The CAUTION states to switch the fuel selector to the upward pointing fuel tank.
+
+34. Fuel flows out of the tank first to the:
+a. Fuel pre-heater
+b. High pressure pump
+*c. Fuel selector valve
+d. Common rail
+Explanation: The fuel flows out of the tank to the fuel selector valve, and then on to the electric pump, pre-heater and filter module.
+
+35. In normal operation, which of these must be ON?
+*a. Alternator, Main Bus and Battery
+b. Only the Battery
+c. Only the Alternator
+d. Alternator and Backup Battery only
+Explanation: In normal operation the Alternator, Main Bus and Battery must all be ON.
+
+36. The guarded switch that must be closed during normal operation is the:
+a. Battery switch
+b. Main Bus switch
+c. Engine Master switch
+*d. Alternator switch
+Explanation: The Alternator switch is guarded and must be closed during normal operation.
+
+37. The Battery Switch controls the:
+a. FADEC backup battery
+*b. Main Battery
+c. Alternator excitation battery
+d. Starter relay
+Explanation: The Battery Switch controls the Main Battery.
+
+38. The ammeter (AED/G1000 display) shows:
+*a. The charging or discharging current to/from the battery
+b. The alternator output voltage
+c. The FADEC supply voltage
+d. The starter current
+Explanation: The ammeter shows the charging or discharging current to/from the battery.
+
+39. The Alternator Warning illuminates when:
+a. The fuel level is low
+b. The coolant temperature is high
+*c. The alternator power output is too low or the Alternator switch is off
+d. The backup battery is in use
+Explanation: The warning illuminates when alternator output is too low or the Alternator switch is switched off.
+
+40. With the Engine Master switched ON and the engine not running, the Alternator Warning light:
+a. Stays off
+b. Flashes until the glow plugs are ready
+c. Illuminates only after the starter is pressed
+*d. Illuminates and extinguishes immediately after the engine starts
+Explanation: This warning light is normally illuminated with Engine Master ON and the engine not running. It goes out right after engine start.
+
+41. The Fuel Pump Switch (if installed) controls:
+a. The fuel selector valve
+*b. The electric fuel pump
+c. The engine-driven high pressure pump
+d. The fuel pre-heater
+Explanation: The fuel pump switch controls the electric fuel pump.
+
+42. The Engine Master Switch controls:
+*a. The two redundant FADEC components and the Alternator Excitation Battery, with two independent contacts
+b. Only the starter motor
+c. The Main Bus and the avionics bus
+d. The glow plugs and the propeller only
+Explanation: The Engine Master Switch controls the two redundant FADEC components and the Alternator Excitation Battery with two independent contacts.
+
+43. The Alternator Excitation Battery ensures that:
+a. The engine can be started without the main battery
+b. The FADEC runs for 30 minutes without the alternator
+*c. The alternator continues to function properly even if the main battery fails
+d. The G1000 stays powered after engine shutdown
+Explanation: It is used to ensure that the alternator works properly even if the main battery fails.
+
+44. If the Engine Master is switched off:
+a. Only the avionics are switched off
+b. The engine continues on the backup battery
+c. The engine switches to B-FADEC
+*d. The power supply to the FADEC is disconnected and the engine shuts down
+Explanation: WARNING: If the Engine Master is switched off, FADEC power is disconnected and the engine will shut down.
+
+45. The FADEC backup battery is provided to:
+a. Start the engine in cold weather
+*b. Ensure power supply to A-FADEC if the battery and alternator fail or are disconnected
+c. Power the G1000 PFD only
+d. Power the electric fuel pump
+Explanation: The backup battery keeps A-FADEC powered if battery and alternator fail or are disconnected.
+
+46. The engine has been demonstrated to continue operating on the FADEC backup battery alone for:
+*a. 30 minutes
+b. 10 minutes
+c. 60 minutes
+d. 5 minutes
+Explanation: Operation for 30 minutes on the FADEC backup battery only has been demonstrated.
+
+47. Which FADEC is connected to the backup battery?
+a. B-FADEC only
+b. Both A-FADEC and B-FADEC
+*c. A-FADEC only
+d. Neither, the backup battery supplies the CED only
+Explanation: Only A-FADEC is connected to the backup battery.
+
+48. The FADEC Force B switch is used to:
+a. Reset a FADEC warning
+b. Force the alternator on
+c. Switch the engine off
+*d. Manually switch to B-FADEC if the FADEC does not switch automatically in an emergency
+Explanation: If the FADEC does not switch automatically from A-FADEC to B-FADEC, the Force B switch lets the pilot do it manually.
+
+49. When operating on the FADEC backup battery only, the Force B switch:
+a. Must be activated immediately
+*b. Must NOT be activated, because the engine will shut down
+c. Must be activated after 15 minutes
+d. Is guarded and has no effect
+Explanation: WARNING: Only A-FADEC is on the backup battery, so activating Force B will shut down the engine.
+
+50. The basic wiring of the electrical system is available in which versions?
+a. 12 V only
+b. 24 V only
+c. 12 V and 24 V
+*d. 14 V and 28 V
+Explanation: Section 7 states the basic wiring is available in 14 V as well as 28 V versions.
+
+51. The AED 125 SR indicates:
+a. Propeller speed, oil pressure and coolant temperature
+b. Gearbox temperature and engine load
+*c. Fuel temperature, voltage and fuel flow, plus the amber "Water Level" caution light
+d. Manifold pressure and EGT
+Explanation: The AED 125 SR shows fuel temperature, voltage and fuel flow. It also has the amber "Water Level" caution light for low coolant level.
+
+52. The CED 125 combined engine instrument indicates:
+*a. Propeller speed, oil pressure, oil temperature, coolant temperature, gearbox temperature and load
+b. Fuel flow, fuel temperature and voltage
+c. Manifold pressure, EGT and CHT
+d. Fuel quantity and ammeter current
+Explanation: The CED 125 covers propeller rotary speed, oil pressure, oil temperature, coolant temperature, gearbox temperature and load.
+
+53. On the instrument panel, the "Alt. Air Door" control replaces the:
+a. Mixture control
+b. Propeller control
+c. Fuel pump switch
+*d. Carburetor heat button (N/A)
+Explanation: The "Alt. Air Door" is the alternate air door control. The carburetor heat button is not applicable.
+
+54. The "A FADEC B" lights on the light panel are:
+a. Caution lights for low fuel
+*b. Warning lights for FADEC A and FADEC B
+c. Test lights for the glow plugs
+d. Caution lights for the alternator
+Explanation: The light panel has "A FADEC B" warning lights for FADEC A and B.
+
+55. The "Alt" alternator warning light on the light panel is:
+a. Green
+b. Amber
+*c. Red
+d. White
+Explanation: The "Alt" alternator warning light is red.
+
+56. The "Water Level" caution light of the AED 125 SR is:
+*a. Amber, and indicates low coolant level
+b. Red, and indicates high coolant temperature
+c. Amber, and indicates low oil level
+d. Red, and indicates low gearbox oil
+Explanation: The "Water Level" caution light is amber and indicates low coolant level.
+
+57. The "CED/AED" knob on the light panel is used as:
+a. A fuel selector
+b. A glow plug switch
+c. An alternator switch
+*d. A Test/Confirm knob for the CED 125, AED 125 and caution lights
+Explanation: It is the Test/Confirm knob for the CED 125, the AED 125 and their caution lights.
+
+58. The amber "Fuel L" and "Fuel R" lights on the light panel indicate:
+a. Fuel pump failure
+*b. Low fuel level in the left or right tank
+c. Fuel temperature too low
+d. Fuel selector OFF
+Explanation: "Fuel L" and "Fuel R" are amber caution lights for low fuel level.
+
+59. The amber "Glow" light on the light panel is the:
+a. Alternator warning light
+b. FADEC warning light
+*c. Glow control light
+d. Low coolant light
+Explanation: "Glow" is the glow control light (amber).
+
+60. A FADEC warning is reset by pressing the FADEC test knob / master warning switch for at least:
+*a. 2 seconds
+b. 5 seconds
+c. 10 seconds
+d. 30 seconds
+Explanation: The FADEC test knob or master warning switch must be pressed for at least 2 seconds.
+
+61. With conventional avionics, after the FADEC reset, a LOW category warning will:
+a. Stay flashing
+b. Show a steady light
+c. Shut the engine down
+*d. Extinguish the active warning light
+Explanation: For a LOW category warning, the active warning lights extinguish after the reset.
+
+62. With conventional avionics, after the FADEC reset, a HIGH category warning will:
+a. Extinguish
+*b. Illuminate steady
+c. Flash faster
+d. Switch the engine to B-FADEC
+Explanation: For a HIGH category warning, the active warning lights are illuminated steady.
+
+63. On the G1000, a FADEC warning is shown as the message:
+a. FADEC ALT FAIL
+b. ENGINE MASTER OFF
+*c. ECU A FAIL or ECU B FAIL
+d. CED FAIL
+Explanation: On the G1000, a FADEC warning triggers "ECU A FAIL" or "ECU B FAIL".
+
+64. After a FADEC warning has occurred, the pilot should:
+*a. Contact the service center
+b. Ignore it if the reset worked
+c. Replace the FADEC in flight
+d. Switch the Engine Master off and on
+Explanation: CAUTION: If a FADEC warning occurred, contact your service center.
+
+65. The cooling system flow between the large and small circuits is regulated by:
+a. A two-way ball valve
+b. The water pump speed
+c. An electric shut-off valve
+*d. A three-way thermostat
+Explanation: A three-way thermostat regulates the coolant flow between the large and small cooling circuits.
+
+66. At a coolant temperature of up to 84°C, the coolant flows:
+a. Only through the large circuit
+*b. Exclusively through the small circuit
+c. Through both circuits
+d. Only through the radiator
+Explanation: Up to 84°C the coolant flows exclusively through the small circuit.
+
+67. Between 84°C and 94°C coolant temperature, the coolant flows:
+a. Only through the small circuit
+b. Only through the large circuit
+*c. Through the small and the large circuit simultaneously
+d. Only through the heating circuit
+Explanation: Between 84 and 94°C the coolant flows through both circuits simultaneously.
+
+68. Above 94°C, the complete volume of coolant flows:
+*a. Through the large circuit and the radiator
+b. Only through the small circuit
+c. Only through the gearbox oil cooler
+d. Through the expansion tank only
+Explanation: Above 94°C all the coolant flows through the large circuit and the radiator.
+
+69. The cooling system ensures a maximum coolant temperature of:
+a. 84°C
+b. 94°C
+c. 95°C
+*d. 105°C
+Explanation: The cooling system ensures a maximum coolant temperature of 105°C.
+
+70. The low coolant level signal for the "Water Level" caution light comes from a sensor located in the:
+a. Radiator
+*b. Expansion reservoir
+c. Thermostat housing
+d. Water pump
+Explanation: A sensor in the expansion reservoir signals the "Water Level" caution light if the coolant level is low.
+
+71. The coolant temperature is measured in the:
+a. Radiator outlet
+b. Expansion reservoir
+*c. Housing of the thermostat, and passed to the FADEC and CED 125
+d. Cabin heat exchanger
+Explanation: Coolant temperature is measured in the thermostat housing and sent to the FADEC and CED 125.
+
+72. In normal operation, the cabin heat control knob must be in which position?
+a. CLOSED
+b. HALF
+c. OFF
+*d. OPEN
+Explanation: In normal operation the knob must be OPEN. In an emergency, "Shut-off Cabin Heat" is closed according to Section 3.
+`);
+registerChapterText("technical-specific", "PA-28-S8", "PA-28-181 G1000 – Section 8: Handling, Servicing & Maintenance", `
+1. Under normal conditions, a refill of coolant or gearbox oil between service intervals is:
+a. Required before every flight
+b. Required every 10 flight hours
+*c. Normally not necessary
+d. Required after every engine start
+Explanation: Section 8 CAUTION: normally, a refill of coolant or gearbox oil between service intervals is not necessary.
+
+2. If coolant or gearbox oil levels are low, the pilot should:
+*a. Inform the maintenance company immediately
+b. Top up with engine oil
+c. Continue and check after landing
+d. Top up with water
+Explanation: In case of low coolant or gearbox oil levels, inform the maintenance company immediately.
+
+3. When fluid levels are below the minimum marking:
+a. Start the engine and monitor the CED
+b. Start the engine but limit power
+c. Start the engine and check after 5 minutes
+*d. Do not start the engine in any case
+Explanation: WARNING: do not start the engine in any case when fluid levels are below the minimum marking.
+
+4. Checks and exchanges of the engine air filter must be done according to:
+a. The Pilot's Operating Handbook Section 4
+*b. Operation and Maintenance Manual OM-02-02 (see also AMM-40-02)
+c. The Weight and Balance report
+d. The G1000 Pilot's Guide
+Explanation: Air filter checks and exchanges follow OM-02-02, and also Supplement AMM-40-02.
+
+5. To avoid nicks in the propeller blades from stones, you should:
+a. Always do ground runs on grass
+*b. Avoid high propeller RPM on stationary ground runs
+c. Keep the Thrust Lever at idle during taxiing only
+d. Use the alternate air door on the ground
+Explanation: Avoid high propeller RPM on stationary ground runs to prevent stone damage to the blades.
+
+6. A small amount of oil on the propeller during the first operating hours is:
+a. A reason to ground the aircraft
+b. A sign of gearbox failure
+*c. Acceptable, as assembly oil can leak out
+d. A sign of coolant leakage
+Explanation: A small amount of oil is acceptable, since assembly oil can leak out during the first operating hours.
+
+7. When moving the aircraft by hand on the ground, you must NOT:
+a. Use a tow bar on the nose gear
+*b. Push or pull on the propeller spinner
+c. Push on the wing root
+d. Use the tail tie-down ring
+Explanation: Do not push or pull the aircraft on the propeller spinner!
+
+8. The TAE 125-02-114 is filled with how much engine oil?
+a. 2.0 - 3.5 l
+*b. 4.5 - 6 l
+c. 6.5 - 8 l
+d. 8 - 10 l
+Explanation: The engine is filled with 4.5 - 6 l of engine oil.
+
+9. The engine oil dip stick is accessible through:
+a. The lower left side of the cowling
+*b. A door on the upper right-hand side of the engine cowling
+c. The nose gear door
+d. A door on the left front side of the cowling
+Explanation: The dip stick is accessed through a door on the upper right-hand side of the engine cowling.
+
+10. The engine oil drain screw is located:
+a. At the lowest point of the gearbox
+b. On the upper right of the engine
+*c. On the lower left-hand outside of the oil pan
+d. On the oil filter housing
+Explanation: The drain screw is on the lower left-hand outside of the oil pan.
+
+11. The engine oil filter is located:
+*a. On the upper left side of the housing
+b. On the lower right side of the oil pan
+c. At the gearbox
+d. In the cabin firewall area
+Explanation: The oil filter is on the upper left side of the housing.
+
+12. The gearbox oil level is checked:
+a. With a dip stick on the right side
+*b. Through a viewing glass on the lower leading edge of the gearbox
+c. On the CED 125 display only
+d. By removing the drain screw
+Explanation: The gearbox oil level is checked through a viewing glass on the lower leading edge of the gearbox.
+
+13. To check the gearbox oil level, open the door on the:
+a. Upper right-hand side of the cowling
+b. Right front side of the cowling
+*c. Left front side of the engine cowling
+d. Lower rear side of the cowling
+Explanation: Open the door on the left front side of the engine cowling to see the gearbox viewing glass.
+
+14. The gearbox oil drain screw is located:
+a. On the upper side of the gearbox
+b. At the oil filter
+*c. At the lowest point of the gearbox
+d. On the viewing glass
+Explanation: The drain screw is located at the lowest point of the gearbox.
+
+15. Gearbox oil is filtered by:
+a. A filter in the viewing glass
+b. A filter downstream of the pump only
+*c. A filter upstream of the pump and a microfilter in the Constant Speed Unit
+d. The engine oil filter
+Explanation: A filter is installed upstream of the pump, and there is a microfilter in the Constant Speed Unit.
+
+16. Gearbox oil, oil filter and fuel filter exchanges must be done according to:
+*a. Operation and Maintenance Manual OM-02-02 (see also AMM-40-02)
+b. The pilot's checklist
+c. The aircraft flight manual Section 5
+d. The airline operations manual
+Explanation: All regular checks and exchanges follow OM-02-02, see also Supplement AMM-40-02.
+
+17. Which fuels may the TAE 125-02-114 be operated with, according to Section 8?
+a. AVGAS 100LL only
+b. AVGAS and Jet A-1
+*c. Jet A-1 kerosene or Diesel
+d. MOGAS or Diesel
+Explanation: The engine can be operated with Jet A-1 kerosene or Diesel.
+
+18. When using Jet A-1 or Diesel, the permissible total fuel tank capacity is reduced to:
+a. 94 l
+b. 162.8 l
+*c. 170 l
+d. 189.3 l
+Explanation: Because of the higher specific density compared with AVGAS, the permissible capacity is reduced to a total of 170 l.
+
+19. The reduced permissible fuel capacity is due to:
+a. The larger size of the fuel pump
+*b. The higher specific density of Jet A-1 or Diesel compared with AVGAS
+c. Paraffin formation in the tank
+d. Fuel expansion at high temperature
+Explanation: The higher density of Jet A-1 and Diesel compared with AVGAS reduces the permissible fuel capacity.
+
+20. Where are the placards for the reduced fuel capacity attached?
+a. On the instrument panel
+b. On the fuel selector valve
+*c. Near the fuel filler caps
+d. On the engine cowling
+Explanation: Appropriate placards are attached near the fuel filler caps.
+
+21. According to Section 8, it is recommended to:
+a. Refuel only after the last flight of the day
+*b. Refuel before each flight and enter the type of fuel into the log-book
+c. Refuel only with Jet A-1 in winter
+d. Mix Diesel and AVGAS for cold weather
+Explanation: Refuel before each flight and enter the fuel type into the log-book.
+
+22. For fuel temperature limitations, Section 8 refers to:
+a. Section 1 and Section 2
+b. Section 6 and Section 7
+*c. Section 3 and Section 4
+d. Section 5 only
+Explanation: For temperature limitations, refer to SECTION 3 and SECTION 4.
+
+23. Which batteries are covered by the regular check and exchange requirement?
+a. Main battery only
+b. Main battery and backup battery only
+*c. Battery, FADEC backup battery and alternator excitation battery
+d. FADEC backup battery only
+Explanation: Regular checks and exchanges apply to the battery, the FADEC backup battery and the alternator excitation battery.
+
+24. External power may be used:
+*a. To charge the battery or for maintenance purposes
+b. To start the engine in cold weather
+c. To start the engine if the battery is empty
+d. To power the FADEC in flight
+Explanation: External power may be used to charge the battery or for maintenance purposes.
+
+25. To charge the battery with external power, the battery switch must be:
+a. OFF
+*b. ON
+c. Guarded
+d. In the BACKUP position
+Explanation: To charge the battery with external power, the battery switch must be ON.
+
+26. Starting the engine with external power is:
+a. Allowed below 0°C
+b. Allowed with the Engine Master off
+*c. Not allowed
+d. Allowed with the backup battery connected
+Explanation: Starting the engine with external power is not allowed.
+
+27. If starting the engine is not possible using battery power, then:
+*a. The condition of the battery must be verified before flight
+b. External power may be used to start
+c. The backup battery may be used to start
+d. The engine may be hand-propped
+Explanation: If starting on battery power is not possible, the condition of the battery must be verified before flight.
+
+28. For the PA-28-181 (189.3 l total capacity), when fuelling with Jet A-1 or Diesel, the total permissible quantity is:
+a. 189.3 l
+b. 181.7 l
+*c. 170 l
+d. 162.8 l
+Explanation: Section 8 limits the total permissible fuel capacity to 170 l when using Jet A-1 or Diesel, as shown by the placards near the filler caps.
+`);
+registerChapterText("technical-specific", "PA-28-S8", "PA-28-181 G1000 – Section 8: Handling, Servicing & Maintenance", `
+1. Before flight in the Archer III, the gearbox oil viewing glass shows a level below minimum. The correct action is:
+a. Start and monitor the CED 125
+*b. Do not start the engine and inform the maintenance company
+c. Top up with engine oil and start
+d. Start and land at the nearest airport
+Explanation: The Section 8 WARNING says do not start the engine in any case when fluid levels are below the minimum marking. The CAUTION says to inform maintenance immediately.
+
+2. The coolant level is found low during preflight. The pilot should:
+a. Top up with tap water
+b. Start and watch the coolant temperature
+*c. Not start the engine and inform maintenance
+d. Open the alternate air door
+Explanation: In case of a low coolant level, inform the maintenance company immediately. Do not start below the minimum marking.
+
+3. The engine oil dip stick shows below the minimum mark. The pilot should:
+*a. Not start the engine
+b. Start and check again after 5 minutes
+c. Start but avoid high power
+d. Top up with gearbox oil
+Explanation: Fluid levels below the minimum marking mean the engine must not be started in any case.
+
+4. Which statement in Section 8 is a WARNING?
+a. A refill between service intervals is normally not necessary
+*b. Do not start the engine when fluid levels are below the minimum marking
+c. Inform the maintenance company about low coolant
+d. Clean the propeller regularly
+Explanation: The WARNING concerns starting the engine below the minimum fluid marking. The CAUTION concerns refills between service intervals and informing maintenance.
+
+5. Which statement in Section 8 is a CAUTION?
+*a. A refill of coolant or gearbox oil between service intervals is normally not necessary
+b. Do not start the engine below minimum fluid level
+c. Starting with external power is not allowed
+d. Do not push on the spinner
+Explanation: The CAUTION says a refill of coolant or gearbox oil is normally not necessary. It also says to inform maintenance if levels are low.
+
+6. The engine oil level is checked with:
+a. A viewing glass
+*b. A dip stick
+c. A pressure gauge
+d. A float indicator
+Explanation: A dip stick is used to check the engine oil level.
+
+7. The door on the upper right-hand side of the engine cowling gives access to the:
+a. Gearbox viewing glass
+b. Oil drain screw
+*c. Engine oil dip stick
+d. Battery
+Explanation: The dip stick is accessible through a door on the upper right-hand side of the cowling.
+
+8. The door on the left front side of the engine cowling gives access to the:
+a. Engine oil dip stick
+*b. Gearbox oil viewing glass
+c. Oil filter
+d. Coolant radiator cap
+Explanation: To check the gearbox oil level, open the door on the left front side of the cowling.
+
+9. The drain screw on the lower left-hand outside of the oil pan is for draining:
+*a. Engine oil
+b. Gearbox oil
+c. Coolant
+d. Fuel
+Explanation: The engine oil drain screw is on the lower left-hand outside of the oil pan.
+
+10. Which component is located on the upper left side of the housing?
+a. Gearbox drain screw
+*b. Engine oil filter
+c. Dip stick
+d. Fuel filter module
+Explanation: The oil filter is on the upper left side of the housing.
+
+11. The drain screw at the lowest point of the gearbox drains the:
+a. Engine oil
+b. Coolant
+c. Fuel
+*d. Gearbox oil
+Explanation: The gearbox drain screw is at the lowest point of the gearbox.
+
+12. The viewing glass on the lower leading edge of the gearbox is used to check the:
+a. Engine oil level
+b. Coolant level
+*c. Gearbox oil level
+d. Fuel level
+Explanation: The gearbox oil level is checked through a viewing glass on the lower leading edge of the gearbox.
+
+13. The microfilter for gearbox oil is located in the:
+a. Oil pan
+*b. Constant Speed Unit
+c. Fuel filter module
+d. Air filter box
+Explanation: A filter is installed upstream of the gearbox pump, and a microfilter is in the Constant Speed Unit.
+
+14. Which system has a filter installed upstream of its pump?
+*a. Gearbox oil system
+b. Cabin heating
+c. Electrical system
+d. Alternate air system
+Explanation: Section 8 states a filter is installed upstream of the gearbox pump, plus a microfilter in the CSU.
+
+15. The minimum engine oil fill quantity quoted for the TAE 125-02-114 is:
+a. 2 l
+*b. 4.5 l
+c. 6 l
+d. 8 l
+Explanation: The engine is filled with 4.5 - 6 l of engine oil.
+
+16. The maximum engine oil fill quantity quoted for the TAE 125-02-114 is:
+a. 4.5 l
+b. 5 l
+*c. 6 l
+d. 7.5 l
+Explanation: The engine oil quantity is 4.5 - 6 l.
+
+17. The difference between the minimum and maximum engine oil quantity is:
+a. 0.5 l
+b. 1.0 l
+*c. 1.5 l
+d. 2.5 l
+Explanation: 6 l minus 4.5 l gives 1.5 l.
+
+18. Oil and oil filter exchanges must be performed according to:
+a. The POH Section 4
+*b. Operation and Maintenance Manual OM-02-02
+c. The Weight and Balance report
+d. The G1000 Cockpit Reference Guide
+Explanation: Checks and exchanges follow OM-02-02, see also Supplement AMM-40-02.
+
+19. Supplement AMM-40-02 is referred to for:
+a. Performance data
+*b. Maintenance checks and exchanges
+c. Emergency procedures
+d. Weight and balance
+Explanation: Section 8 refers to OM-02-02 and also Supplement AMM-40-02 for the servicing and maintenance tasks.
+
+20. Checks and exchanges of the engine air filter must be performed:
+a. Only when the alternate air door is used
+*b. Regularly, according to OM-02-02
+c. After every flight
+d. Only at overhaul
+Explanation: Air filter checks and exchanges are performed regularly according to OM-02-02 (see AMM-40-02).
+
+21. High propeller RPM on stationary ground runs should be avoided because:
+a. It overheats the gearbox
+b. It drains the battery
+*c. Stones can cause nicks in the propeller blades
+d. It forms paraffin in the fuel
+Explanation: Avoid high propeller RPM on stationary ground runs to prevent nicks from stones.
+
+22. A pilot plans a long high-RPM ground run on a gravel ramp. What is the risk?
+a. Alternator failure
+*b. Stone damage (nicks) to the propeller blades
+c. Fuel contamination
+d. Coolant freezing
+Explanation: High RPM stationary runs can throw up stones that nick the blades.
+
+23. The propeller should be cleaned regularly from:
+a. Ice only
+*b. Dirt and oil
+c. Paint
+d. Salt only
+Explanation: Clean the propeller regularly from dirt and oil.
+
+24. A small amount of oil on a new propeller can be explained by:
+a. Gearbox failure
+b. A coolant leak
+*c. Assembly oil leaking out during the first operating hours
+d. Fuel leakage
+Explanation: A small amount of oil is acceptable, since assembly oil can leak out during the first operating hours.
+
+25. The aircraft must NOT be pushed or pulled by the:
+a. Tow bar
+b. Nose gear fork
+*c. Propeller spinner
+d. Wing root area
+Explanation: Do not push or pull the aircraft on the propeller spinner.
+
+26. Which handling action is wrong for the Archer III?
+a. Cleaning the propeller of dirt
+b. Avoiding high RPM on stationary ground runs
+*c. Pulling the aircraft backwards by the spinner
+d. Checking the dip stick
+Explanation: The spinner must not be used to push or pull the aircraft.
+
+27. Which fuels may be used according to Section 8?
+a. AVGAS 100LL or Jet A-1
+*b. Jet A-1 kerosene or Diesel
+c. MOGAS only
+d. Any fuel with octane above 91
+Explanation: The TAE 125-02-114 can be operated with Jet A-1 kerosene or Diesel.
+
+28. When using Jet A-1 or Diesel, the total permissible fuel capacity in the Archer III is:
+a. 162.8 l
+b. 181.7 l
+*c. 170 l
+d. 189.3 l
+Explanation: Due to the higher density, the permissible capacity of the tanks is reduced to a total of 170 l.
+
+29. The tank total capacity of the PA-28-181 is 189.3 l. By how much is the capacity reduced to the 170 l limit?
+a. 7.6 l
+*b. 19.3 l
+c. 11.7 l
+d. 34.0 l
+Explanation: 189.3 l minus 170 l equals 19.3 l. This is a calculation from the two figures in the book.
+
+30. The pilot wants to fill both 94 l tanks of the Archer III completely with Jet A-1. What applies?
+a. This is permitted
+*b. The total of 188 l would exceed the permissible 170 l limit
+c. Only the left tank may be filled
+d. The limit applies only to Diesel
+Explanation: With Jet A-1 or Diesel the total capacity is reduced to 170 l. The placards near the filler caps show this.
+
+31. The placards about the reduced fuel capacity are located:
+a. On the fuel selector valve
+b. On the instrument panel
+*c. Near the fuel filler caps
+d. On the wing tips
+Explanation: Appropriate placards are attached near the fuel filler caps.
+
+32. What should be entered into the log-book regarding fuel?
+a. The fuel price
+*b. The type of fuel
+c. The density
+d. The supplier name
+Explanation: It is recommended to enter the type of fuel into the log-book.
+
+33. When is refuelling recommended?
+a. Only at the end of the day
+*b. Before each flight
+c. Once a week
+d. Only after 50 hours
+Explanation: Section 8 recommends refuelling before each flight and entering the fuel type in the log-book.
+
+34. Why is the permitted fuel capacity reduced when using Jet A-1 or Diesel?
+a. Smaller tank volume
+*b. Higher specific density than AVGAS
+c. Paraffin formation
+d. Fuel pump limits
+Explanation: The higher specific density of Jet A-1 or Diesel compared with AVGAS reduces the permissible capacity.
+
+35. Fuel filter exchanges must be performed:
+a. By the pilot before each flight
+*b. Regularly, according to OM-02-02 (see also AMM-40-02)
+c. Only if the CED shows a warning
+d. Never
+Explanation: Regular checks and fuel filter exchanges follow OM-02-02 and Supplement AMM-40-02.
+
+36. Fuel temperature limitations are found in:
+a. Section 1 and Section 2
+b. Section 5 and Section 6
+*c. Section 3 and Section 4
+d. Section 7 only
+Explanation: Section 8 refers to SECTION 3 and SECTION 4 for temperature limitations.
+
+37. Jet A-1 is a type of:
+*a. Kerosene
+b. Aviation gasoline
+c. Motor gasoline
+d. Alcohol fuel
+Explanation: The engine can be operated with Jet A-1 kerosene or Diesel.
+
+38. Which batteries must be checked and exchanged regularly?
+a. Only the main battery
+b. Main battery and ELT battery only
+*c. Battery, FADEC backup battery and alternator excitation battery
+d. Only the FADEC backup battery
+Explanation: Section 8 names the battery, FADEC backup battery and alternator excitation battery.
+
+39. Is the FADEC backup battery included in regular servicing?
+*a. Yes, according to OM-02-02
+b. No, it is maintenance free
+c. Only before long flights
+d. Only after use
+Explanation: Regular checks and exchanges of the FADEC backup battery are performed according to OM-02-02.
+
+40. Is the alternator excitation battery included in regular servicing?
+a. No
+*b. Yes, according to OM-02-02
+c. Only if the alternator warning illuminates
+d. Only in winter
+Explanation: It is listed with the battery and the FADEC backup battery for regular checks and exchanges.
+
+41. Battery service must be done according to:
+a. The Pilot's Checklist
+b. The Weight and Balance report
+*c. OM-02-02, see also AMM-40-02
+d. The G1000 Pilot's Guide
+Explanation: Battery service follows OM-02-02 and Supplement AMM-40-02.
+
+42. External power may be used for:
+a. Starting the engine
+*b. Charging the battery or maintenance purposes
+c. Powering the FADEC in flight
+d. Engine cleaning only
+Explanation: External power may be used to charge the battery or for maintenance purposes.
+
+43. For charging the battery with external power, which switch must be ON?
+a. Engine Master
+b. Alternator switch
+*c. Battery switch
+d. FADEC Force B
+Explanation: To charge the battery with external power, the battery switch must be ON.
+
+44. External power is connected, the battery switch is OFF. What is the result?
+a. The battery charges normally
+*b. The battery is not charged, since the battery switch must be ON
+c. The engine starts
+d. The FADEC switches to B
+Explanation: The battery switch must be ON to charge the battery with external power.
+
+45. Starting the engine with external power is:
+a. Allowed with Engine Master ON
+b. Allowed below 0°C
+c. Allowed if the battery is empty
+*d. Not allowed
+Explanation: Starting the engine with external power is not allowed.
+
+46. The battery of the Archer III is weak and a ground power unit is available. The pilot:
+a. May start with the GPU
+*b. Must not start with the GPU and must verify the battery condition
+c. May start with the backup battery
+d. May hand-prop the engine
+Explanation: Starting with external power is not allowed. If starting on battery power is not possible, the battery condition must be verified before flight.
+
+47. If the engine cannot be started using battery power:
+a. Use external power to start
+*b. Verify the condition of the battery before flight
+c. Continue to try until it starts
+d. Use the Force B switch
+Explanation: The condition of the battery must be verified before flight.
+
+48. Which statement about external power is correct?
+a. It can start the engine
+*b. It can be used to charge the battery or for maintenance
+c. It replaces the alternator in flight
+d. It is only for the avionics
+Explanation: External power may be used for charging and maintenance, but not for starting the engine.
+
+49. Engine cleaning must be performed according to:
+a. Pilot's judgement
+*b. OM-02-02, see also AMM-40-02
+c. Section 4
+d. The fuel placards
+Explanation: Cleaning the engine is performed according to OM-02-02, see also AMM-40-02.
+
+50. Regular checks of the coolant system include:
+a. Only the coolant
+*b. Coolant and hoses
+c. Only the radiator cap
+d. Only the thermostat
+Explanation: Regular checks and exchanges of coolant and hoses follow OM-02-02.
+
+51. Coolant exchange must be performed:
+*a. Regularly, according to OM-02-02
+b. Before every flight
+c. After every landing
+d. When the pilot chooses
+Explanation: Regular checks and exchanges of coolant and hoses follow OM-02-02, see also AMM-40-02.
+
+52. Which statement about coolant servicing is correct?
+a. Coolant must be refilled before each flight
+*b. Normally, a refill between service intervals is not necessary
+c. Tap water is permitted
+d. Only the pilot may service it
+Explanation: The Section 8 CAUTION says that normally a refill of coolant or gearbox oil between service intervals is not necessary.
+
+53. Which of the following is NOT addressed in Section 8 of the TAE supplement?
+a. Propeller service
+b. External power
+c. Engine oil
+*d. Magneto timing
+Explanation: The diesel engine has no magnetos. Section 8 covers air filter, propeller, engine oil, gearbox oil, fuel system, battery, external power, engine cleaning and coolant.
+
+54. Section 8 of the supplement is titled:
+*a. Airplane Handling, Servicing and Maintenance
+b. Weight and Balance
+c. Description and Operation of the Airplane and Its Systems
+d. Performance
+Explanation: Section 8 is Airplane Handling, Servicing and Maintenance.
+
+55. Which of the following is covered in Section 8?
+a. Cabin heating
+b. Fuel selector description
+*c. Battery service
+d. Alternator warning logic
+Explanation: Battery service is a Section 8 topic. The other topics are described in Section 7.
+
+56. The amber "Water Level" caution light comes on on the ground. The pilot should:
+a. Ignore it
+*b. Not fly and inform the maintenance company
+c. Top up with engine oil
+d. Reset the FADEC
+Explanation: The light indicates low coolant level. Section 8 says to inform maintenance immediately about a low coolant level.
+
+57. The Archer III's TAE 125-02-114 engine is manufactured by:
+*a. Technify Motors GmbH
+b. Textron Lycoming
+c. Continental Motors
+d. Rotax
+Explanation: The supplement cover shows Technify Motors GmbH as the issuer for the TAE 125-02-114 installation.
+
+58. The supplement applies when the TAE 125-02-114 is installed under:
+a. FAA STC SA1234
+*b. EASA STC 10014364
+c. EASA TC A.123
+d. DGCA STC 4432
+Explanation: The supplement must be attached to the EASA approved POH when the installation is in accordance with EASA STC 10014364.
+
+59. The supplement must be attached to the:
+a. Maintenance manual
+b. Logbook
+*c. EASA approved Pilot's Operating Handbook
+d. G1000 Pilot's Guide
+Explanation: It must be attached to the EASA approved POH when the TAE 125-02-114 installation has been installed.
+
+60. Gearbox oil level is checked differently from engine oil in that:
+a. Both use a dip stick
+*b. Engine oil uses a dip stick and gearbox oil uses a viewing glass
+c. Both use a viewing glass
+d. Gearbox oil is checked on the CED
+Explanation: Engine oil is checked with a dip stick and gearbox oil through a viewing glass.
+
+61. True or false: pilots should routinely top up gearbox oil between service intervals.
+a. True
+*b. False
+Explanation: Normally a refill of coolant or gearbox oil between service intervals is not necessary. If levels are low, inform maintenance.
+
+62. Which two cowling doors are mentioned for fluid checks?
+a. Lower left and rear
+*b. Upper right (dip stick) and left front (gearbox)
+c. Upper left and lower right
+d. Both on the right side
+Explanation: The dip stick is behind the upper right door and the gearbox viewing glass behind the left front door.
+
+63. Which item is replaced regularly together with coolant checks?
+a. Spark plugs
+b. Magnetos
+*c. Hoses
+d. Glow plugs
+Explanation: Regular checks and exchanges of coolant and hoses are performed per OM-02-02.
+
+64. The propeller must be cleaned of:
+*a. Dirt and oil regularly
+b. Ice before every flight only
+c. Dust once a year
+d. Paint after every flight
+Explanation: Clean the propeller regularly from dirt and oil.
+
+65. Which statement about propeller spinner handling is correct?
+a. It may be used as a towing handle
+b. It may be used for pushing the aircraft backwards
+*c. It must not be used to push or pull the aircraft
+d. It may be used only with two people
+Explanation: Do not push or pull the aircraft on the propeller spinner.
+
+66. The gearbox filter upstream of the pump and the microfilter in the CSU are serviced:
+*a. Regularly, according to OM-02-02
+b. Only on failure
+c. By the pilot before each flight
+d. Never
+Explanation: Regular checks as well as oil and filter exchanges follow OM-02-02, see also AMM-40-02.
+
+67. What is the preflight consequence of the Section 8 WARNING?
+a. A reduced power start
+*b. No engine start when any fluid level is below minimum
+c. A reduced fuel load
+d. A longer warm-up
+Explanation: The engine must not be started in any case when fluid levels are below the minimum marking.
+
+68. The 170 l fuel limit applies when the Archer III is fuelled with:
+a. AVGAS only
+*b. Jet A-1 or Diesel
+c. MOGAS only
+d. Any fuel
+Explanation: The reduced capacity applies due to the higher specific density of Jet A-1 or Diesel.
+
+69. Which fluid has a drain screw at the lowest point?
+a. Engine oil pan
+*b. Gearbox
+c. Expansion tank
+d. Fuel filter module
+Explanation: The gearbox drain screw is at the lowest point of the gearbox. The engine oil drain screw is on the lower left side of the oil pan.
+
+70. The fuel type used should be:
+*a. Recorded in the log-book
+b. Mixed freely
+c. Changed every flight
+d. Unrecorded
+Explanation: Section 8 recommends entering the type of fuel into the log-book.
+
+71. Which statement about engine oil capacity is correct?
+a. 2 - 3 l
+*b. 4.5 - 6 l
+c. 8 - 10 l
+d. 10 - 12 l
+Explanation: The engine is filled with 4.5 - 6 l of engine oil.
+
+72. In case of low coolant or gearbox oil levels, who should be informed?
+a. The airline operations
+*b. The maintenance company
+c. The fuel supplier
+d. The propeller manufacturer
+Explanation: The CAUTION says to inform the maintenance company immediately.
+
+73. Which action protects the propeller from nicks?
+*a. Avoid high RPM on stationary ground runs
+b. Run at full power on gravel
+c. Park nose-up
+d. Use a spinner cover only
+Explanation: Avoid high propeller RPM on stationary ground runs to avoid stone nicks.
+
+74. Which of the following requires the battery switch ON?
+a. Engine start with external power
+*b. Charging the battery with external power
+c. Gearbox oil check
+d. Propeller cleaning
+Explanation: To charge the battery with external power, the battery switch must be ON.
+
+75. Which components are covered under the Section 8 heading FUEL SYSTEM?
+a. Fuel quantity indication
+*b. Fuel filter checks and exchanges, approved fuels, capacity and refuelling
+c. Fuel selector description
+d. Fuel temperature sensor wiring
+Explanation: Section 8 FUEL SYSTEM covers the regular filter checks, Jet A-1 or Diesel, the reduced capacity, placards and the refuelling recommendation.
+
+76. What is the correct sequence for a preflight fluid check approach?
+a. Start first, check later
+*b. Check levels (engine oil, gearbox oil, coolant) and do not start if below minimum
+c. Check only the fuel
+d. Check only the oil
+Explanation: Section 8 requires fluid levels to be above the minimum marking before starting the engine.
+`);
+registerChapterText("technical-specific", "PA-28-S7", "PA-28-181 G1000 – Section 7: Description & Operation", `
+1. Which statement correctly describes the fuel system of the Archer III with the TAE 125-02-114?
+a. It uses new auxiliary tanks and no additional sensors
+b. It uses a gravity-fed system without any pumps
+*c. It includes the original PA-28 fuel tank with additional sensors for fuel temperature and "Low Level" warning
+d. It uses a carburetor fed by a mechanical pump only
+Explanation: Section 7 says the fuel system includes the original fuel tank of the Piper PA-28. Sensors for fuel temperature and "Low Level" warning are added.
+
+2. Which component is shown in the fuel system scheme (Figure 7-2)?
+a. Fuel primer
+b. Mixture control
+*c. Fuel cooler
+d. Carburetor
+Explanation: Figure 7-2 shows the fuel cooler, check valve, fuel filter module and pre-heater, electric fuel pump and fuel selector valve. It also shows the tank vent line, fuel temperature sensor and level warning.
+
+3. The wiring schematic of the PA-28-181 Archer III with G1000 (page 1) is shown in:
+a. Figure 7-2
+b. Figure 7-15a
+*c. Figure 7-4
+d. Figure 7-16
+Explanation: Figure 7-4 is the wiring schematic page 1, and Figure 7-5 is page 2. Figure 7-3 is the basic wiring with alternator switch and FADEC backup battery.
+
+4. The overhead panel of the PA-28-181 Archer III with G1000 is shown in:
+*a. Figure 7-15d
+b. Figure 7-15a
+c. Figure 7-15c
+d. Figure 7-1
+Explanation: Figure 7-15d is the Overhead Panel PA-28-181 Archer III with G1000. Figure 7-15e is the Archer III G1000 panel example.
+
+5. Figure 7-16 of Section 7 shows the:
+a. Fuel system
+b. Electrical system
+*c. Cooling system
+d. Thrust lever
+Explanation: Figure 7-16 is the cooling system scheme, with the thermostat positions and the heating circuit.
+
+6. Which control on the panel is used to start the engine?
+a. Force B switch
+b. Engine Master
+*c. Starter push button
+d. FADEC test knob
+Explanation: Item (2) on the panel is the "Starter" push button for the starter.
+
+7. Why is the Main Bus required to be ON?
+a. To power the cabin heater
+*b. To run the FADEC and engine with battery/alternator in the event of electrical system malfunctions
+c. To charge the backup battery only
+d. To start the engine from external power
+Explanation: Section 7 says the Main Bus is required to run the FADEC and engine with the battery/alternator in the event of electrical system malfunctions.
+
+8. Which electrical components are part of the engine installation itself?
+a. A magneto and a generator
+*b. An electrical self starter and an alternator
+c. A vacuum pump and a magneto
+d. A starter generator and spark plugs
+Explanation: The engine has an electrical self starter and an alternator.
+
+9. Which conventional engine instruments are N/A on the Archer III with the TAE installation?
+a. Propeller speed and coolant temperature
+*b. The engine instruments for oil temperature, oil pressure and fuel pressure
+c. Gearbox temperature and load
+d. Fuel flow and voltage
+Explanation: The CED 125 replaces them. The original engine instruments for oil temperature, oil pressure and fuel pressure are N/A.
+
+10. Which instrument shows the gearbox temperature?
+a. AED 125 SR
+b. Standby instrument
+*c. CED 125
+d. Ammeter only
+Explanation: The CED 125 shows propeller speed, oil pressure, oil temperature, coolant temperature, gearbox temperature and load.
+
+11. Item (1) on the panel, "Engine Master", is the:
+*a. Master switch for the engine
+b. Master switch for the avionics
+c. Switch for the main battery
+d. Switch for the electric fuel pump
+Explanation: "Engine Master" is the master switch for the engine. It controls both FADEC components and the alternator excitation battery.
+
+12. The warm air for cabin heating and windscreen defrosting comes from:
+a. An exhaust shroud
+b. An electric heater
+*c. The heat exchanger of the engine cooling system
+d. The turbocharger
+Explanation: Warm air is delivered from the heat exchanger of the TAE 125-02-114 cooling system.
+
+13. In an emergency (Section 3), the cabin heat is stopped by:
+a. Switching off the Engine Master
+*b. Closing the "Shut-off Cabin Heat" control knob
+c. Opening the alternate air door
+d. Switching the fuel selector OFF
+Explanation: In emergencies, the "Shut-off Cabin Heat" knob has to be closed according to the Section 3 procedures.
+
+14. The FADEC test knob on the light panel is used for:
+a. Testing the glow plugs only
+b. Switching to B-FADEC
+*c. Testing and resetting FADEC warnings
+d. Controlling the alternator
+Explanation: The FADEC test knob (master warning switch) is pressed for at least 2 seconds to reset a FADEC warning. The reset outcome depends on the warning category.
+
+15. After a FADEC reset on the G1000, the message text changes to:
+a. Green text on black background
+b. White text on blue background
+*c. Red text on black background
+d. Amber text on grey background
+Explanation: On the G1000, the message text changes to red text on black background after the reset.
+
+16. The Alternator Excitation Battery is switched by the:
+a. Battery switch
+b. Alternator switch
+*c. Engine Master switch
+d. Main Bus switch
+Explanation: The Engine Master controls the two FADEC components and the alternator excitation battery with two independent contacts.
+
+17. Which statement about the electric fuel pump is correct?
+*a. It supports fuel flow to the filter module if required
+b. It is the only pump that supplies the rail
+c. It is the high pressure pump
+d. It runs only when the Engine Master is OFF
+Explanation: The electric pump supports the flow to the filter module if required. The engine-driven feed pump and high pressure pump supply the rail.
+
+18. The "AED" caution light on the light panel is:
+a. Red
+*b. Amber
+c. Green
+d. Blue
+Explanation: The AED and CED caution lights are amber.
+
+19. The "CED" caution light on the light panel refers to the:
+a. Alternator
+b. Electric fuel pump
+c. Glow plugs
+*d. CED 125 instrument
+Explanation: The CED caution light (amber) is for the CED 125. It is tested and confirmed with the CED/AED Test/Confirm knob.
+
+20. Coolant temperature is 90°C. Where does the coolant flow?
+a. Small circuit only
+b. Large circuit and radiator only
+*c. Small and large circuits simultaneously
+d. Heating circuit only
+Explanation: Between 84 and 94°C the coolant flows through both circuits at the same time.
+
+21. Coolant temperature is 100°C. Where does the coolant flow?
+*a. Complete volume through the large circuit and the radiator
+b. Small circuit only
+c. Half through each circuit
+d. Gearbox oil cooler only
+Explanation: Above 94°C the whole coolant volume flows through the large circuit and the radiator.
+
+22. Coolant temperature is 80°C. Where does the coolant flow?
+a. Large circuit and radiator
+b. Both circuits
+*c. Exclusively through the small circuit
+d. Through the expansion tank only
+Explanation: Up to 84°C the coolant flows exclusively through the small circuit.
+
+23. The main battery and the alternator both fail. What keeps the FADEC powered?
+*a. The FADEC backup battery, which supplies A-FADEC
+b. The B-FADEC internal battery
+c. The alternator excitation battery
+d. External power
+Explanation: The backup battery ensures A-FADEC supply if the battery and alternator fail. Operation for 30 minutes has been demonstrated.
+
+24. The engine runs on the FADEC backup battery only. The pilot activates the Force B switch. What happens?
+a. The engine switches to B-FADEC
+b. Power increases
+c. Nothing happens
+*d. The engine shuts down
+Explanation: Only A-FADEC is connected to the backup battery. Activating Force B in this condition shuts down the engine.
+
+25. The Engine Master is switched OFF in flight. What happens?
+a. The engine continues on the alternator
+*b. The FADEC loses power and the engine shuts down
+c. The engine continues on B-FADEC
+d. Only the avionics shut down
+Explanation: Switching the Engine Master off disconnects FADEC power, and the engine shuts down.
+
+26. Which statement about the fuel selector valve is correct?
+a. It has a BOTH position
+b. It can be moved to OFF without any additional action
+*c. It has LEFT, RIGHT and OFF, and the safety knob must be lifted for OFF
+d. It is on the overhead panel
+Explanation: The fuel selector is on the left side panel forward of the pilot's seat, with LEFT, RIGHT and OFF. The safety knob must be lifted to select OFF.
+
+27. Which statement about the alternate air door is correct?
+a. It is operated automatically by the FADEC
+*b. It can be opened by the pilot in case of a blocked air filter
+c. It increases cabin heat
+d. It replaces the Engine Master switch
+Explanation: The alternate air door was added to the installation and is opened by the pilot, with the control to the right of the Thrust Lever.
+
+28. Which fuel does Section 7 prescribe for the TAE 125-02-114 to be used exclusively?
+a. AVGAS 100LL
+b. MOGAS
+c. Jet A-1 only
+*d. Diesel according to DIN EN 590
+Explanation: Section 7 states that Diesel according to DIN EN 590 has to be used exclusively. Approved fuels are listed in Section 2.
+
+29. Why is a thermostat-controlled fuel pre-heater installed upstream of the filter module?
+a. To cool the fuel
+*b. To counter paraffin formation in the fuel at low temperatures
+c. To increase fuel density
+d. To prime the engine
+Explanation: Diesel and kerosene tend to form paraffin at low temperatures. The pre-heater and the warm return fuel counter this.
+
+30. The CED shows a "Load" of 100%. This means:
+a. The fuel tanks are full
+*b. The engine delivers its maximum available power
+c. The alternator is fully charged
+d. The propeller is at fine pitch
+Explanation: "Load" describes the available percentage of maximum engine power.
+
+31. How many redundant FADEC components (channels) does the engine have?
+a. One
+*b. Two (A and B)
+c. Three
+d. Four
+Explanation: The system has two redundant FADEC components, A and B. Both are switched by the Engine Master.
+`);
+// ============================================================================
+// Garmin G1000 NXi Question Bank — Formatted for Cadet Site (Batch 01)
+// Drop this file into /data/g1000-nxi.js and include <script src="data/g1000-nxi.js"></script> in bank.html
+// Total: 105 Questions across 5 Chapters (20+ per chapter)
+// ============================================================================
+
+registerChapterText("technical-specific", "G1000-S1", "Garmin G1000 NXi – Section 1: System Overview", `
+1. Which Line Replaceable Unit (LRU) is configured as the Primary Flight Display (PFD) in the G1000 NXi system?
+*a. GDU 1050
+b. GDU 1054
+c. GIA 63W
+d. GSU 75
+Explanation: The GDU 1050 is configured as the Primary Flight Display (PFD), while the GDU 1054 is configured as the Multi-Function Display (MFD).
+
+2. Which Line Replaceable Unit (LRU) is configured as the Multi-Function Display (MFD) in the G1000 NXi system?
+a. GDU 1050
+*b. GDU 1054
+c. GMA 1347
+d. GEA 71
+Explanation: The GDU 1054 serves as the Multi-Function Display (MFD) and communicates with the PFD and #2 GIA 63W via High-Speed Data Bus (HSDB) Ethernet.
+
+3. How do the two GIA 63W Integrated Avionics Units (IAUs) communicate with each other?
+a. Via a dedicated High-Speed Data Bus (HSDB) cross-link
+b. Through an RS-485 digital interface
+*c. They are not paired together and do not communicate with each other directly
+d. Via ARINC 429 dual-channel bus
+Explanation: Each GIA 63W is paired with its respective display (PFD or MFD) via HSDB Ethernet; the two GIA 63Ws are not paired together and do not communicate directly.
+
+4. Which LRU receives and processes signals from engine and airframe sensors for the Engine Indication System (EIS)?
+a. GSU 75
+*b. GEA 71
+c. GMU 44
+d. GTX 345R
+Explanation: The GEA 71 receives and processes signals from engine and airframe sensors and communicates with both GIA 63Ws using an RS-485 digital interface.
+
+5. From which unit does the GMU 44 Magnetometer receive its electrical power?
+a. Directly from the Essential Bus
+b. From the #1 GIA 63W
+*c. Directly from the GRS/ADAHRS unit
+d. From the GEA 71 Engine/Airframe Unit
+Explanation: The GMU 44 measures local magnetic field, receives power directly from the GRS/AHRS unit, and communicates via RS-485.
+
+6. Within how much time after system power-up should all system annunciations and initializing windows become operational?
+a. 15 seconds
+b. 30 seconds
+*c. 1 minute
+d. 3 minutes
+Explanation: Upon power-up, test annunciations appear while ADAHRS/AHRS initializes; all system annunciations should disappear typically within 1 minute.
+
+7. What action is required on the MFD Power-up Page after reviewing database currency and effective dates?
+a. Press the CLR key
+*b. Press the ENT key
+c. Press the FMS knob
+d. Press the MFD1 DB softkey
+Explanation: After reviewing the database effective dates and cycle numbers on the MFD Power-up Page, pressing the ENT key acknowledges the information and displays the Navigation Map Page.
+
+8. When the PFD fails and the system enters Reversionary Mode on the MFD, which radios are flagged as invalid (red X)?
+*a. NAV1 and COM1
+b. NAV2 and COM2
+c. Both NAV1/2 and COM1/2
+d. Transponder and GPS2
+Explanation: When the PFD fails, the #1 GIA 63W to PFD Ethernet interface is cut off, causing NAV1 and COM1 (provided by #1 GIA 63W) to be flagged invalid on the remaining display.
+
+9. How is Reversionary Mode manually activated and deactivated?
+a. By pressing and holding the CLR key for 2 seconds
+*b. By pressing the red DISPLAY BACKUP button on the GMA 1347 Audio Panel
+c. Through the Aux – System Setup 1 page
+d. By pulling the PFD circuit breaker
+Explanation: Pressing the red DISPLAY BACKUP button at the bottom of the GMA 1347 Audio Panel manually activates Reversionary Mode; pressing it again deactivates it.
+
+10. In normal operating mode, from which display can display and key backlighting be adjusted?
+*a. PFD only
+b. MFD only
+c. Either PFD or MFD independently
+d. Audio panel dimmer knob only
+Explanation: In normal operating mode, backlighting via the PFD Setup Menu can only be adjusted from the PFD. In reversionary mode, it can be adjusted from the remaining display.
+
+11. After how many seconds of inactivity do G1000 softkey sub-levels automatically revert to the previous softkey level?
+a. 15 seconds
+b. 30 seconds
+*c. 45 seconds
+d. 60 seconds
+Explanation: Sub-level softkeys automatically revert to the previous softkey level after 45 seconds of inactivity.
+
+12. Which softkey remains visible across all softkey levels on the PFD?
+a. CDI
+b. OBS
+*c. Alerts
+d. Map/HSI
+Explanation: The Alerts softkey is visible in all PFD softkey levels and turns black-on-white when messages remain after acknowledgement.
+
+13. On the Aux – System Status Page, how are active LRUs and failed LRUs indicated?
+a. Green circles and flashing yellow triangles
+*b. Green check marks and red or amber 'X's
+c. Cyan 'OK' and magenta 'FAIL' labels
+d. Solid white boxes and hollow boxes
+Explanation: Active LRUs are indicated by green check marks, while failed LRUs are indicated by red or amber 'X's on the Aux – System Status Page.
+
+14. If the Magnetometer (GMU 44) input fails while airborne, what happens to the ADAHRS/AHRS outputs on the PFD?
+a. Both attitude and heading become invalid
+*b. Attitude remains valid, while heading becomes invalid (red X)
+c. Heading remains valid using GPS track, while attitude becomes invalid
+d. Attitude and heading freeze at their last known values
+Explanation: When magnetometer input fails in flight, ADAHRS transitions to No-Magnetometer mode, maintaining valid pitch and roll attitude while flagging heading invalid with a red 'X'.
+
+15. What happens if air data input fails while the ADAHRS/AHRS is already operating in reversionary No-GPS mode?
+a. The system continues normally using magnetometer data alone
+*b. Both attitude and heading become invalid (indicated by red 'X' flags)
+c. Airspeed is replaced by GPS groundspeed
+d. Only vertical speed becomes invalid
+Explanation: While air data failure has no effect in normal mode, losing air data while in No-GPS mode removes external aiding and results in invalid attitude and heading (red 'X' flags).
+
+16. What are the RAIM protection limits for Oceanic/Enroute, Terminal, and Non-Precision Approaches respectively?
+a. 5.0 NM, 2.0 NM, and 1.0 NM
+*b. 2.0 NM, 1.0 NM, and 0.3 NM
+c. 2.0 NM, 0.5 NM, and 0.1 NM
+d. 1.0 NM, 0.3 NM, and 0.1 NM
+Explanation: RAIM ensures position calculation within 2.0 NM for oceanic/enroute, 1.0 NM for terminal, and 0.3 NM for non-precision approaches.
+
+17. On the Aux – GPS Status Page, what does a hollow satellite signal strength bar indicate?
+a. The receiver has excluded the satellite due to a fault
+*b. The receiver has found the satellite and is collecting 30-second orbital data
+c. The satellite is actively being used in the 3D differential solution
+d. The satellite signal is below the minimum elevation mask
+Explanation: A hollow bar indicates the receiver has found the satellite and is collecting its 30-second data transmission; once collected, it turns light cyan (usable) or green (in use).
+
+18. On the GPS Status Page, what does a checkered satellite signal strength bar indicate?
+a. Differential WAAS/EGNOS correction active
+*b. Receiver has excluded the satellite via Fault Detection and Exclusion (FDE)
+c. Satellite is directly overhead (90° elevation)
+d. SBAS is disabled by the pilot
+Explanation: A checkered bar indicates the GPS receiver has excluded that satellite using Fault Detection and Exclusion (FDE).
+
+19. How frequently is the International Geomagnetic Reference Field (IGRF) Magnetic Field Variation Database updated?
+a. Every 28 days (AIRAC cycle)
+b. Annually
+*c. Approximately every 5 years
+d. Every 10 years
+Explanation: The Magnetic Field Variation Database derived from IGRF is updated approximately every 5 years; the system prompts on startup when an update is available.
+
+20. What action occurs when pressing and holding the CLR key for 2 seconds on the MFD?
+a. Deletes the active flight plan
+b. Resets all system setup defaults
+*c. Quickly displays the MFD Navigation Map Page
+d. Acknowledges all CAS warnings
+Explanation: Pressing and holding the CLR (DFLT MAP) key on the MFD returns the display directly to the Navigation Map Page.
+
+21. What is the correct procedure before inserting or removing an SD card from the GDU 1050/1054 bezel slots?
+a. Place the PFD in Reversionary Mode first
+*b. Ensure the system is powered off before inserting the SD card
+c. Pull the #1 GIA 63W circuit breaker
+d. Press the ENT key while sliding the card in
+Explanation: The G1000 NXi Pilot's Guide specifically notes to ensure the system is powered off before inserting an SD card into the upper-right bezel slots.
+`);
+
+registerChapterText("technical-specific", "G1000-S2", "Garmin G1000 NXi – Section 2: Flight Instruments", `
+1. What does the magenta Airspeed Trend Vector on the PFD airspeed tape indicate?
+a. Maximum structural cruising speed (Vno)
+*b. Predicted indicated airspeed in 6 seconds at the current rate of acceleration/deceleration
+c. Best angle of climb speed (Vx)
+d. True Airspeed (TAS) corrected for density altitude
+Explanation: The magenta Airspeed Trend Vector extends from the tip of the airspeed pointer to show the approximate indicated airspeed in 6 seconds at the current acceleration/deceleration rate.
+
+2. What happens to the indicated airspeed pointer box when the aircraft reaches or exceeds Never Exceed Speed (Vne)?
+a. It flashes amber for 5 seconds
+*b. The pointer changes from black to red
+c. The airspeed tape disappears
+d. A voice alert announces "Overspeed"
+Explanation: The indicated airspeed pointer remains black until reaching Vne, at which point it becomes red (and the speed tape above Vne shows a red/white barber pole).
+
+3. When indicated airspeed is below 20 knots, how are enabled Vspeed Reference Bugs (GLIDE, Vr, Vx, Vy) displayed on the PFD?
+a. They remain hidden until rotation speed
+*b. They appear in a list at the bottom of the airspeed tape ordered from highest to lowest
+c. They flash cyan on the HSI
+d. They are only visible on the MFD Engine page
+Explanation: Below 20 KIAS, enabled Vspeed Reference Bugs and their numeric values appear in a list at the bottom of the airspeed tape, ordered from highest to lowest.
+
+4. When a Vspeed reference value has been modified by the pilot from its default setting, what symbol appears next to the speed in the References Window?
+a. A plus sign (+)
+*b. An asterisk (*)
+c. A cyan triangle
+d. The letter 'M'
+Explanation: When a Vspeed value is changed from its default value in the References Window, an asterisk (*) appears next to the speed.
+
+5. On the PFD Attitude Indicator, at what pitch angles do red extreme-pitch warning chevrons first appear?
+a. +30° nose up and -20° nose down
+b. +45° nose up and -25° nose down
+*c. +50° nose up and -30° nose down
+d. +60° nose up and -40° nose down
+Explanation: Red chevrons pointing toward the horizon warn of extreme pitch starting at 50° above and 30° below the horizon line.
+
+6. Beyond what pitch or bank angles does the PFD automatically declutter non-essential windows, softkeys, and readouts during an unusual attitude?
+a. Pitch > +20°/-15° or Bank > 45°
+*b. Pitch > +30°/-20° or Bank > 65°
+c. Pitch > +40°/-30° or Bank > 60°
+d. Pitch > +50°/-30° or Bank > 75°
+Explanation: If pitch exceeds +30°/-20° or bank exceeds 65°, non-essential PFD items (Inset Map, OAT, Wind, Selected HDG/CRS, softkeys, lower-right windows) are removed.
+
+7. Why does the G1000 NXi Pilot's Guide issue a WARNING against using a QFE altimeter setting?
+a. The baro knob cannot dial below 29.00 in Hg
+*b. System functions (such as terrain/TAWS and VNV) will not operate properly with QFE; use only QNH or standard pressure
+c. QFE causes the ADAHRS to enter Dead Reckoning mode
+d. QFE automatically disables the altitude alerter
+Explanation: Garmin warns not to use a QFE altimeter setting because system functions rely on height above mean sea level (QNH) or standard pressure (29.92 in Hg / 1013 hPa).
+
+8. What visual and aural alerts occur when the aircraft passes within 200 feet of the Selected Altitude?
+a. Black text on cyan background flashing for 5 seconds, no tone
+*b. Aural tone + Selected Altitude changes to cyan text on a black background and flashes for 5 seconds
+c. Two aural chimes + Selected Altitude turns solid red
+d. Voice callout "Altitude" + white flashing box
+Explanation: Passing 1000 ft triggers black-on-cyan flashing (no tone); passing within 200 ft triggers an aural tone and cyan-on-black flashing for 5 seconds; deviating ±200 ft after capture triggers an aural tone and amber-on-black flashing.
+
+9. On an ILS approach, what is displayed to the left of the altimeter if a localizer frequency is tuned without a valid glideslope signal?
+a. A hollow gray diamond
+b. A red 'X' over the altimeter
+*c. "NO GS" in place of the glideslope diamond
+d. A flashing amber "LOC ONLY" box
+Explanation: When a localizer frequency is tuned and no glideslope is present, "NO GS" is displayed in place of the green glideslope diamond.
+
+10. On an SBAS GPS approach with vertical guidance, what indicates the Glidepath Indicator is in preview mode versus active?
+a. Cyan diamond = preview; green diamond = active
+*b. Hollow gray diamond = preview; solid magenta diamond = active
+c. Flashing white diamond = preview; solid cyan diamond = active
+d. Magenta chevron = preview; green chevron = active
+Explanation: A hollow gray diamond represents a preview of the glidepath while inbound to the FAF; it turns into a solid magenta diamond once the FAF becomes the active waypoint.
+
+11. What triggers the black-on-amber "LOW ALT" annunciation to the right of the PFD roll scale?
+a. Descending below 500 ft AGL anywhere
+*b. Being at least 164 feet below the prescribed FAF altitude when the FAF is the active waypoint on an SBAS vertical approach
+c. Deviating 100 feet below MDA/DH
+d. Flying within 1000 feet of terrain without TAWS-B
+Explanation: On an active GPS SBAS vertical approach with the FAF active, "LOW ALT" appears if current altitude is at least 164 ft below the prescribed FAF altitude.
+
+12. What sequence of visual and aural cues occurs when descending toward a set Barometric Minimum Descent Altitude (BARO MIN)?
+a. Amber at 1000 ft, red at 100 ft, triple chime at MDA
+*b. Cyan within 2500 ft, white within 100 ft, amber + "Minimums, Minimums" voice alert at MDA/DH
+c. Green within 2000 ft, cyan within 500 ft, double chime at MDA/DH
+d. Flashing white within 500 ft, solid red at MDA/DH
+Explanation: BARO MIN box/bug appears cyan within 2500 ft, turns white within 100 ft, and turns amber with a "Minimums, Minimums" voice alert upon reaching MDA/DH.
+
+13. How are VOR1/LOC1 and VOR2/LOC2 course pointers visually distinguished on the PFD HSI?
+a. VOR1 is cyan; VOR2 is green
+*b. VOR1/LOC1 is a green single-line arrow; VOR2/LOC2 is a green double-line arrow
+c. VOR1 is solid; VOR2 is dashed
+d. VOR1 has a hollow arrowhead; VOR2 has a solid arrowhead
+Explanation: GPS is a magenta single-line arrow, VOR1/LOC1 is a green single-line arrow, and VOR2/LOC2 is a green double-line arrow.
+
+14. What turn rate is indicated when the magenta Turn Rate Trend Vector stops exactly at the standard turn rate tick mark above the HSI?
+a. 1.5° per second (9° heading change in 6 seconds)
+*b. 3° per second (18° predicted heading change in 6 seconds)
+c. 4° per second (24° heading change in 6 seconds)
+d. 6° per second (36° heading change in 6 seconds)
+Explanation: A standard-rate turn (3°/sec) aligns the 6-second Turn Rate Trend Vector with the standard turn rate tick mark (18° change in 6 seconds). Above 4°/sec, an arrowhead appears and prediction is invalid.
+
+15. What are the automatic GPS CDI full-scale deflections for Departure (DPRT), Terminal (TERM), Enroute (ENR), and Missed Approach (MAPR)?
+a. 1.0 NM, 2.0 NM, 5.0 NM, and 1.0 NM
+*b. 0.3 NM, 1.0 NM, 2.0 NM, and 0.3 NM
+c. 0.3 NM, 0.5 NM, 1.0 NM, and 0.3 NM
+d. 0.5 NM, 1.0 NM, 2.0 NM, and 1.0 NM
+Explanation: Automatic GPS CDI scaling is 0.3 NM in Departure and Missed Approach, 1.0 NM in Terminal, and 2.0 NM in Enroute/Oceanic.
+
+16. When does the G1000 NXi automatically switch the CDI navigation source from GPS to LOC on a loaded ILS/LOC approach?
+a. As soon as the approach is loaded into the flight plan
+*b. When FAF is the active leg, < 15 NM from FAF, moving toward FAF, valid LOC tuned, and GPS CDI < 1.2x full-scale deflection
+c. Only when the pilot presses the CDI softkey manually
+d. Exactly 2.0 NM prior to the Final Approach Fix
+Explanation: All five conditions (ILS/LOC loaded, FAF active leg < 15 NM away, moving toward FAF, valid LOC frequency tuned, and GPS CDI < 1.2x full-scale deflection) must be met for automatic GPS-to-LOC switching.
+
+17. What happens to waypoint sequencing and VNV when OBS Mode is enabled on the PFD?
+a. Waypoints sequence twice as fast and VNV climbs automatically
+*b. Automatic waypoint sequencing is suspended and VNV is inhibited
+c. The CDI switches from GPS to VOR1
+d. The active flight plan is deleted
+Explanation: Enabling OBS Mode suspends automatic sequencing of GPS flight plan waypoints (retaining the active waypoint as reference) and inhibits Vertical Navigation (VNV).
+
+18. When crossing the Missed Approach Point (MAP), what annunciation appears on the HSI and what happens to the OBS softkey?
+a. "MAPR" appears and the OBS softkey becomes dimmed
+*b. "SUSP" appears on the HSI and the OBS softkey changes to "SUSP" with a green annunciator
+c. "GO AROUND" flashes in amber on the PFD
+d. The CDI automatically switches to NAV1
+Explanation: Crossing the MAP suspends automatic waypoint sequencing, displaying "SUSP" on the HSI and changing the OBS softkey to "SUSP" (green annunciator).
+
+19. What colors are the Outer (O), Middle (M), and Inner (I) Marker Beacon annunciations displayed to the left of the altimeter?
+a. O = Amber, M = Cyan, I = Green
+*b. O = Cyan, M = Amber, I = White
+c. O = Blue, M = White, I = Amber
+d. O = Green, M = Amber, I = Red
+Explanation: Outer marker (O) is cyan, middle marker (M) is amber, and inner marker (I) is white; visual marker annunciations operate independently of audio and cannot be turned off.
+
+20. When the G1000 enters GPS Dead Reckoning (DR) Mode, what happens to the CDI and PFD navigation readouts?
+a. The CDI turns solid green and all readouts flash red
+*b. The CDI is removed on GPS, and Current Track bug, Wind Data, GS, Bearing distances, GPS bearing pointers, and DTK turn amber
+c. The PFD switches to Reversionary Mode automatically
+d. Only the OAT readout turns amber
+Explanation: In Dead Reckoning (DR) mode, the GPS CDI is removed and projected navigation data (Track bug, Wind, GS, Bearing distances/pointers, and DTK) turn amber to alert the pilot of degraded accuracy.
+`);
+
+registerChapterText("technical-specific", "G1000-S3", "Garmin G1000 NXi – Section 3 & PA-28 Archer DX EIS", `
+1. Where is the Engine Indication System (EIS) strip normally displayed in normal operating mode?
+a. On the right side of the PFD
+*b. On the left side of the MFD
+c. Across the bottom of the MFD above the softkeys
+d. On the Garmin G5 standby display
+Explanation: In normal mode, the EIS occupies the left side of the MFD (and moves to the left side of the remaining display in Reversionary Mode).
+
+2. In the Piper PA-28-181 Archer DX (TAE 125-02-114) G1000 EIS, what is the green operating range and red warning threshold for Propeller Tachometer (RPM)?
+a. 0–2700 RPM green; >2700 RPM red
+*b. 0–2300 RPM green; >2300 RPM red
+c. 890–2500 RPM green; >2500 RPM red
+d. 1000–2400 RPM green; >2400 RPM red
+Explanation: Per the PA-28-181 TAE 125-02-114 G1000 Supplement Table 2-2b, RPM is green from 0–2300 RPM and red above 2300 RPM.
+
+3. In the Archer DX G1000 EIS, what are the Oil Pressure (bar) green and amber ranges during flight (above IDLE)?
+a. 0–1.1 bar green; 1.2–5.1 bar amber
+*b. 1.2–2.2 bar amber; 2.3–5.1 bar green; 5.2–6.5 bar amber; >6.5 bar red
+c. 2.0–4.0 bar green; >4.0 bar red
+d. 1.0–6.0 bar green; >6.0 bar red
+Explanation: Above idle, oil pressure is red 0–1.1 bar, amber 1.2–2.2 bar, green 2.3–5.1 bar, amber 5.2–6.5 bar, and red >6.5 bar.
+
+4. What is the green normal operating range for Coolant Temperature on the Archer DX G1000 EIS?
+a. 40°C to 90°C
+*b. 60°C to 100°C
+c. 50°C to 129°C
+d. 70°C to 115°C
+Explanation: Coolant temperature is red < -32°C, amber -32°C to +59°C, green 60°C to 100°C, amber 101°C to 105°C, and red > 105°C.
+
+5. What is the green normal operating range and red warning threshold for Oil Temperature on the Archer DX G1000 EIS?
+a. 60°C to 100°C green; >105°C red
+*b. 50°C to 129°C green; 130°C to 140°C amber; >140°C red
+c. 40°C to 115°C green; >120°C red
+d. 50°C to 150°C green; >150°C red
+Explanation: Oil temperature is green from 50°C to 129°C, amber from 130°C to 140°C, and red above 140°C.
+
+6. What is the maximum operating temperature limit (red range) for Gearbox Temperature on the Archer DX G1000 EIS?
+a. > 105°C
+b. > 115°C
+*c. > 120°C
+d. > 140°C
+Explanation: Gearbox temperature is green below 115°C, amber from 115°C to 120°C, and red above 120°C.
+
+7. How does the G1000 EIS Fuel Calculation totalizer (GAL Used / GAL REM) determine fuel remaining?
+a. Directly from the float-type fuel quantity sensors in each wing tank
+*b. By subtracting calculated fuel flow from the pilot-entered/reset starting fuel quantity
+c. By weighing the main landing gear oleo struts
+d. From the FADEC high-pressure rail return sensor
+Explanation: The G1000 NXi Pilot's Guide explicitly notes that fuel calculations (GAL Used / GAL REM) do not use the aircraft fuel quantity indicators; they are computed from fuel flow since the last reset.
+
+8. On the MFD Navigation Map, what do the solid green circle, dashed green circle, and solid amber circle of the Fuel Range Ring represent?
+a. 10 NM, 25 NM, and 50 NM distance rings
+*b. Solid green = range to zero fuel; dashed green = range to reserve fuel; solid amber = currently operating on reserve fuel
+c. Green = glide range; amber = terrain clearance
+d. Solid green = VOR range; dashed green = DME range
+Explanation: The solid green circle indicates range until total fuel depletion, the dashed green circle indicates range until reserve fuel remains, and a solid amber circle indicates the aircraft is on reserve fuel.
+
+9. On the Archer DX G1000 EIS, what is the green operating range for Electrical System Voltage?
+a. 12.6 V to 14.0 V
+b. 22.0 V to 24.9 V
+*c. 25.0 V to 29.9 V
+d. 28.0 V to 32.0 V
+Explanation: For the 28V Archer DX G1000 system (Table 2-2b), electrical system voltage is red 0–24.9 V, green 25.0–29.9 V, and red ≥ 30.0 V.
+
+10. What is the green operating range and red warning threshold for Alternator Current on the Archer DX G1000 EIS?
+*a. 0–52 A green; 53–60 A amber; >60 A red
+b. 0–70 A green; 71–85 A amber; >85 A red
+c. 0–84 A green; 85–90 A amber; >90 A red
+d. 0–100 A green; >100 A red
+Explanation: Per Table 2-2b for the G1000 Archer DX, Alternator Current is green 0–52 A, amber 53–60 A, and red > 60 A.
+
+11. In the G1000 CAS system, how are Warning, Caution, and Advisory messages visually presented before acknowledgement?
+a. Warning = solid amber; Caution = solid white; Advisory = cyan
+*b. Warning = flashing red/white inverse; Caution = black text on yellow background; Advisory = white text on black background
+c. Warning = red text on yellow; Caution = white text on red; Advisory = green text
+d. All three flash in red until the Alerts softkey is pressed
+Explanation: Warnings flash between white-on-red and red-on-white (accepted via Master Warning), Cautions are black-on-yellow (accepted via Master Caution), and Advisories are white-on-black (info only).
+
+12. What aural chimes accompany G1000 Master Warning, Master Caution, and Advisory CAS messages in the PA-28-181?
+a. Continuous horn for Warning; single chime for Caution
+*b. Repeating 3 chimes for Warning; non-repeating 2 chimes for Caution; non-repeating single chime for Advisory
+c. Voice callout for all CAS messages
+d. Two chimes for Warning; one chime for Caution
+Explanation: Master Warning triggers a repeating 3-chime alert, Master Caution triggers a non-repeating 2-chime alert (suppressed for PITOT HT OFF), and Advisory triggers a single chime.
+
+13. Which G1000 CAS Warning message is generated if the alternator fails while the ALTR switch is ON?
+a. ALT OUT
+*b. ALTR FAIL
+c. ELEC BUS FAIL
+d. GEN OFF
+Explanation: Alternator failure as determined by the voltage regulator generates the red CAS Warning "ALTR FAIL".
+
+14. Which G1000 CAS Warning message illuminates if the engine starter motor remains energized for more than 30 seconds or while the engine is running?
+a. STARTER ON
+*b. START ENGD
+c. CRANK LIMIT
+d. FADEC START
+Explanation: "START ENGD" is a red CAS Warning triggered if the starter is engaged for >30 seconds or energized while the engine is running.
+
+15. Which G1000 CAS Caution message is generated when engine coolant level is low?
+a. WATER LVL
+*b. COOL LVL
+c. RAD LOW
+d. COOL TEMP
+Explanation: On conventional avionics it illuminates the "Water Level" light, whereas on the G1000 it generates the amber CAS Caution "COOL LVL".
+
+16. Which G1000 CAS Advisory message illuminates when the pilot selects the FORCE B switch or ECU B is active?
+a. FORCE B ON
+*b. ECU B ACTIVE
+c. FADEC B WARN
+d. BACKUP ECU
+Explanation: Selecting FORCE B generates the white CAS Advisory "ECU B ACTIVE" (while "GLOW ON" indicates the glow plugs are active).
+
+17. At what fuel tank levels are the amber Caution and red Warning CAS messages ("L FUEL QTY" / "R FUEL QTY") triggered in the PA-28-181 G1000?
+a. Caution ≤ 10 gal; Warning ≤ 5 gal
+*b. Caution ≤ 5 gal; Warning ≤ 3 gal
+c. Caution ≤ 8 gal; Warning ≤ 2 gal
+d. Caution ≤ 6 gal; Warning ≤ 1 gal
+Explanation: Individual tank low fuel triggers an amber Caution at ≤ 5 gallons and a red Warning at ≤ 3 gallons (total fuel triggers Caution at ≤ 10 gal and Warning at ≤ 6 gal).
+
+18. Which white CAS Advisory message appears if the left and right fuel tank quantities differ by 10 gallons or more?
+a. TANK DIFF
+*b. FUEL IMBAL
+c. L/R FUEL
+d. ASYM FUEL
+Explanation: "FUEL IMBAL" is a white CAS Advisory triggered when left and right tank fuel quantities differ by 10 gallons.
+
+19. What happens on an EIS gauge if sensory data to that instrument becomes invalid or unavailable?
+a. The gauge needle freezes at its last reading
+*b. A red 'X' is displayed across the instrument
+c. The gauge turns solid amber
+d. The MFD automatically powers down
+Explanation: If sensory data to any EIS instrument becomes invalid or unavailable, a red 'X' is displayed across that instrument field.
+
+20. Which MFD softkey sequence is used to reset the fuel totalizer remaining quantity (GAL REM) back to full capacity?
+a. Map Opt -> Detail -> RST Fuel
+*b. Engine -> System -> RST Fuel
+c. Alerts -> Fuel -> Zero
+d. FPL -> Menu -> Reset Fuel
+Explanation: Pressing Engine -> System -> RST Fuel on the MFD resets displayed fuel remaining (GAL REM) to maximum capacity and fuel used to zero.
+`);
+
+registerChapterText("technical-specific", "G1000-S4", "Garmin G1000 NXi – Section 4: Audio Panel & CNS", `
+1. Which Line Replaceable Unit (LRU) provides digital audio selection, intercom (ICS), marker beacon reception, and manual display reversionary control?
+a. GIA 63W
+*b. GMA 1347
+c. GTX 345R
+d. GDL 69A
+Explanation: The GMA 1347 integrates NAV/COM digital audio, intercom, marker beacon controls, clearance recorder, and the red DISPLAY BACKUP button.
+
+2. How does a pilot quickly load the emergency frequency (121.500 MHz) into the active COM frequency field?
+a. Press the XPDR VFR softkey
+*b. Press and hold the COM Frequency Transfer Key for 2 seconds
+c. Press the COM VOL/SQ knob twice
+d. Select COM3 MIC on the Audio Panel
+Explanation: Pressing and holding the COM Frequency Transfer Key for 2 seconds automatically tunes 121.500 MHz into the active COM frequency field.
+
+3. What color indicates which COM transceiver and which NAV radio are currently active for transmission and CDI navigation?
+a. Cyan
+*b. Green
+c. Magenta
+d. Amber
+Explanation: The selected active COM transceiver and active CDI NAV frequency are displayed in green; standby tuning boxes are outlined in cyan.
+
+4. What channel spacing options are supported by the G1000 NXi VHF COM transceivers?
+a. 25 kHz and 50 kHz
+*b. 25 kHz (760 channels) and 8.33 kHz (3040 channels)
+c. 8.33 kHz and 12.5 kHz only
+d. 10 kHz and 25 kHz
+Explanation: The COM radios support 25-kHz spacing (118.000–136.975 MHz) or 8.33-kHz spacing (118.000–136.990 MHz), configured on the Aux – System Setup 1 Page.
+
+5. What happens when the pilot presses the NAV VOL/ID knob on the PFD or MFD?
+a. Transfers standby and active NAV frequencies
+*b. Toggles the Morse code station identifier audio ON/OFF (displaying 'ID' next to active frequency)
+c. Switches tuning between NAV1 and NAV2
+d. Enables DME HOLD mode
+Explanation: Pressing the NAV VOL/ID knob turns Morse code identifier audio ON/OFF for the selected NAV tuning box, replacing the transfer arrow with a white "ID".
+
+6. When pressing COM1 MIC on the GMA 1347 Audio Panel, what happens to COM1 receiver audio?
+a. It remains muted until COM1 is pressed separately
+*b. COM1 receive is simultaneously selected automatically
+c. Both COM1 and COM2 audio are muted
+d. Cabin speaker is automatically selected
+Explanation: Selecting COM1 MIC (or COM2 MIC) simultaneously selects the corresponding receiver audio so the pilot automatically hears the radio they are transmitting on.
+
+7. What does pressing the COM 1/2 key on the GMA 1347 Audio Panel enable?
+a. Cross-side frequency tuning from the MFD
+*b. Split COM operation, allowing pilot (COM1) and copilot (COM2) to transmit simultaneously on separate radios
+c. Automatic relay between COM1 and COM2
+d. Emergency squelch override
+Explanation: Pressing COM 1/2 activates Split COM, letting the pilot use COM1 and the copilot use COM2 simultaneously.
+
+8. If a push-to-talk (PTT) switch becomes stuck, after how many seconds of continuous transmission does the COM transmitter automatically stop transmitting?
+a. 15 seconds
+b. 20 seconds
+*c. 35 seconds
+d. 60 seconds
+Explanation: If the PTT key sticks, the COM transmitter stops transmitting after 35 seconds of continuous operation, flashes the COM MIC annunciator, and posts a stuck-mic alert.
+
+9. What occurs during Audio Panel Fail-Safe Operation if the GMA 1347 fails?
+a. All audio is routed to the cabin speaker
+*b. A fail-safe circuit connects the pilot's headset and microphone directly to COM1 (speaker is inoperative)
+c. The copilot gains sole control of COM1 and COM2
+d. Audio is routed through the G5 standby unit
+Explanation: In Fail-Safe mode, the pilot's headset and mic are wired directly to COM1, while cabin speaker audio is unavailable.
+
+10. What happens if a monaural headset is plugged into one of the stereo headset jacks in the aircraft?
+a. It damages the GMA 1347 amplifier
+*b. It shorts the right channel to ground, causing all stereo headset users to hear audio in the left ear only
+c. It activates Pilot Isolation mode
+d. It mutes all marker beacon alerts
+Explanation: Using a monaural headset in a stereo jack shorts the right channel output to ground without damaging the unit, restricting audio to the left ear only.
+
+11. How much incoming COM audio does the GMA 1347 digital clearance recorder store, and how do you play back the previous block?
+a. 60 seconds; hold PLAY for 3 seconds
+*b. Up to 2.5 minutes; press PLAY twice within 0.5 seconds while playing to step back to the previous block
+c. 5 minutes; turn the PILOT/PASS knob counter-clockwise
+d. 90 seconds; press MKR/MUTE twice
+Explanation: The clearance recorder continuously records up to 2.5 minutes in memory blocks; pressing PLAY once plays the latest block, and pressing twice within 0.5 sec steps backward.
+
+12. When Music Input #1 is active, what happens when ATC radio or marker beacon audio is received?
+a. Music Input #1 is permanently disconnected until power cycle
+*b. Music Input #1 is soft-muted and gradually returns to normal volume within 0.5 to 4 seconds after the interruption ends
+c. ATC audio is blocked while music is playing
+d. Music Input #2 is also muted
+Explanation: Music Input #1 is soft-muted during radio or marker beacon reception and gradually returns over 0.5 to 4 seconds (holding MKR/MUTE for 3 sec toggles muting).
+
+13. In the Mode S Transponder, which digits are valid for entering a 4-digit squawk code?
+a. 0 through 9
+*b. 0 through 7 only
+c. 1 through 8 only
+d. 0 through 7 plus A–F
+Explanation: Octal transponder codes only use digits 0 through 7; digits 8 and 9 are not available on the XPDR Code softkeys.
+
+14. How long does the Special Position Identification (SPI) pulse remain active when the Ident softkey is pressed, and in which mode is it inhibited?
+a. 10 seconds; inhibited in ON mode
+*b. 18 seconds; inhibited in Standby (STBY) mode
+c. 30 seconds; inhibited on the ground
+d. 15 seconds; inhibited when code 1200 is set
+Explanation: Pressing Ident activates the SPI pulse for 18 seconds (displaying green "IDNT"), and is inoperative in Standby mode.
+
+15. How does the Transponder Data Box indicate ALT mode on the ground versus in the air?
+a. Green ALT on ground; white ALT in air
+*b. White ALT on ground (Mode C altitude reporting inhibited); Green ALT in air (Mode C altitude reporting active)
+c. Amber ALT on ground; cyan ALT in air
+d. Flashing ALT on ground; steady ALT in air
+Explanation: On the ground, ALT mode appears in white (Mode A/C/S all-call replies inhibited); once airborne, it automatically switches to green ALT with full Mode C altitude reporting.
+
+16. What does a white 'R' appearing momentarily in the Transponder Data Box signify?
+a. Receiver failure
+*b. The transponder is replying to an interrogation
+c. RAIM prediction is active
+d. Reversionary transponder selected
+Explanation: A white 'R' appears momentarily whenever the transponder sends replies to ground or TCAS/TAS interrogations.
+
+17. In DME Tuning, what does selecting "HOLD" mode do?
+a. Pauses DME distance countdown for 60 seconds
+*b. Keeps the DME transceiver paired with the last selected VHF NAV frequency even if the NAV radio is retuned
+c. Switches DME from nautical miles to kilometers
+d. Pairs DME with the active GPS waypoint
+Explanation: Selecting HOLD locks the DME frequency to the previously paired NAV frequency so you can retune the NAV radio without losing DME distance.
+
+18. During Marker Beacon reception, what does pressing the MKR/MUTE key once do?
+a. Turns off the O/M/I visual annunciations on the PFD
+*b. Mutes the current marker audio tone until the next marker beacon signal is received, leaving visual annunciations active
+c. Switches from High Sensitivity to Low Sensitivity
+d. Mutes COM1 and COM2 for 10 seconds
+Explanation: Pressing MKR/MUTE during reception silences the current tone (illuminating the MKR/MUTE annunciator) without affecting PFD visual flags, and automatically unmutes for the next beacon.
+
+19. In ICS Isolation modes, when both PILOT and COPLT annunciators are illuminated on the GMA 1347, who can hear the aircraft radios and aural alerts?
+a. Pilot only
+*b. Both Pilot and Copilot (passengers are isolated from radios/alerts and crew, but can talk to each other)
+c. Everyone in the aircraft
+d. Passengers only
+Explanation: When both PILOT and COPLT keys are illuminated, pilot and copilot share radios, aural alerts, and intercom, while passengers are isolated.
+
+20. In case of a VHF COM tuning failure in one of the GIA 63W units, what frequency is automatically tuned in the affected radio?
+a. 118.000 MHz
+*b. 121.500 MHz
+c. 122.800 MHz
+d. The last stored ATIS frequency
+Explanation: In the event of a COM system tuning failure, the emergency frequency 121.500 MHz is automatically tuned in the affected transceiver.
+`);
+
+registerChapterText("technical-specific", "G1000-S5", "Garmin G1000 NXi – Section 5: Flight Management & Navigation", `
+1. How many map ranges are available on the G1000 NXi Navigation Map, and what is their span?
+a. 15 ranges from 1 NM to 500 NM
+*b. 28 ranges from 250 feet to 1000 NM
+c. 20 ranges from 500 feet to 2000 NM
+d. 24 ranges from 0.1 NM to 250 NM
+Explanation: There are 28 map ranges from 250 feet to 1000 NM; the indicated range ring value represents the distance from the aircraft icon to the range ring.
+
+2. What are the three available map orientations on the MFD Navigation Map Page?
+a. True Up, Magnetic Up, and Grid Up
+*b. North Up, Track Up, and Heading Up
+c. Course Up, North Up, and Wind Up
+d. Runway Up, Track Up, and North Up
+Explanation: Navigation maps can be oriented North Up (default), Track Up (aligned with ground track), or Heading Up (aligned with aircraft heading).
+
+3. What color represents the active flight plan leg currently being flown versus future legs on the Navigation Map?
+a. Cyan for active leg; green for future legs
+*b. Magenta for active leg; white for other flight plan legs
+c. Green for active leg; dashed magenta for future legs
+d. Amber for active leg; gray for future legs
+Explanation: The active flight plan leg currently being flown is drawn as a solid magenta line, while other legs in the flight plan are white.
+
+4. When panning the map with the Range Joystick, after how many seconds of no pointer movement does the map automatically re-center on the aircraft?
+a. 15 seconds
+b. 30 seconds
+b. 45 seconds
+*d. Approximately 60 seconds
+Explanation: If the map pointer is active and there is no pointer movement for about 60 seconds, the pointer disappears and the map re-centers on the aircraft.
+
+5. How do the four Map Declutter levels (Detail All, Detail-3, Detail-2, Detail-1) progressively remove information?
+a. Detail-1 shows everything; Detail All shows only the flight plan
+*b. Detail All shows everything; Detail-3 declutters land/weather/airports/TFRs; Detail-2 adds airspaces/NAVAIDs/obstacles; Detail-1 leaves only the active flight plan
+c. Detail-3 removes terrain; Detail-2 removes airports; Detail-1 removes airspace
+d. Declutter only affects the PFD Inset Map
+Explanation: Pressing Detail steps from All -> Detail-3 -> Detail-2 -> Detail-1, progressively stripping map layers until only the active flight plan remains in Detail-1.
+
+6. Because the PFD Inset Map is smaller than the MFD Navigation Map, how does its item declutter range compare to the MFD setting?
+a. Identical to the MFD range setting
+*b. Items are removed on the PFD Inset Map two range levels smaller than the MFD setting
+c. Items are removed two range levels larger than the MFD setting
+d. The PFD Inset Map never declutters aviation symbols
+Explanation: Items on the PFD Inset Map are removed two range levels smaller than the range configured in Map Settings (e.g., 100 NM on MFD becomes 50 NM on PFD Inset).
+
+7. What is the difference between TOPO terrain shading and REL (Relative Terrain) on the Navigation Map?
+a. TOPO shows weather radar; REL shows obstacles
+*b. TOPO shows land elevation contours like a sectional chart; REL color-codes terrain relative to the aircraft's current altitude (red/yellow/green)
+c. TOPO is only for VFR; REL is only for IFR
+d. There is no difference between TOPO and REL
+Explanation: TOPO displays absolute terrain elevation shading, while Relative Terrain (REL) compares terrain elevation to current aircraft altitude for clearance awareness.
+
+8. Which main MFD Page Groups are accessed by turning the large FMS knob?
+a. NAV, COM, XPDR, EIS, AUX
+*b. MAP, WPT, AUX, FPL, NRST
+c. PFD, MFD, SVT, TAWS, AFCS
+d. DPT, ENR, ARR, APR, MAPR
+Explanation: Turning the large FMS knob cycles through the five main MFD page groups: MAP, WPT (Waypoint), AUX (Auxiliary), FPL (Flight Plan), and NRST (Nearest).
+
+9. Which MFD pages are NOT accessed by turning the FMS knob directly, and instead require pressing the PROC key?
+a. Nearest Airports and Nearest VOR
+*b. Departure Loading, Arrival Loading, and Approach Loading pages
+c. Trip Planning and Utility pages
+d. Traffic Map and TAWS-B pages
+Explanation: Procedure Loading pages (Departure, Arrival, Approach) are accessed by pressing the PROC key rather than scrolling with the FMS knob.
+
+10. What are the default four fields displayed in the MFD Navigation Data Bar at the top of the screen (left to right)?
+a. BRG, DIS, ETE, ETA
+*b. GS, DTK, TRK, ETE
+c. TAS, GS, FOB, END
+d. ALT, VSR, XTK, MSA
+Explanation: By default, the four customizable MFD Navigation Data Bar fields display Ground Speed (GS), Desired Track (DTK), Track (TRK), and Estimated Time Enroute (ETE).
+
+11. In Vertical Navigation (VNV), how long prior to the Top of Descent (TOD) does the "TOD within 1 minute" message appear alongside the Vertical Deviation Indicator (VDI)?
+a. 5 minutes prior to TOD
+b. 2 minutes prior to TOD
+*c. 1 minute prior to TOD
+d. 30 seconds prior to TOD
+Explanation: At 1 minute prior to TOD, "TOD within 1 minute" appears in the PFD Navigation Status Box, a "Vertical track" voice alert sounds, and the magenta VDI and RVSI chevron appear.
+
+12. What is the maximum number of characters allowed when entering a Flight ID in the Timer/References Window?
+a. 5 characters
+b. 6 characters
+*c. 7 characters
+d. 10 characters
+Explanation: Flight ID is limited to 7 characters, and any spaces entered are automatically removed upon completion.
+
+13. What triggers a "NON WGS84 WPT" system message, and what is the Garmin operational warning regarding it?
+a. An expired Jeppesen database; update within 28 days
+*b. A waypoint derived from an unknown map datum incompatible with WGS84; do NOT use GPS to navigate to any active waypoint identified as NON WGS84 WPT
+c. A user waypoint without an elevation; verify MSA manually
+d. An NDB station outside 50 NM; tune ADF instead
+Explanation: Garmin warns pilots never to use GPS to navigate to a 'NON WGS84 WPT' because its coordinates come from an unknown datum and may be positioned in error.
+
+14. If Arrival Alerts are turned OFF on the Aux – System Setup 1 Page, when does the PFD Navigation Status Box display "Arriving at waypoint"?
+a. Never
+*b. Approximately 10 seconds prior to reaching the final destination
+c. At 1.0 NM from the destination
+d. At 5.0 NM from the destination
+Explanation: When Arrival Alerts are OFF, only the PFD Navigation Status Box displays "Arriving at waypoint" approximately 10 seconds before reaching the final destination.
+
+15. How can a pilot quickly enter a Direct-To (D->) destination from the Nearest Airports Window on the PFD?
+a. Press CLR, then type the ICAO code
+*b. Press Nearest softkey -> scroll with FMS knob to highlight airport -> press D-> key -> press ENT twice
+c. Press MENU -> select Direct-To -> press BACK
+d. Turn the HDG knob to the airport bearing
+Explanation: Pressing Nearest, highlighting the desired airport with the FMS knob, pressing the Direct-To (D->) key, and confirming with ENT activates direct navigation immediately.
+
+16. On the WPT – Airport Information Page, which softkeys switch between Airport/Runway/Frequency info and Airport Directory info?
+a. Map 1 and Map 2
+*b. Info 1 and Info 2
+c. WPT 1 and WPT 2
+d. Data 1 and Data 2
+Explanation: Info 1 displays airport coordinates, elevation, runways, and frequencies; Info 2 displays Airport Directory (AOPA / AC-U-KWIK) facility information.
+
+17. How many nearest airports (within 200 NM) can the G1000 NXi display in the Nearest Airports list?
+a. Up to 10 airports
+b. Up to 15 airports
+*c. Up to 25 airports
+d. Up to 50 airports
+Explanation: The Nearest Airports window and MFD page display up to 25 nearest airports meeting the minimum runway length and surface criteria set in System Setup 1.
+
+18. Under which condition will VNV indications (RVSI and VDI) be automatically removed from the PFD?
+a. Whenever the aircraft climbs above 10,000 feet
+*b. When the aircraft is > 250 feet below the active VNV Target Altitude, or OBS mode is active, or VNV is cancelled
+c. When COM1 is transmitting
+d. Whenever the MFD is showing the Engine page
+Explanation: Per Table 2-3, VNV indications are removed if the aircraft is >250 ft below the active VNV target altitude, XTK/TKE limits are exceeded, OBS suspends sequencing, or VNV is cancelled.
+
+19. Why does Garmin warn against using polarized eyewear with the G1000 NXi displays?
+a. It triggers false photo-cell auto-dimming
+*b. Polarized lenses may cause the flight displays to appear dim or completely blank
+c. It interferes with the infrared touchscreen bezel
+d. It causes double-vision on the SVT horizon
+Explanation: Because the LCD displays emit polarized light, wearing polarized sunglasses can make the screens appear dim or completely black at certain head angles.
+
+20. If interference from a hangar GPS repeater causes loss of attitude and heading on the ground, what distance does Garmin recommend moving the aircraft?
+a. More than 25 yards away
+b. More than 50 yards away
+*c. More than 100 yards away from the source of interference
+d. At least 500 yards away
+Explanation: Moving the aircraft more than 100 yards away from hangar GPS repeaters alleviates ground attitude/heading interference.
+
+21. When selecting "Vectors-To-Final" (VTF) for an ILS or RNAV approach, what happens to the active flight plan sequence?
+a. It routes the aircraft through every Initial Approach Fix (IAF)
+*b. It bypasses all fixes prior to the Final Approach Fix (FAF) and provides an extended final approach course inbound to the FAF
+c. It deletes the missed approach procedure
+d. It automatically engages the autopilot in APR mode
+Explanation: Activating Vectors-To-Final (VTF) sets the Final Approach Fix (FAF) as the active waypoint with an extended inbound course line, skipping earlier IAF/IF waypoints.
+`);
+registerChapterText("technical-specific", "G1000-S1", "Garmin G1000 NXi – Section 1: System Overview & Architecture", `
+1. Which Line Replaceable Unit (LRU) is configured as the Primary Flight Display (PFD) in the G1000 NXi system?
+*a. GDU 1050
+b. GDU 1054
+c. GIA 63W
+d. GSU 75
+Explanation: The GDU 1050 is configured as the Primary Flight Display (PFD), while the GDU 1054 is configured as the Multi-Function Display (MFD).
+
+2. Which Line Replaceable Unit (LRU) is configured as the Multi-Function Display (MFD) in the G1000 NXi system?
+a. GDU 1050
+*b. GDU 1054
+c. GMA 1347
+d. GEA 71
+Explanation: The GDU 1054 serves as the Multi-Function Display (MFD) and communicates with the PFD and #2 GIA 63W via High-Speed Data Bus (HSDB) Ethernet.
+
+3. How do the two GIA 63W Integrated Avionics Units (IAUs) communicate with each other?
+a. Via a dedicated High-Speed Data Bus (HSDB) cross-link
+b. Through an RS-485 digital interface
+*c. They are not paired together and do not communicate with each other directly
+d. Via ARINC 429 dual-channel bus
+Explanation: Each GIA 63W is paired with its respective display (PFD or MFD) via HSDB Ethernet; the two GIA 63Ws are not paired together and do not communicate directly.
+
+4. Which LRU receives and processes signals from engine and airframe sensors for the Engine Indication System (EIS)?
+a. GSU 75
+*b. GEA 71
+c. GMU 44
+d. GTX 345R
+Explanation: The GEA 71 receives and processes signals from engine and airframe sensors and communicates with both GIA 63Ws using an RS-485 digital interface.
+
+5. From which unit does the GMU 44 Magnetometer receive its electrical power?
+a. Directly from the Essential Bus
+b. From the #1 GIA 63W
+*c. Directly from the GRS/ADAHRS unit
+d. From the GEA 71 Engine/Airframe Unit
+Explanation: The GMU 44 measures local magnetic field, receives power directly from the GRS/AHRS unit, and communicates via RS-485.
+
+6. Within how much time after system power-up should all system annunciations and initializing windows become operational?
+a. 15 seconds
+b. 30 seconds
+*c. 1 minute
+d. 3 minutes
+Explanation: Upon power-up, test annunciations appear while ADAHRS/AHRS initializes; all system annunciations should disappear typically within 1 minute.
+
+7. What action is required on the MFD Power-up Page after reviewing database currency and effective dates?
+a. Press the CLR key
+*b. Press the ENT key
+c. Press the FMS knob
+d. Press the MFD1 DB softkey
+Explanation: After reviewing the database effective dates and cycle numbers on the MFD Power-up Page, pressing the ENT key acknowledges the information and displays the Navigation Map Page.
+
+8. When the PFD fails and the system enters Reversionary Mode on the MFD, which radios are flagged as invalid (red X)?
+*a. NAV1 and COM1
+b. NAV2 and COM2
+c. Both NAV1/2 and COM1/2
+d. Transponder and GPS2
+Explanation: When the PFD fails, the #1 GIA 63W to PFD Ethernet interface is cut off, causing NAV1 and COM1 (provided by #1 GIA 63W) to be flagged invalid on the remaining display.
+
+9. How is Reversionary Mode manually activated and deactivated?
+a. By pressing and holding the CLR key for 2 seconds
+*b. By pressing the red DISPLAY BACKUP button on the GMA 1347 Audio Panel
+c. Through the Aux – System Setup 1 page
+d. By pulling the PFD circuit breaker
+Explanation: Pressing the red DISPLAY BACKUP button at the bottom of the GMA 1347 Audio Panel manually activates Reversionary Mode; pressing it again deactivates it.
+
+10. In normal operating mode, from which display can display and key backlighting be adjusted?
+*a. PFD only
+b. MFD only
+c. Either PFD or MFD independently
+d. Audio panel dimmer knob only
+Explanation: In normal operating mode, backlighting via the PFD Setup Menu can only be adjusted from the PFD. In reversionary mode, it can be adjusted from the remaining display.
+
+11. After how many seconds of inactivity do G1000 softkey sub-levels automatically revert to the previous softkey level?
+a. 15 seconds
+b. 30 seconds
+*c. 45 seconds
+d. 60 seconds
+Explanation: Sub-level softkeys automatically revert to the previous softkey level after 45 seconds of inactivity.
+
+12. Which softkey remains visible across all softkey levels on the PFD?
+a. CDI
+b. OBS
+*c. Alerts
+d. Map/HSI
+Explanation: The Alerts softkey is visible in all PFD softkey levels and turns black-on-white when messages remain after acknowledgement.
+
+13. On the Aux – System Status Page, how are active LRUs and failed LRUs indicated?
+a. Green circles and flashing yellow triangles
+*b. Green check marks and red or amber 'X's
+c. Cyan 'OK' and magenta 'FAIL' labels
+d. Solid white boxes and hollow boxes
+Explanation: Active LRUs are indicated by green check marks, while failed LRUs are indicated by red or amber 'X's on the Aux – System Status Page.
+
+14. If the Magnetometer (GMU 44) input fails while airborne, what happens to the ADAHRS/AHRS outputs on the PFD?
+a. Both attitude and heading become invalid
+*b. Attitude remains valid, while heading becomes invalid (red X)
+c. Heading remains valid using GPS track, while attitude becomes invalid
+d. Attitude and heading freeze at their last known values
+Explanation: When magnetometer input fails in flight, ADAHRS transitions to No-Magnetometer mode, maintaining valid pitch and roll attitude while flagging heading invalid with a red 'X'.
+
+15. What happens if air data input fails while the ADAHRS/AHRS is already operating in reversionary No-GPS mode?
+a. The system continues normally using magnetometer data alone
+*b. Both attitude and heading become invalid (indicated by red 'X' flags)
+c. Airspeed is replaced by GPS groundspeed
+d. Only vertical speed becomes invalid
+Explanation: While air data failure has no effect in normal mode, losing air data while in No-GPS mode removes external aiding and results in invalid attitude and heading (red 'X' flags).
+
+16. What are the RAIM protection limits for Oceanic/Enroute, Terminal, and Non-Precision Approaches respectively?
+a. 5.0 NM, 2.0 NM, and 1.0 NM
+*b. 2.0 NM, 1.0 NM, and 0.3 NM
+c. 2.0 NM, 0.5 NM, and 0.1 NM
+d. 1.0 NM, 0.3 NM, and 0.1 NM
+Explanation: RAIM ensures position calculation within 2.0 NM for oceanic/enroute, 1.0 NM for terminal, and 0.3 NM for non-precision approaches.
+
+17. On the Aux – GPS Status Page, what does a hollow satellite signal strength bar indicate?
+a. The receiver has excluded the satellite due to a fault
+*b. The receiver has found the satellite and is collecting 30-second orbital data
+c. The satellite is actively being used in the 3D differential solution
+d. The satellite signal is below the minimum elevation mask
+Explanation: A hollow bar indicates the receiver has found the satellite and is collecting its 30-second data transmission; once collected, it turns light cyan (usable) or green (in use).
+
+18. On the GPS Status Page, what does a checkered satellite signal strength bar indicate?
+a. Differential WAAS/EGNOS correction active
+*b. Receiver has excluded the satellite via Fault Detection and Exclusion (FDE)
+c. Satellite is directly overhead (90° elevation)
+d. SBAS is disabled by the pilot
+Explanation: A checkered bar indicates the GPS receiver has excluded that satellite using Fault Detection and Exclusion (FDE).
+
+19. How frequently is the International Geomagnetic Reference Field (IGRF) Magnetic Field Variation Database updated?
+a. Every 28 days (AIRAC cycle)
+b. Annually
+*c. Approximately every 5 years
+d. Every 10 years
+Explanation: The Magnetic Field Variation Database derived from IGRF is updated approximately every 5 years; the system prompts on startup when an update is available.
+
+20. What action occurs when pressing and holding the CLR key for 2 seconds on the MFD?
+a. Deletes the active flight plan
+b. Resets all system setup defaults
+*c. Quickly displays the MFD Navigation Map Page
+d. Acknowledges all CAS warnings
+Explanation: Pressing and holding the CLR (DFLT MAP) key on the MFD returns the display directly to the Navigation Map Page.
+
+21. What is the correct procedure before inserting or removing an SD card from the GDU 1050/1054 bezel slots?
+a. Place the PFD in Reversionary Mode first
+*b. Ensure the system is powered off before inserting the SD card
+c. Pull the #1 GIA 63W circuit breaker
+d. Press the ENT key while sliding the card in
+Explanation: The G1000 NXi Pilot's Guide specifically notes to ensure the system is powered off before inserting an SD card into the upper-right bezel slots.
+
+22. In the G1000 NXi LRU architecture, how many SD card slots are located on each display bezel (PFD and MFD)?
+a. One slot on the PFD only
+*b. Two SD card slots on the top right portion of each display bezel
+c. One slot on the bottom left of each bezel
+d. Four slots on the MFD only
+Explanation: Each GDU 1050/1054 display bezel is equipped with two SD card slots on the top right portion for aviation databases, terrain storage, and flight plan import/export.
+
+23. What is the function of the optional Flight Stream 510 device inserted into the MFD SD card slot?
+a. Provides backup attitude reference
+*b. Provides Bluetooth and Wi-Fi connectivity between the G1000 NXi and mobile devices for flight plan transfers and database updates
+c. Controls the autopilot pitch trim servo
+d. Acts as a secondary Mode S transponder
+Explanation: Flight Stream 510 links the G1000 NXi with mobile devices via Bluetooth/Wi-Fi to share GPS/ADAHRS/ADS-B/weather data, transfer flight plans, and update databases.
+
+24. How does the GSU 75 ADAHRS unit transmit aircraft attitude and heading information to the PFD, MFD, and GIA 63W?
+a. RS-232 serial bus
+*b. ARINC 429 digital interface
+c. Analog synchro wiring
+d. USB 3.0 bus
+Explanation: The GSU 75 processes pitot/static, OAT, accelerometer, and rate sensor data and outputs attitude and heading via ARINC 429.
+
+25. On the Aux – GPS Status Page, what does the letter 'D' inside a green satellite signal strength bar indicate?
+a. Degraded satellite geometry
+*b. The satellite is being used as part of differential (SBAS) computations
+c. Data collection incomplete
+d. Doppler shift error
+Explanation: A 'D' inside a signal bar denotes that the satellite is being used as part of differential SBAS computations (3D DIFF NAV).
+
+26. On the Aux – GPS Status Page constellation diagram, what does the inner circle represent?
+a. The horizon (0° elevation)
+*b. 45° elevation above the horizon
+c. 15° elevation mask
+d. 90° directly overhead
+Explanation: In the North-Up sky view constellation diagram, the outer circle represents the horizon, the inner circle represents 45° above the horizon, and the center point is directly overhead.
+
+27. What does Estimated Position Uncertainty (EPU) on the GPS Status Page represent?
+a. Maximum possible satellite clock drift in microseconds
+*b. The radius of a circle centered on estimated horizontal position within which actual position has a 95% probability of lying
+c. Vertical terrain clearance buffer
+d. Distance to the nearest RAIM hole
+Explanation: EPU is a statistical error indicator representing the radius of a circle around the estimated horizontal position that contains the true position with 95% probability.
+
+28. When RAIM is predicted to be unavailable from the Final Approach Fix (FAF) to the Missed Approach Point (MAP), what must the pilot do?
+a. Continue the approach using dead reckoning
+*b. Execute the missed approach procedure
+c. Disable SBAS on the GPS Status Page
+d. Switch the CDI to OBS mode
+Explanation: If RAIM is not predicted to be available for the final approach course, the approach does not become active; if lost when crossing the FAF, the missed approach procedure must be flown.
+
+29. What happens to the PFD Alerts softkey label when a Scheduler reminder message becomes due?
+a. It turns solid red
+*b. It changes to a flashing 'Message' label
+c. It disappears from the softkey bar
+d. It turns cyan
+Explanation: When a Scheduler message appears in the PFD Alerts Window, the Alerts softkey changes to a flashing 'Message' label; pressing it acknowledges the alert.
+
+30. Which three time display formats can be selected for the System Time readout in the lower-right corner of the PFD?
+a. UTC, GPS, and Zulu
+*b. Local 12-hr, Local 24-hr, or UTC
+c. UTC, Sidereal, and Elapsed
+d. Local 24-hr, GMT, and Timer
+Explanation: System time (derived from GPS satellites and displayed in the lower-right corner of the PFD) can be set on Aux – System Setup 1 to Local 12-hr, Local 24-hr, or UTC.
+
+31. On the Aux – System Setup 1 Page, what text color indicates fields that can be edited by the pilot?
+a. White
+b. Green
+*c. Cyan
+d. Amber
+Explanation: System Setup fields shown in cyan text can be highlighted and edited using the FMS knobs and ENT key.
+
+32. What is the function of the Baro Transition Alert on the G1000 NXi?
+a. Sounds a triple chime if baro pressure drops below 29.00 in Hg
+*b. Flashes the barometric pressure setting starting 200 feet before reaching the set Transition Altitude (climb) or Transition Flight Level (descent)
+c. Automatically sets 29.92 in Hg at 18,000 feet
+d. Locks the BARO knob during an ILS approach
+Explanation: Baro Transition Alerts flash the barometric pressure setting beginning 200 feet below the Transition Altitude on climb or 200 feet above the Transition Flight Level on descent until updated.
+
+33. In the G1000 NXi, what happens when the PFD enters Reversionary Mode after an MFD failure?
+a. The PFD screen goes blank for 30 seconds
+*b. The EIS strip appears on the left side of the PFD alongside PFD flight instruments, and NAV2/COM2 are flagged invalid
+c. All engine parameters are lost permanently
+d. The GMA 1347 audio panel shuts down
+Explanation: When the MFD fails, the PFD enters Reversionary Mode showing the EIS strip on the left side, while NAV2 and COM2 (supplied by #2 GIA 63W via the MFD) are flagged with red 'X's.
+
+34. If a single GPS receiver fails in flight, how does the GSU 75 ADAHRS respond?
+a. Attitude and heading immediately fail with red 'X's
+*b. It seamlessly transitions to using the other GPS receiver and posts an advisory alert message
+c. The pilot must manually select GPS2 on the PFD
+d. It reverts immediately to coast-on-gyros mode
+Explanation: The system provides two GPS sources; if one fails or becomes unreliable, ADAHRS seamlessly transitions to the backup GPS receiver and alerts the pilot.
+
+35. When the G1000 NXi is in normal operating mode, how do you access the Display Backlighting adjustment menu?
+a. Press the MENU key on the MFD
+*b. Press the MENU key on the PFD to open the PFD Setup Menu
+c. Turn the Range Joystick counter-clockwise
+d. Press the PFD Opt softkey
+Explanation: Pressing the MENU key on the PFD opens the PFD Setup Menu where PFD/MFD display and key backlighting can be toggled between Auto and Manual.
+
+36. What happens when you press the ANN Test softkey on the Aux – System Status Page?
+a. All circuit breakers pop to verify power distribution
+*b. An annunciation test tone is played
+c. The MFD reboots into maintenance mode
+d. The transponder transmits an 18-second IDENT pulse
+Explanation: Selecting the ANN Test softkey on the Aux – System Status Page plays an annunciation test tone.
+
+37. What is the default Navigation Angle reference on the G1000 NXi, and when does the system alert the pilot to change it to True (T)?
+a. True North; alerts when crossing the equator
+*b. Magnetic North; alerts when an approach referenced to True North is loaded into the flight plan
+c. Grid North; alerts above 60° latitude
+d. Magnetic North; never changes to True
+Explanation: Navigation angles default to Magnetic North (corrected via Mag Var database); when a True-North approach is loaded, the system generates an alert to switch to True (T).
+
+38. Where on the PFD screen is the System Time (UTC / Local) located?
+a. Upper-left corner above NAV1
+b. Upper-right corner above COM1
+*c. Lower-right corner next to the Generic Timer (TMR) and Transponder Data Box
+d. Lower-left corner next to OAT
+Explanation: System Time (e.g., UTC 19:47:54) is displayed in the lower-right corner of the PFD just above the rightmost softkeys, next to TMR and XPDR.
+
+39. Which LRU interfaces with the GTP 59 probe and pitot-static system to provide airspeed, altitude, vertical speed, and OAT?
+a. GMU 44
+*b. GSU 75 (or GDC 72/74A Air Data Computer)
+c. GEA 71
+d. GMA 1347
+Explanation: The GSU 75 ADAHRS (or optional GDC 72/74A ADC) processes pitot/static pressure and OAT probe data to provide airspeed, pressure altitude, VSI, and OAT.
+
+40. When an LRU fails, what is the standard visual indication across its associated data window on the PFD or MFD?
+a. A flashing cyan border
+*b. A large red 'X' across the window
+c. A solid amber bar
+d. Dashed green lines
+Explanation: When an LRU or sensor input fails, a large red 'X' is displayed over the corresponding PFD/MFD window (attitude, airspeed, altitude, VSI, heading, OAT, XPDR, or EIS field).
+
+`);
+
+registerChapterText("technical-specific", "G1000-S2", "Garmin G1000 NXi – Section 2: Flight Instruments, HSI & Alerts", `
+1. What does the magenta Airspeed Trend Vector on the PFD airspeed tape indicate?
+a. Maximum structural cruising speed (Vno)
+*b. Predicted indicated airspeed in 6 seconds at the current rate of acceleration/deceleration
+c. Best angle of climb speed (Vx)
+d. True Airspeed (TAS) corrected for density altitude
+Explanation: The magenta Airspeed Trend Vector extends from the tip of the airspeed pointer to show the approximate indicated airspeed in 6 seconds at the current acceleration/deceleration rate.
+
+2. What happens to the indicated airspeed pointer box when the aircraft reaches or exceeds Never Exceed Speed (Vne)?
+a. It flashes amber for 5 seconds
+*b. The pointer changes from black to red
+c. The airspeed tape disappears
+d. A voice alert announces 'Overspeed'
+Explanation: The indicated airspeed pointer remains black until reaching Vne, at which point it becomes red (and the speed tape above Vne shows a red/white barber pole).
+
+3. When indicated airspeed is below 20 knots, how are enabled Vspeed Reference Bugs (GLIDE, Vr, Vx, Vy) displayed on the PFD?
+a. They remain hidden until rotation speed
+*b. They appear in a list at the bottom of the airspeed tape ordered from highest to lowest
+c. They flash cyan on the HSI
+d. They are only visible on the MFD Engine page
+Explanation: Below 20 KIAS, enabled Vspeed Reference Bugs and their numeric values appear in a list at the bottom of the airspeed tape, ordered from highest to lowest.
+
+4. When a Vspeed reference value has been modified by the pilot from its default setting, what symbol appears next to the speed in the References Window?
+a. A plus sign (+)
+*b. An asterisk (*)
+c. A cyan triangle
+d. The letter 'M'
+Explanation: When a Vspeed value is changed from its default value in the References Window, an asterisk (*) appears next to the speed.
+
+5. On the PFD Attitude Indicator, at what pitch angles do red extreme-pitch warning chevrons first appear?
+a. +30° nose up and -20° nose down
+b. +45° nose up and -25° nose down
+*c. +50° nose up and -30° nose down
+d. +60° nose up and -40° nose down
+Explanation: Red chevrons pointing toward the horizon warn of extreme pitch starting at 50° above and 30° below the horizon line.
+
+6. Beyond what pitch or bank angles does the PFD automatically declutter non-essential windows, softkeys, and readouts during an unusual attitude?
+a. Pitch > +20°/-15° or Bank > 45°
+*b. Pitch > +30°/-20° or Bank > 65°
+c. Pitch > +40°/-30° or Bank > 60°
+d. Pitch > +50°/-30° or Bank > 75°
+Explanation: If pitch exceeds +30°/-20° or bank exceeds 65°, non-essential PFD items (Inset Map, OAT, Wind, Selected HDG/CRS, softkeys, lower-right windows) are removed.
+
+7. Why does the G1000 NXi Pilot's Guide issue a WARNING against using a QFE altimeter setting?
+a. The baro knob cannot dial below 29.00 in Hg
+*b. System functions (such as terrain/TAWS and VNV) will not operate properly with QFE; use only QNH or standard pressure
+c. QFE causes the ADAHRS to enter Dead Reckoning mode
+d. QFE automatically disables the altitude alerter
+Explanation: Garmin warns not to use a QFE altimeter setting because system functions rely on height above mean sea level (QNH) or standard pressure (29.92 in Hg / 1013 hPa).
+
+8. What visual and aural alerts occur when the aircraft passes within 200 feet of the Selected Altitude?
+a. Black text on cyan background flashing for 5 seconds, no tone
+*b. Aural tone + Selected Altitude changes to cyan text on a black background and flashes for 5 seconds
+c. Two aural chimes + Selected Altitude turns solid red
+d. Voice callout 'Altitude' + white flashing box
+Explanation: Passing 1000 ft triggers black-on-cyan flashing (no tone); passing within 200 ft triggers an aural tone and cyan-on-black flashing for 5 seconds; deviating ±200 ft after capture triggers an aural tone and amber-on-black flashing.
+
+9. On an ILS approach, what is displayed to the left of the altimeter if a localizer frequency is tuned without a valid glideslope signal?
+a. A hollow gray diamond
+b. A red 'X' over the altimeter
+*c. 'NO GS' in place of the glideslope diamond
+d. A flashing amber 'LOC ONLY' box
+Explanation: When a localizer frequency is tuned and no glideslope is present, 'NO GS' is displayed in place of the green glideslope diamond.
+
+10. On an SBAS GPS approach with vertical guidance, what indicates the Glidepath Indicator is in preview mode versus active?
+a. Cyan diamond = preview; green diamond = active
+*b. Hollow gray diamond = preview; solid magenta diamond = active
+c. Flashing white diamond = preview; solid cyan diamond = active
+d. Magenta chevron = preview; green chevron = active
+Explanation: A hollow gray diamond represents a preview of the glidepath while inbound to the FAF; it turns into a solid magenta diamond once the FAF becomes the active waypoint.
+
+11. What triggers the black-on-amber 'LOW ALT' annunciation to the right of the PFD roll scale?
+a. Descending below 500 ft AGL anywhere
+*b. Being at least 164 feet below the prescribed FAF altitude when the FAF is the active waypoint on an SBAS vertical approach
+c. Deviating 100 feet below MDA/DH
+d. Flying within 1000 feet of terrain without TAWS-B
+Explanation: On an active GPS SBAS vertical approach with the FAF active, 'LOW ALT' appears if current altitude is at least 164 ft below the prescribed FAF altitude.
+
+12. What sequence of visual and aural cues occurs when descending toward a set Barometric Minimum Descent Altitude (BARO MIN)?
+a. Amber at 1000 ft, red at 100 ft, triple chime at MDA
+*b. Cyan within 2500 ft, white within 100 ft, amber + 'Minimums, Minimums' voice alert at MDA/DH
+c. Green within 2000 ft, cyan within 500 ft, double chime at MDA/DH
+d. Flashing white within 500 ft, solid red at MDA/DH
+Explanation: BARO MIN box/bug appears cyan within 2500 ft, turns white within 100 ft, and turns amber with a 'Minimums, Minimums' voice alert upon reaching MDA/DH.
+
+13. How are VOR1/LOC1 and VOR2/LOC2 course pointers visually distinguished on the PFD HSI?
+a. VOR1 is cyan; VOR2 is green
+*b. VOR1/LOC1 is a green single-line arrow; VOR2/LOC2 is a green double-line arrow
+c. VOR1 is solid; VOR2 is dashed
+d. VOR1 has a hollow arrowhead; VOR2 has a solid arrowhead
+Explanation: GPS is a magenta single-line arrow, VOR1/LOC1 is a green single-line arrow, and VOR2/LOC2 is a green double-line arrow.
+
+14. What turn rate is indicated when the magenta Turn Rate Trend Vector stops exactly at the standard turn rate tick mark above the HSI?
+a. 1.5° per second (9° heading change in 6 seconds)
+*b. 3° per second (18° predicted heading change in 6 seconds)
+c. 4° per second (24° heading change in 6 seconds)
+d. 6° per second (36° heading change in 6 seconds)
+Explanation: A standard-rate turn (3°/sec) aligns the 6-second Turn Rate Trend Vector with the standard turn rate tick mark (18° change in 6 seconds). Above 4°/sec, an arrowhead appears and prediction is invalid.
+
+15. What are the automatic GPS CDI full-scale deflections for Departure (DPRT), Terminal (TERM), Enroute (ENR), and Missed Approach (MAPR)?
+a. 1.0 NM, 2.0 NM, 5.0 NM, and 1.0 NM
+*b. 0.3 NM, 1.0 NM, 2.0 NM, and 0.3 NM
+c. 0.3 NM, 0.5 NM, 1.0 NM, and 0.3 NM
+d. 0.5 NM, 1.0 NM, 2.0 NM, and 1.0 NM
+Explanation: Automatic GPS CDI scaling is 0.3 NM in Departure and Missed Approach, 1.0 NM in Terminal, and 2.0 NM in Enroute/Oceanic.
+
+16. When does the G1000 NXi automatically switch the CDI navigation source from GPS to LOC on a loaded ILS/LOC approach?
+a. As soon as the approach is loaded into the flight plan
+*b. When FAF is the active leg, < 15 NM from FAF, moving toward FAF, valid LOC tuned, and GPS CDI < 1.2x full-scale deflection
+c. Only when the pilot presses the CDI softkey manually
+d. Exactly 2.0 NM prior to the Final Approach Fix
+Explanation: All five conditions (ILS/LOC loaded, FAF active leg < 15 NM away, moving toward FAF, valid LOC frequency tuned, and GPS CDI < 1.2x full-scale deflection) must be met for automatic GPS-to-LOC switching.
+
+17. What happens to waypoint sequencing and VNV when OBS Mode is enabled on the PFD?
+a. Waypoints sequence twice as fast and VNV climbs automatically
+*b. Automatic waypoint sequencing is suspended and VNV is inhibited
+c. The CDI switches from GPS to VOR1
+d. The active flight plan is deleted
+Explanation: Enabling OBS Mode suspends automatic sequencing of GPS flight plan waypoints (retaining the active waypoint as reference) and inhibits Vertical Navigation (VNV).
+
+18. When crossing the Missed Approach Point (MAP), what annunciation appears on the HSI and what happens to the OBS softkey?
+a. 'MAPR' appears and the OBS softkey becomes dimmed
+*b. 'SUSP' appears on the HSI and the OBS softkey changes to 'SUSP' with a green annunciator
+c. 'GO AROUND' flashes in amber on the PFD
+d. The CDI automatically switches to NAV1
+Explanation: Crossing the MAP suspends automatic waypoint sequencing, displaying 'SUSP' on the HSI and changing the OBS softkey to 'SUSP' (green annunciator).
+
+19. What colors are the Outer (O), Middle (M), and Inner (I) Marker Beacon annunciations displayed to the left of the altimeter?
+a. O = Amber, M = Cyan, I = Green
+*b. O = Cyan, M = Amber, I = White
+c. O = Blue, M = White, I = Amber
+d. O = Green, M = Amber, I = Red
+Explanation: Outer marker (O) is cyan, middle marker (M) is amber, and inner marker (I) is white; visual marker annunciations operate independently of audio and cannot be turned off.
+
+20. When the G1000 enters GPS Dead Reckoning (DR) Mode, what happens to the CDI and PFD navigation readouts?
+a. The CDI turns solid green and all readouts flash red
+*b. The CDI is removed on GPS, and Current Track bug, Wind Data, GS, Bearing distances, GPS bearing pointers, and DTK turn amber
+c. The PFD switches to Reversionary Mode automatically
+d. Only the OAT readout turns amber
+Explanation: In Dead Reckoning (DR) mode, the GPS CDI is removed and projected navigation data (Track bug, Wind, GS, Bearing distances/pointers, and DTK) turn amber to alert the pilot of degraded accuracy.
+
+21. What color are the Bearing 1 and Bearing 2 pointers (RMI-style needles) on the PFD HSI, and how are they differentiated?
+a. Magenta; BRG1 is dashed and BRG2 is solid
+*b. Cyan; BRG1 is a single-line arrow and BRG2 is a double-line arrow
+c. Green; BRG1 is short and BRG2 is long
+d. White; BRG1 has a circle and BRG2 has a square
+Explanation: Bearing pointers on the HSI are cyan: BRG1 is a single-line pointer (info box lower-left of HSI) and BRG2 is a double-line pointer (info box lower-right of HSI).
+
+22. What happens to the Bearing pointer and its information window if the tuned NAV radio is an ILS localizer frequency?
+a. The bearing pointer points directly to the runway threshold
+*b. The bearing source and bearing pointer are removed from the HSI
+c. The bearing pointer flashes amber
+d. It automatically switches to GPS
+Explanation: When a NAV radio is tuned to an ILS frequency, the bearing source and bearing pointer are removed from the HSI.
+
+23. How many knots of airspeed are viewable at any one time on the PFD moving Airspeed Indicator tape, and at what speed does indication begin?
+a. 80 knots viewable; starts at 0 knots
+*b. 60 knots viewable; starts at 20 knots
+c. 100 knots viewable; starts at 30 knots
+d. 50 knots viewable; starts at 15 knots
+Explanation: The PFD Airspeed Indicator tape displays 60 knots of airspeed at any time, with speed indication starting at 20 knots.
+
+24. How many feet of barometric altitude are displayed at a time on the PFD Altimeter moving tape?
+a. 400 feet
+*b. 600 feet
+c. 800 feet
+d. 1000 feet
+Explanation: The PFD Altimeter moving tape displays 600 feet of barometric altitude at a time, with major tick marks every 100 feet and minor tick marks every 20 feet.
+
+25. What does the magenta Altitude Trend Vector to the left of the altimeter tape show?
+a. Terrain elevation directly beneath the aircraft
+*b. Approximate barometric altitude to be reached in 6 seconds at the current vertical speed
+c. Difference between GPS altitude and pressure altitude
+d. Selected altitude capture window
+Explanation: The magenta Altitude Trend Vector extends up or down the left side of the altitude tape to show the predicted altitude in 6 seconds at the current vertical speed.
+
+26. When does the Slip/Skid Indicator bar beneath the roll pointer indicate uncoordinated flight?
+a. When it changes color from white to amber
+*b. When it moves laterally away from the roll pointer triangle
+c. When it tilts opposite to the horizon line
+d. When it flashes above the pitch ladder
+Explanation: The Slip/Skid Indicator is the horizontal bar directly beneath the white roll pointer; when it slides laterally away from the pointer, the aircraft is in a slip or skid.
+
+27. What is the function of pressing the HDG knob on the PFD or MFD?
+a. Activates Heading Select mode on the autopilot
+*b. Synchronizes the cyan Selected Heading bug to the current aircraft heading
+c. Switches the HSI from Magnetic to True heading
+d. Centers the CDI needle
+Explanation: Pressing the HDG knob synchronizes the Selected Heading bug to the current heading and briefly displays the digital heading to the left of the HSI.
+
+28. What is the function of pressing the CRS/BARO small knob when VOR1, VOR2, or GPS OBS mode is active?
+a. Sets standard barometric pressure (29.92 in Hg)
+*b. Re-centers the CDI and returns the course pointer directly TO the active waypoint/station
+c. Toggles between IN and HPA units
+d. Cancels OBS mode
+Explanation: Pressing the CRS knob centers the CDI and sets the course pointer directly TO the bearing of the active VOR station or GPS waypoint.
+
+29. Which three Wind Data display options are available on the PFD via PFD Opt -> Wind?
+a. True wind, Magnetic wind, and Crosswind
+*b. Option 1: Headwind/tailwind & crosswind components; Option 2: Wind direction arrow & speed; Option 3: Wind arrow with numeric direction & speed
+c. Surface wind, Aloft wind, and Gust factor
+d. Kt, MPH, and m/s
+Explanation: PFD Opt -> Wind provides Option 1 (headwind/tailwind & crosswind components), Option 2 (arrow & speed), and Option 3 (arrow with numeric direction & speed).
+
+30. When is Minimum Descent Altitude / Decision Height (MDA/DH) alerting inhibited during flight?
+a. Above 10,000 feet MSL
+*b. While on the ground until reaching 150 feet above MDA, and disabled again once climbing 50 feet above MDA after reaching it
+c. Whenever the autopilot is engaged
+d. When BARO is set to 29.92 in Hg
+Explanation: MDA/DH alerting is inhibited on the ground until reaching 150 ft above MDA, and is disabled after reaching MDA once the aircraft climbs 50 ft above MDA.
+
+31. What happens to the Airspeed Indicator digital readout if the magenta Airspeed Trend Vector crosses Vne?
+a. It turns solid red immediately
+*b. The numbers inside the indicated airspeed pointer change to amber
+c. A voice warning announces 'Airspeed'
+d. The trend vector disappears
+Explanation: If the 6-second Airspeed Trend Vector crosses Vne, the digits inside the indicated airspeed pointer change to amber (turning red once actual IAS reaches Vne).
+
+32. Where on the PFD is the Outside Air Temperature (OAT) displayed?
+a. Upper-left corner below NAV2
+*b. Lower-left corner above the softkey bar
+c. Top center inside the Navigation Status Box
+d. Lower-right corner next to UTC time
+Explanation: OAT is displayed in the lower-left corner of the PFD (in °C by default, or °F if changed on Aux – System Setup 1).
+
+33. What does the magenta diamond on the outer ring of the PFD HSI represent?
+a. Selected Heading
+*b. Current Ground Track
+c. Bearing to the nearest airport
+d. Magnetic North
+Explanation: A magenta diamond on the HSI compass rose indicates the aircraft's current ground track, while the cyan bug shows Selected Heading.
+
+34. When Synthetic Vision Technology (SVT) is activated on the PFD, how does the pitch ladder scale change?
+a. It expands to ±90°
+*b. It is reduced to 10° up and 7.5° down
+c. All pitch numbers are hidden
+d. It turns green
+Explanation: When optional Garmin SVT is enabled, the PFD pitch scale is reduced to 10° up and 7.5° down to keep the synthetic terrain view uncluttered.
+
+35. On the PFD VSI, when do numeric vertical speed digits appear inside the VSI pointer?
+a. At all times including 0 fpm
+*b. When the climb or descent rate exceeds 100 fpm
+c. Only above 500 fpm
+d. Only during VNV descents
+Explanation: Digits appear inside the VSI pointer whenever the rate of climb or descent is greater than 100 fpm (pegging at the tape edge above 2000 fpm).
+
+36. If an ILS approach has the glideslope intercept point close to the fix prior to the FAF, what caution does Garmin note when the CDI auto-switches from GPS to LOC?
+a. The localizer needle will reverse sense
+*b. It is possible to be above the glideslope when the navigation source automatically switches from GPS to LOC
+c. The autopilot will disconnect
+d. DME distance will freeze
+Explanation: Garmin notes that on certain ILS approaches where the GS intercept is near the fix prior to the FAF, the aircraft may already be above glideslope when GPS auto-switches to LOC.
+
+37. How does the G1000 NXi calculate True Airspeed (TAS) displayed at the bottom of the PFD airspeed tape?
+a. From GPS groundspeed minus wind
+*b. Using Indicated Airspeed, pressure altitude, and Outside Air Temperature (OAT) from the ADAHRS
+c. From engine RPM and load percentage
+d. From the MFD Trip Planning page
+Explanation: ADAHRS computes True Airspeed (TAS) continuously from pitot-static air data and OAT, displaying it directly below the airspeed tape.
+
+38. What does a 'GPS INTEG OK' annunciation to the right of the HSI signify?
+a. SBAS differential mode has just been turned off
+*b. GPS integrity has been restored to within normal limits after a Loss of Integrity (annunciation displays for 5 seconds)
+c. RAIM prediction failed
+d. The aircraft is in Dead Reckoning mode
+Explanation: When GPS integrity returns within limits after a 'GPS LOI' condition, 'GPS INTEG OK' appears to the right of the HSI for 5 seconds.
+
+39. In the HSI center display, what does 'XTK 5.50NM' below the white aircraft symbol indicate?
+a. Distance to the destination airport
+*b. Crosstrack error when GPS lateral deviation exceeds the maximum two-dot scale
+c. Distance to the Top of Descent
+d. DME slant range
+Explanation: When navigating with GPS and lateral deviation exceeds full-scale deflection (2 dots), numeric crosstrack error (XTK) appears beneath the aircraft symbol.
+
+40. What happens to the PFD Altimeter if the pilot selects 'Meters' under PFD Opt -> ALT Units?
+a. The entire altitude tape changes scale to meters
+*b. Metric altitude readouts appear in separate boxes above the tape (Selected Altitude) and above the pointer (Indicated Altitude) without changing the tape scale
+c. Feet readouts are completely replaced by meters
+d. Baro units automatically lock to IN
+Explanation: Enabling Meters displays metric altitude readouts in dedicated overlay boxes while keeping the primary altitude tape in feet.
+
+`);
+
+registerChapterText("technical-specific", "G1000-S3", "Garmin G1000 NXi – Section 3: EIS & PA-28 Archer DX CAS Markings", `
+1. Where is the Engine Indication System (EIS) strip normally displayed in normal operating mode?
+a. On the right side of the PFD
+*b. On the left side of the MFD
+c. Across the bottom of the MFD above the softkeys
+d. On the Garmin G5 standby display
+Explanation: In normal mode, the EIS occupies the left side of the MFD (and moves to the left side of the remaining display in Reversionary Mode).
+
+2. In the Piper PA-28-181 Archer DX (TAE 125-02-114) G1000 EIS, what is the green operating range and red warning threshold for Propeller Tachometer (RPM)?
+a. 0–2700 RPM green; >2700 RPM red
+*b. 0–2300 RPM green; >2300 RPM red
+c. 890–2500 RPM green; >2500 RPM red
+d. 1000–2400 RPM green; >2400 RPM red
+Explanation: Per the PA-28-181 TAE 125-02-114 G1000 Supplement Table 2-2b, RPM is green from 0–2300 RPM and red above 2300 RPM.
+
+3. In the Archer DX G1000 EIS, what are the Oil Pressure (bar) green and amber ranges during flight (above IDLE)?
+a. 0–1.1 bar green; 1.2–5.1 bar amber
+*b. 1.2–2.2 bar amber; 2.3–5.1 bar green; 5.2–6.5 bar amber; >6.5 bar red
+c. 2.0–4.0 bar green; >4.0 bar red
+d. 1.0–6.0 bar green; >6.0 bar red
+Explanation: Above idle, oil pressure is red 0–1.1 bar, amber 1.2–2.2 bar, green 2.3–5.1 bar, amber 5.2–6.5 bar, and red >6.5 bar.
+
+4. What is the green normal operating range for Coolant Temperature on the Archer DX G1000 EIS?
+a. 40°C to 90°C
+*b. 60°C to 100°C
+c. 50°C to 129°C
+d. 70°C to 115°C
+Explanation: Coolant temperature is red < -32°C, amber -32°C to +59°C, green 60°C to 100°C, amber 101°C to 105°C, and red > 105°C.
+
+5. What is the green normal operating range and red warning threshold for Oil Temperature on the Archer DX G1000 EIS?
+a. 60°C to 100°C green; >105°C red
+*b. 50°C to 129°C green; 130°C to 140°C amber; >140°C red
+c. 40°C to 115°C green; >120°C red
+d. 50°C to 150°C green; >150°C red
+Explanation: Oil temperature is green from 50°C to 129°C, amber from 130°C to 140°C, and red above 140°C.
+
+6. What is the maximum operating temperature limit (red range) for Gearbox Temperature on the Archer DX G1000 EIS?
+a. > 105°C
+b. > 115°C
+*c. > 120°C
+d. > 140°C
+Explanation: Gearbox temperature is green below 115°C, amber from 115°C to 120°C, and red above 120°C.
+
+7. How does the G1000 EIS Fuel Calculation totalizer (GAL Used / GAL REM) determine fuel remaining?
+a. Directly from the float-type fuel quantity sensors in each wing tank
+*b. By subtracting calculated fuel flow from the pilot-entered/reset starting fuel quantity
+c. By weighing the main landing gear oleo struts
+d. From the FADEC high-pressure rail return sensor
+Explanation: The G1000 NXi Pilot's Guide explicitly notes that fuel calculations (GAL Used / GAL REM) do not use the aircraft fuel quantity indicators; they are computed from fuel flow since the last reset.
+
+8. On the MFD Navigation Map, what do the solid green circle, dashed green circle, and solid amber circle of the Fuel Range Ring represent?
+a. 10 NM, 25 NM, and 50 NM distance rings
+*b. Solid green = range to zero fuel; dashed green = range to reserve fuel; solid amber = currently operating on reserve fuel
+c. Green = glide range; amber = terrain clearance
+d. Solid green = VOR range; dashed green = DME range
+Explanation: The solid green circle indicates range until total fuel depletion, the dashed green circle indicates range until reserve fuel remains, and a solid amber circle indicates the aircraft is on reserve fuel.
+
+9. On the Archer DX G1000 EIS, what is the green operating range for Electrical System Voltage?
+a. 12.6 V to 14.0 V
+b. 22.0 V to 24.9 V
+*c. 25.0 V to 29.9 V
+d. 28.0 V to 32.0 V
+Explanation: For the 28V Archer DX G1000 system (Table 2-2b), electrical system voltage is red 0–24.9 V, green 25.0–29.9 V, and red ≥ 30.0 V.
+
+10. What is the green operating range and red warning threshold for Alternator Current on the Archer DX G1000 EIS?
+*a. 0–52 A green; 53–60 A amber; >60 A red
+b. 0–70 A green; 71–85 A amber; >85 A red
+c. 0–84 A green; 85–90 A amber; >90 A red
+d. 0–100 A green; >100 A red
+Explanation: Per Table 2-2b for the G1000 Archer DX, Alternator Current is green 0–52 A, amber 53–60 A, and red > 60 A.
+
+11. In the G1000 CAS system, how are Warning, Caution, and Advisory messages visually presented before acknowledgement?
+a. Warning = solid amber; Caution = solid white; Advisory = cyan
+*b. Warning = flashing red/white inverse; Caution = black text on yellow background; Advisory = white text on black background
+c. Warning = red text on yellow; Caution = white text on red; Advisory = green text
+d. All three flash in red until the Alerts softkey is pressed
+Explanation: Warnings flash between white-on-red and red-on-white (accepted via Master Warning), Cautions are black-on-yellow (accepted via Master Caution), and Advisories are white-on-black (info only).
+
+12. What aural chimes accompany G1000 Master Warning, Master Caution, and Advisory CAS messages in the PA-28-181?
+a. Continuous horn for Warning; single chime for Caution
+*b. Repeating 3 chimes for Warning; non-repeating 2 chimes for Caution; non-repeating single chime for Advisory
+c. Voice callout for all CAS messages
+d. Two chimes for Warning; one chime for Caution
+Explanation: Master Warning triggers a repeating 3-chime alert, Master Caution triggers a non-repeating 2-chime alert (suppressed for PITOT HT OFF), and Advisory triggers a single chime.
+
+13. Which G1000 CAS Warning message is generated if the alternator fails while the ALTR switch is ON?
+a. ALT OUT
+*b. ALTR FAIL
+c. ELEC BUS FAIL
+d. GEN OFF
+Explanation: Alternator failure as determined by the voltage regulator generates the red CAS Warning 'ALTR FAIL'.
+
+14. Which G1000 CAS Warning message illuminates if the engine starter motor remains energized for more than 30 seconds or while the engine is running?
+a. STARTER ON
+*b. START ENGD
+c. CRANK LIMIT
+d. FADEC START
+Explanation: 'START ENGD' is a red CAS Warning triggered if the starter is engaged for >30 seconds or energized while the engine is running.
+
+15. Which G1000 CAS Caution message is generated when engine coolant level is low?
+a. WATER LVL
+*b. COOL LVL
+c. RAD LOW
+d. COOL TEMP
+Explanation: On conventional avionics it illuminates the 'Water Level' light, whereas on the G1000 it generates the amber CAS Caution 'COOL LVL'.
+
+16. Which G1000 CAS Advisory message illuminates when the pilot selects the FORCE B switch or ECU B is active?
+a. FORCE B ON
+*b. ECU B ACTIVE
+c. FADEC B WARN
+d. BACKUP ECU
+Explanation: Selecting FORCE B generates the white CAS Advisory 'ECU B ACTIVE' (while 'GLOW ON' indicates the glow plugs are active).
+
+17. At what fuel tank levels are the amber Caution and red Warning CAS messages ('L FUEL QTY' / 'R FUEL QTY') triggered in the PA-28-181 G1000?
+a. Caution ≤ 10 gal; Warning ≤ 5 gal
+*b. Caution ≤ 5 gal; Warning ≤ 3 gal
+c. Caution ≤ 8 gal; Warning ≤ 2 gal
+d. Caution ≤ 6 gal; Warning ≤ 1 gal
+Explanation: Individual tank low fuel triggers an amber Caution at ≤ 5 gallons and a red Warning at ≤ 3 gallons (total fuel triggers Caution at ≤ 10 gal and Warning at ≤ 6 gal).
+
+18. Which white CAS Advisory message appears if the left and right fuel tank quantities differ by 10 gallons or more?
+a. TANK DIFF
+*b. FUEL IMBAL
+c. L/R FUEL
+d. ASYM FUEL
+Explanation: 'FUEL IMBAL' is a white CAS Advisory triggered when left and right tank fuel quantities differ by 10 gallons.
+
+19. What happens on an EIS gauge if sensory data to that instrument becomes invalid or unavailable?
+a. The gauge needle freezes at its last reading
+*b. A red 'X' is displayed across the instrument
+c. The gauge turns solid amber
+d. The MFD automatically powers down
+Explanation: If sensory data to any EIS instrument becomes invalid or unavailable, a red 'X' is displayed across that instrument field.
+
+20. Which MFD softkey sequence is used to reset the fuel totalizer remaining quantity (GAL REM) back to full capacity?
+a. Map Opt -> Detail -> RST Fuel
+*b. Engine -> System -> RST Fuel
+c. Alerts -> Fuel -> Zero
+d. FPL -> Menu -> Reset Fuel
+Explanation: Pressing Engine -> System -> RST Fuel on the MFD resets displayed fuel remaining (GAL REM) to maximum capacity and fuel used to zero.
+
+21. In the PA-28-181 Archer DX G1000 EIS, what is the Oil Pressure (bar) green range during OFF, START, and IDLE?
+a. 0–1.1 bar
+*b. 1.2–5.1 bar
+c. 2.3–5.1 bar
+d. 5.2–6.5 bar
+Explanation: Per Table 2-2b, at OFF, START, and IDLE, Oil Pressure is red 0–1.1 bar, green 1.2–5.1 bar, amber 5.2–6.5 bar, and red >6.5 bar.
+
+22. What are the green operating ranges for Fuel Temperature on the ground versus in flight in the Archer DX G1000 EIS?
+*a. 0°C to 65°C on ground; -5°C to +65°C in flight
+b. -30°C to +50°C on ground; -35°C to +50°C in flight
+c. 10°C to 80°C on ground; 0°C to 80°C in flight
+d. -10°C to +75°C on ground and in flight
+Explanation: Per Table 2-2b, Fuel Temperature is green 0°C to 65°C on the ground (amber -30 to -1°C) and -5°C to +65°C in flight (amber -35 to -6°C).
+
+23. Which two red CAS Warnings are generated if FADEC Channel A or FADEC Channel B experiences a fault in the Archer DX?
+a. FADEC A / FADEC B
+*b. ECU A FAIL / ECU B FAIL
+c. ENG A / ENG B
+d. CTRL A / CTRL B
+Explanation: In the G1000-equipped PA-28-181, FADEC faults generate red CAS Warnings 'ECU A FAIL' and 'ECU B FAIL'.
+
+24. Which CAS Caution message has its double-chime aural alert suppressed by design in the PA-28-181 G1000?
+a. COOL LVL
+*b. PITOT HT OFF
+c. L FUEL QTY
+d. CO LVL HIGH
+Explanation: When Pitot Heat is selected OFF, the amber CAS Caution 'PITOT HT OFF' is displayed without triggering the double-chime aural alert.
+
+25. What is the trigger threshold for the red CAS Warning 'CO LVL HIGH' versus the amber CAS Caution 'CO LVL HIGH'?
+a. Warning > 50 PPM; Caution > 20 PPM
+*b. Warning > 200 PPM; Caution ≥ 50 to < 200 PPM
+c. Warning > 500 PPM; Caution > 100 PPM
+d. Warning > 100 PPM; Caution > 25 PPM
+Explanation: Carbon Monoxide high triggers an amber Caution between 50 and 199 PPM, and a red Warning above 200 PPM.
+
+26. What happens to an EIS bar or readout when an engine parameter enters an amber caution or red warning band?
+a. It disappears from the EIS strip
+*b. The corresponding display readout flashes to draw pilot attention
+c. It switches the MFD to the Trip Planning page
+d. It turns cyan
+Explanation: When unsafe operating conditions occur (amber or red range), the corresponding EIS displays flash to indicate cautions and warnings.
+
+27. In the Archer DX G1000 EIS, what are the top two circular arc gauges displayed at the top of the EIS strip?
+a. Manifold Pressure (MAN IN) and RPM
+*b. POWER % (Load) and RPM
+c. Torque and ITT
+d. Oil Pressure and Fuel Flow
+Explanation: Unlike avgas aircraft (which show MAN IN and RPM), the FADEC diesel PA-28-181 Archer DX displays POWER % (Load) at the top, followed by Propeller RPM.
+
+28. How is the Wind effect reflected by the Fuel Range Ring on the MFD Navigation Map?
+a. The ring remains strictly centered on the aircraft icon
+*b. The ring shifts position relative to the aircraft according to wind direction and speed (e.g., shifting toward the tail in a headwind)
+c. The ring changes color from green to blue
+d. Wind is ignored in Fuel Range Ring calculations
+Explanation: The Fuel Range Ring accounts for heading, groundspeed, and wind, shifting toward the tail when flying into a headwind to show reduced range.
+
+29. Which white CAS Advisory messages alert the pilot to external avionics cooling fan failures?
+a. FAN A / FAN B
+*b. AV FAN FAIL, MFD FAN FAIL, and PFD FAN FAIL
+c. COOL FAN OFF
+d. AVIONICS HOT
+Explanation: Failures of the external cooling fans generate white CAS Advisories: 'AV FAN FAIL', 'MFD FAN FAIL', or 'PFD FAN FAIL'.
+
+30. What happens on the PFD after a Master Warning or Master Caution is acknowledged via the Master Warning/Caution pushbutton if the condition still exists?
+a. The CAS message is permanently erased
+*b. The message remains steady in the CAS window (red text on black for Warning; yellow text on black for Caution)
+c. The pushbutton continues flashing
+d. The message turns green
+Explanation: Once accepted via the Master Warning/Caution switch, Warnings display as steady red text on a black background and Cautions as steady yellow text on a black background until resolved.
+
+`);
+
+registerChapterText("technical-specific", "G1000-S4", "Garmin G1000 NXi – Section 4: Audio Panel (GMA 1347) & CNS", `
+1. Which Line Replaceable Unit (LRU) provides digital audio selection, intercom (ICS), marker beacon reception, and manual display reversionary control?
+a. GIA 63W
+*b. GMA 1347
+c. GTX 345R
+d. GDL 69A
+Explanation: The GMA 1347 integrates NAV/COM digital audio, intercom, marker beacon controls, clearance recorder, and the red DISPLAY BACKUP button.
+
+2. How does a pilot quickly load the emergency frequency (121.500 MHz) into the active COM frequency field?
+a. Press the XPDR VFR softkey
+*b. Press and hold the COM Frequency Transfer Key for 2 seconds
+c. Press the COM VOL/SQ knob twice
+d. Select COM3 MIC on the Audio Panel
+Explanation: Pressing and holding the COM Frequency Transfer Key for 2 seconds automatically tunes 121.500 MHz into the active COM frequency field.
+
+3. What color indicates which COM transceiver and which NAV radio are currently active for transmission and CDI navigation?
+a. Cyan
+*b. Green
+c. Magenta
+d. Amber
+Explanation: The selected active COM transceiver and active CDI NAV frequency are displayed in green; standby tuning boxes are outlined in cyan.
+
+4. What channel spacing options are supported by the G1000 NXi VHF COM transceivers?
+a. 25 kHz and 50 kHz
+*b. 25 kHz (760 channels) and 8.33 kHz (3040 channels)
+c. 8.33 kHz and 12.5 kHz only
+d. 10 kHz and 25 kHz
+Explanation: The COM radios support 25-kHz spacing (118.000–136.975 MHz) or 8.33-kHz spacing (118.000–136.990 MHz), configured on the Aux – System Setup 1 Page.
+
+5. What happens when the pilot presses the NAV VOL/ID knob on the PFD or MFD?
+a. Transfers standby and active NAV frequencies
+*b. Toggles the Morse code station identifier audio ON/OFF (displaying 'ID' next to active frequency)
+c. Switches tuning between NAV1 and NAV2
+d. Enables DME HOLD mode
+Explanation: Pressing the NAV VOL/ID knob turns Morse code identifier audio ON/OFF for the selected NAV tuning box, replacing the transfer arrow with a white 'ID'.
+
+6. When pressing COM1 MIC on the GMA 1347 Audio Panel, what happens to COM1 receiver audio?
+a. It remains muted until COM1 is pressed separately
+*b. COM1 receive is simultaneously selected automatically
+c. Both COM1 and COM2 audio are muted
+d. Cabin speaker is automatically selected
+Explanation: Selecting COM1 MIC (or COM2 MIC) simultaneously selects the corresponding receiver audio so the pilot automatically hears the radio they are transmitting on.
+
+7. What does pressing the COM 1/2 key on the GMA 1347 Audio Panel enable?
+a. Cross-side frequency tuning from the MFD
+*b. Split COM operation, allowing pilot (COM1) and copilot (COM2) to transmit simultaneously on separate radios
+c. Automatic relay between COM1 and COM2
+d. Emergency squelch override
+Explanation: Pressing COM 1/2 activates Split COM, letting the pilot use COM1 and the copilot use COM2 simultaneously.
+
+8. If a push-to-talk (PTT) switch becomes stuck, after how many seconds of continuous transmission does the COM transmitter automatically stop transmitting?
+a. 15 seconds
+b. 20 seconds
+*c. 35 seconds
+d. 60 seconds
+Explanation: If the PTT key sticks, the COM transmitter stops transmitting after 35 seconds of continuous operation, flashes the COM MIC annunciator, and posts a stuck-mic alert.
+
+9. What occurs during Audio Panel Fail-Safe Operation if the GMA 1347 fails?
+a. All audio is routed to the cabin speaker
+*b. A fail-safe circuit connects the pilot's headset and microphone directly to COM1 (speaker is inoperative)
+c. The copilot gains sole control of COM1 and COM2
+d. Audio is routed through the G5 standby unit
+Explanation: In Fail-Safe mode, the pilot's headset and mic are wired directly to COM1, while cabin speaker audio is unavailable.
+
+10. What happens if a monaural headset is plugged into one of the stereo headset jacks in the aircraft?
+a. It damages the GMA 1347 amplifier
+*b. It shorts the right channel to ground, causing all stereo headset users to hear audio in the left ear only
+c. It activates Pilot Isolation mode
+d. It mutes all marker beacon alerts
+Explanation: Using a monaural headset in a stereo jack shorts the right channel output to ground without damaging the unit, restricting audio to the left ear only.
+
+11. How much incoming COM audio does the GMA 1347 digital clearance recorder store, and how do you play back the previous block?
+a. 60 seconds; hold PLAY for 3 seconds
+*b. Up to 2.5 minutes; press PLAY twice within 0.5 seconds while playing to step back to the previous block
+c. 5 minutes; turn the PILOT/PASS knob counter-clockwise
+d. 90 seconds; press MKR/MUTE twice
+Explanation: The clearance recorder continuously records up to 2.5 minutes in memory blocks; pressing PLAY once plays the latest block, and pressing twice within 0.5 sec steps backward.
+
+12. When Music Input #1 is active, what happens when ATC radio or marker beacon audio is received?
+a. Music Input #1 is permanently disconnected until power cycle
+*b. Music Input #1 is soft-muted and gradually returns to normal volume within 0.5 to 4 seconds after the interruption ends
+c. ATC audio is blocked while music is playing
+d. Music Input #2 is also muted
+Explanation: Music Input #1 is soft-muted during radio or marker beacon reception and gradually returns over 0.5 to 4 seconds (holding MKR/MUTE for 3 sec toggles muting).
+
+13. In the Mode S Transponder, which digits are valid for entering a 4-digit squawk code?
+a. 0 through 9
+*b. 0 through 7 only
+c. 1 through 8 only
+d. 0 through 7 plus A–F
+Explanation: Octal transponder codes only use digits 0 through 7; digits 8 and 9 are not available on the XPDR Code softkeys.
+
+14. How long does the Special Position Identification (SPI) pulse remain active when the Ident softkey is pressed, and in which mode is it inhibited?
+a. 10 seconds; inhibited in ON mode
+*b. 18 seconds; inhibited in Standby (STBY) mode
+c. 30 seconds; inhibited on the ground
+d. 15 seconds; inhibited when code 1200 is set
+Explanation: Pressing Ident activates the SPI pulse for 18 seconds (displaying green 'IDNT'), and is inoperative in Standby mode.
+
+15. How does the Transponder Data Box indicate ALT mode on the ground versus in the air?
+a. Green ALT on ground; white ALT in air
+*b. White ALT on ground (Mode C altitude reporting inhibited); Green ALT in air (Mode C altitude reporting active)
+c. Amber ALT on ground; cyan ALT in air
+d. Flashing ALT on ground; steady ALT in air
+Explanation: On the ground, ALT mode appears in white (Mode A/C/S all-call replies inhibited); once airborne, it automatically switches to green ALT with full Mode C altitude reporting.
+
+16. What does a white 'R' appearing momentarily in the Transponder Data Box signify?
+a. Receiver failure
+*b. The transponder is replying to an interrogation
+c. RAIM prediction is active
+d. Reversionary transponder selected
+Explanation: A white 'R' appears momentarily whenever the transponder sends replies to ground or TCAS/TAS interrogations.
+
+17. In DME Tuning, what does selecting 'HOLD' mode do?
+a. Pauses DME distance countdown for 60 seconds
+*b. Keeps the DME transceiver paired with the last selected VHF NAV frequency even if the NAV radio is retuned
+c. Switches DME from nautical miles to kilometers
+d. Pairs DME with the active GPS waypoint
+Explanation: Selecting HOLD locks the DME frequency to the previously paired NAV frequency so you can retune the NAV radio without losing DME distance.
+
+18. During Marker Beacon reception, what does pressing the MKR/MUTE key once do?
+a. Turns off the O/M/I visual annunciations on the PFD
+*b. Mutes the current marker audio tone until the next marker beacon signal is received, leaving visual annunciations active
+c. Switches from High Sensitivity to Low Sensitivity
+d. Mutes COM1 and COM2 for 10 seconds
+Explanation: Pressing MKR/MUTE during reception silences the current tone (illuminating the MKR/MUTE annunciator) without affecting PFD visual flags, and automatically unmutes for the next beacon.
+
+19. In ICS Isolation modes, when both PILOT and COPLT annunciators are illuminated on the GMA 1347, who can hear the aircraft radios and aural alerts?
+a. Pilot only
+*b. Both Pilot and Copilot (passengers are isolated from radios/alerts and crew, but can talk to each other)
+c. Everyone in the aircraft
+d. Passengers only
+Explanation: When both PILOT and COPLT keys are illuminated, pilot and copilot share radios, aural alerts, and intercom, while passengers are isolated.
+
+20. In case of a VHF COM tuning failure in one of the GIA 63W units, what frequency is automatically tuned in the affected radio?
+a. 118.000 MHz
+*b. 121.500 MHz
+c. 122.800 MHz
+d. The last stored ATIS frequency
+Explanation: In the event of a COM system tuning failure, the emergency frequency 121.500 MHz is automatically tuned in the affected transceiver.
+
+21. Where on the PFD and MFD screens are the COM and NAV frequency boxes located?
+a. COM in upper-left; NAV in upper-right
+*b. NAV in upper-left; COM in upper-right
+c. Both in the lower-left corner
+d. Both in the center Navigation Status Box
+Explanation: NAV1 and NAV2 frequencies are located in the upper-left corner of the PFD and MFD, while COM1 and COM2 frequencies are in the upper-right corner.
+
+22. Where on the PFD screen is the Transponder Data Box located?
+a. Upper-center next to the Navigation Status Box
+*b. Lower-right corner to the left of the System Time box
+c. Lower-left corner below the airspeed tape
+d. Inside the HSI compass card
+Explanation: The Transponder Data Box (showing code, mode, and reply 'R') is located at the bottom right of the PFD just to the left of the System Time box.
+
+23. What appears next to the active COM frequency replacing the Frequency Transfer Arrow during COM transmission and reception?
+a. 'ANT' for transmit and 'SIG' for receive
+*b. White 'TX' during transmission and white 'RX' during signal reception
+c. Green 'ON' during both
+d. Flashing 'COM'
+Explanation: A white 'TX' appears next to the active COM frequency while transmitting, and a white 'RX' appears while receiving a signal.
+
+24. What does a white 'SQ' appearing next to the active COM frequency indicate?
+a. Squelch is operating normally in Auto mode
+*b. Automatic Squelch is disabled (continuous static noise may be heard)
+c. Squawk code 7700 is active
+d. Split COM is enabled
+Explanation: Pressing the COM VOL/SQ knob disables Automatic Squelch, displaying a white 'SQ' next to the active COM frequency.
+
+25. What happens when you press the small inner COM knob or small inner NAV knob?
+a. Transfers standby to active
+*b. Toggles the cyan Frequency Tuning Box and Frequency Transfer Arrow between COM1/COM2 or NAV1/NAV2
+c. Adjusts audio volume
+d. Tunes 121.500 MHz
+Explanation: Pushing the COM knob toggles the cyan tuning box between COM1 and COM2; pushing the NAV knob toggles it between NAV1 and NAV2.
+
+26. When loading or activating a VOR or ILS/LOC approach while GPS is the current CDI source, what does the G1000 automatically do with the approach NAV frequency?
+a. Ignores it until tuned manually
+*b. Automatically transfers the primary approach frequency into the NAV1 or NAV2 active frequency field
+c. Places it only in the DME window
+d. Deletes the COM standby frequency
+Explanation: When GPS is the selected CDI source, loading/activating a VOR or ILS/LOC approach automatically loads the primary approach frequency into the active NAV field.
+
+27. Which GMA 1347 audio panel keys are NOT used in Cessna Nav III / standard light single installations?
+a. COM1, COM2, NAV1, NAV2
+*b. COM3 MIC, COM3, TEL, and AUX
+c. MKR/MUTE and HI SENS
+d. PILOT and COPLT
+Explanation: Per Section 4.1 of the G1000 NXi Pilot's Guide, COM3 MIC, COM3, TEL, and AUX are not used in standard Nav III installations.
+
+28. What happens to cabin speaker audio when the pilot presses the Push-To-Talk (PTT) switch?
+a. Speaker volume doubles
+*b. Speaker audio is muted while transmitting (though critical aural warnings remain active on the speaker)
+c. Speaker switches to Music Input #2
+d. Nothing; speaker remains live
+Explanation: Cabin speaker audio is muted when the PTT is pressed, while critical aural alerts and warnings (altitude, traffic, autopilot) are always heard on the speaker even when SPKR is deselected.
+
+29. What happens to Music Input #2 compared to Music Input #1 on the GMA 1347?
+a. Music Input #2 is heard by the pilot only
+*b. Music Input #2 is heard only by the passengers and is never muted by radio or marker activity
+c. Music Input #2 overrides ATC transmissions
+d. Music Input #2 is disabled in flight
+Explanation: Music Input #2 routes exclusively to passenger headsets and is never soft-muted during radio transmissions or marker beacon reception.
+
+30. During GMA 1347 power-up self-test, how long do all Audio Panel annunciator lights illuminate, and which two functions are always selected after power-up?
+a. 5 seconds; COM2 and NAV2
+*b. Approximately 2 seconds; Speaker and Intercom are always selected on power-up
+c. 10 seconds; PA and MKR/MUTE
+d. 1 second; Pilot Isolation and Split COM
+Explanation: During power-up self-test, all GMA 1347 annunciators illuminate for ~2 seconds; afterward, previous settings are restored except Speaker and Intercom, which are always enabled.
+
+`);
+
+registerChapterText("technical-specific", "G1000-S5", "Garmin G1000 NXi – Section 5: Flight Management & Navigation", `
+1. How many map ranges are available on the G1000 NXi Navigation Map, and what is their span?
+a. 15 ranges from 1 NM to 500 NM
+*b. 28 ranges from 250 feet to 1000 NM
+c. 20 ranges from 500 feet to 2000 NM
+d. 24 ranges from 0.1 NM to 250 NM
+Explanation: There are 28 map ranges from 250 feet to 1000 NM; the indicated range ring value represents the distance from the aircraft icon to the range ring.
+
+2. What are the three available map orientations on the MFD Navigation Map Page?
+a. True Up, Magnetic Up, and Grid Up
+*b. North Up, Track Up, and Heading Up
+c. Course Up, North Up, and Wind Up
+d. Runway Up, Track Up, and North Up
+Explanation: Navigation maps can be oriented North Up (default), Track Up (aligned with ground track), or Heading Up (aligned with aircraft heading).
+
+3. What color represents the active flight plan leg currently being flown versus future legs on the Navigation Map?
+a. Cyan for active leg; green for future legs
+*b. Magenta for active leg; white for other flight plan legs
+c. Green for active leg; dashed magenta for future legs
+d. Amber for active leg; gray for future legs
+Explanation: The active flight plan leg currently being flown is drawn as a solid magenta line, while other legs in the flight plan are white.
+
+4. When panning the map with the Range Joystick, after how many seconds of no pointer movement does the map automatically re-center on the aircraft?
+a. 15 seconds
+b. 30 seconds
+c. 45 seconds
+*d. Approximately 60 seconds
+Explanation: If the map pointer is active and there is no pointer movement for about 60 seconds, the pointer disappears and the map re-centers on the aircraft.
+
+5. How do the four Map Declutter levels (Detail All, Detail-3, Detail-2, Detail-1) progressively remove information?
+a. Detail-1 shows everything; Detail All shows only the flight plan
+*b. Detail All shows everything; Detail-3 declutters land/weather/airports/TFRs; Detail-2 adds airspaces/NAVAIDs/obstacles; Detail-1 leaves only the active flight plan
+c. Detail-3 removes terrain; Detail-2 removes airports; Detail-1 removes airspace
+d. Declutter only affects the PFD Inset Map
+Explanation: Pressing Detail steps from All -> Detail-3 -> Detail-2 -> Detail-1, progressively stripping map layers until only the active flight plan remains in Detail-1.
+
+6. Because the PFD Inset Map is smaller than the MFD Navigation Map, how does its item declutter range compare to the MFD setting?
+a. Identical to the MFD range setting
+*b. Items are removed on the PFD Inset Map two range levels smaller than the MFD setting
+c. Items are removed two range levels larger than the MFD setting
+d. The PFD Inset Map never declutters aviation symbols
+Explanation: Items on the PFD Inset Map are removed two range levels smaller than the range configured in Map Settings (e.g., 100 NM on MFD becomes 50 NM on PFD Inset).
+
+7. What is the difference between TOPO terrain shading and REL (Relative Terrain) on the Navigation Map?
+a. TOPO shows weather radar; REL shows obstacles
+*b. TOPO shows land elevation contours like a sectional chart; REL color-codes terrain relative to the aircraft's current altitude (red/yellow/green)
+c. TOPO is only for VFR; REL is only for IFR
+d. There is no difference between TOPO and REL
+Explanation: TOPO displays absolute terrain elevation shading, while Relative Terrain (REL) compares terrain elevation to current aircraft altitude for clearance awareness.
+
+8. Which main MFD Page Groups are accessed by turning the large FMS knob?
+a. NAV, COM, XPDR, EIS, AUX
+*b. MAP, WPT, AUX, FPL, NRST
+c. PFD, MFD, SVT, TAWS, AFCS
+d. DPT, ENR, ARR, APR, MAPR
+Explanation: Turning the large FMS knob cycles through the five main MFD page groups: MAP, WPT (Waypoint), AUX (Auxiliary), FPL (Flight Plan), and NRST (Nearest).
+
+9. Which MFD pages are NOT accessed by turning the FMS knob directly, and instead require pressing the PROC key?
+a. Nearest Airports and Nearest VOR
+*b. Departure Loading, Arrival Loading, and Approach Loading pages
+c. Trip Planning and Utility pages
+d. Traffic Map and TAWS-B pages
+Explanation: Procedure Loading pages (Departure, Arrival, Approach) are accessed by pressing the PROC key rather than scrolling with the FMS knob.
+
+10. What are the default four fields displayed in the MFD Navigation Data Bar at the top of the screen (left to right)?
+a. BRG, DIS, ETE, ETA
+*b. GS, DTK, TRK, ETE
+c. TAS, GS, FOB, END
+d. ALT, VSR, XTK, MSA
+Explanation: By default, the four customizable MFD Navigation Data Bar fields display Ground Speed (GS), Desired Track (DTK), Track (TRK), and Estimated Time Enroute (ETE).
+
+11. In Vertical Navigation (VNV), how long prior to the Top of Descent (TOD) does the 'TOD within 1 minute' message appear alongside the Vertical Deviation Indicator (VDI)?
+a. 5 minutes prior to TOD
+b. 2 minutes prior to TOD
+*c. 1 minute prior to TOD
+d. 30 seconds prior to TOD
+Explanation: At 1 minute prior to TOD, 'TOD within 1 minute' appears in the PFD Navigation Status Box, a 'Vertical track' voice alert sounds, and the magenta VDI and RVSI chevron appear.
+
+12. What is the maximum number of characters allowed when entering a Flight ID in the Timer/References Window?
+a. 5 characters
+b. 6 characters
+*c. 7 characters
+d. 10 characters
+Explanation: Flight ID is limited to 7 characters, and any spaces entered are automatically removed upon completion.
+
+13. What triggers a 'NON WGS84 WPT' system message, and what is the Garmin operational warning regarding it?
+a. An expired Jeppesen database; update within 28 days
+*b. A waypoint derived from an unknown map datum incompatible with WGS84; do NOT use GPS to navigate to any active waypoint identified as NON WGS84 WPT
+c. A user waypoint without an elevation; verify MSA manually
+d. An NDB station outside 50 NM; tune ADF instead
+Explanation: Garmin warns pilots never to use GPS to navigate to a 'NON WGS84 WPT' because its coordinates come from an unknown datum and may be positioned in error.
+
+14. If Arrival Alerts are turned OFF on the Aux – System Setup 1 Page, when does the PFD Navigation Status Box display 'Arriving at waypoint'?
+a. Never
+*b. Approximately 10 seconds prior to reaching the final destination
+c. At 1.0 NM from the destination
+d. At 5.0 NM from the destination
+Explanation: When Arrival Alerts are OFF, only the PFD Navigation Status Box displays 'Arriving at waypoint' approximately 10 seconds before reaching the final destination.
+
+15. How can a pilot quickly enter a Direct-To (D->) destination from the Nearest Airports Window on the PFD?
+a. Press CLR, then type the ICAO code
+*b. Press Nearest softkey -> scroll with FMS knob to highlight airport -> press D-> key -> press ENT twice
+c. Press MENU -> select Direct-To -> press BACK
+d. Turn the HDG knob to the airport bearing
+Explanation: Pressing Nearest, highlighting the desired airport with the FMS knob, pressing the Direct-To (D->) key, and confirming with ENT activates direct navigation immediately.
+
+16. On the WPT – Airport Information Page, which softkeys switch between Airport/Runway/Frequency info and Airport Directory info?
+a. Map 1 and Map 2
+*b. Info 1 and Info 2
+c. WPT 1 and WPT 2
+d. Data 1 and Data 2
+Explanation: Info 1 displays airport coordinates, elevation, runways, and frequencies; Info 2 displays Airport Directory (AOPA / AC-U-KWIK) facility information.
+
+17. How many nearest airports (within 200 NM) can the G1000 NXi display in the Nearest Airports list?
+a. Up to 10 airports
+b. Up to 15 airports
+*c. Up to 25 airports
+d. Up to 50 airports
+Explanation: The Nearest Airports window and MFD page display up to 25 nearest airports meeting the minimum runway length and surface criteria set in System Setup 1.
+
+18. Under which condition will VNV indications (RVSI and VDI) be automatically removed from the PFD?
+a. Whenever the aircraft climbs above 10,000 feet
+*b. When the aircraft is > 250 feet below the active VNV Target Altitude, or OBS mode is active, or VNV is cancelled
+c. When COM1 is transmitting
+d. Whenever the MFD is showing the Engine page
+Explanation: Per Table 2-3, VNV indications are removed if the aircraft is >250 ft below the active VNV target altitude, XTK/TKE limits are exceeded, OBS suspends sequencing, or VNV is cancelled.
+
+19. Why does Garmin warn against using polarized eyewear with the G1000 NXi displays?
+a. It triggers false photo-cell auto-dimming
+*b. Polarized lenses may cause the flight displays to appear dim or completely blank
+c. It interferes with the infrared touchscreen bezel
+d. It causes double-vision on the SVT horizon
+Explanation: Because the LCD displays emit polarized light, wearing polarized sunglasses can make the screens appear dim or completely black at certain head angles.
+
+20. If interference from a hangar GPS repeater causes loss of attitude and heading on the ground, what distance does Garmin recommend moving the aircraft?
+a. More than 25 yards away
+b. More than 50 yards away
+*c. More than 100 yards away from the source of interference
+d. At least 500 yards away
+Explanation: Moving the aircraft more than 100 yards away from hangar GPS repeaters alleviates ground attitude/heading interference.
+
+21. When selecting 'Vectors-To-Final' (VTF) for an ILS or RNAV approach, what happens to the active flight plan sequence?
+a. It routes the aircraft through every Initial Approach Fix (IAF)
+*b. It bypasses all fixes prior to the Final Approach Fix (FAF) and provides an extended final approach course inbound to the FAF
+c. It deletes the missed approach procedure
+d. It automatically engages the autopilot in APR mode
+Explanation: Activating Vectors-To-Final (VTF) sets the Final Approach Fix (FAF) as the active waypoint with an extended inbound course line, skipping earlier IAF/IF waypoints.
+
+22. When Auto Zoom is enabled on the Navigation Map, what happens if a new terrain caution/warning or traffic advisory occurs?
+a. Auto Zoom is permanently disabled
+*b. The map automatically adjusts to the smallest range clearly showing the potential terrain impact area or traffic advisory
+c. The map zooms out to 1000 NM
+d. The PFD switches to Reversionary Mode
+Explanation: When a terrain or traffic alert occurs, maps automatically adjust to the smallest range that clearly displays the hazard, returning to the previous auto-zoom range once cleared.
+
+23. What does a magnifying glass icon next to the map range value in the upper-left quadrant of the range ring indicate?
+a. High-resolution SafeTaxi diagram active
+*b. The map range has been decreased beyond the point where the database can accurately represent map detail
+c. Auto Zoom is locked
+d. Measure Bearing/Distance mode is active
+Explanation: When zoomed in beyond the resolution capability of the basemap database, a magnifying glass icon appears next to the map range readout.
+
+24. In the G1000 NXi, what is the function of 'Smart Airspace' on the Navigation Map?
+a. Automatically requests ATC clearance via CPDLC
+*b. Highlights airspace boundaries at or near the aircraft's current altitude and de-emphasizes airspaces well above or below
+c. Blocks the aircraft from entering Class B airspace
+d. Displays only Restricted and Prohibited areas
+Explanation: Smart Airspace emphasizes airspaces within a vertical buffer of the aircraft's current altitude and subdues airspaces outside that vertical band.
+
+25. On the PFD Navigation Status Box (top center), what do white and magenta waypoint leg arrows indicate?
+*a. White = past leg; Magenta = active leg being navigated
+b. White = VFR waypoint; Magenta = IFR waypoint
+c. White = VOR leg; Magenta = NDB leg
+d. White = missed approach; Magenta = holding pattern
+Explanation: In the PFD Navigation Status Box and MFD Active Flight Plan, the active leg currently being navigated is highlighted in magenta.
+
+26. How many stored flight plans can the G1000 NXi Flight Plan Catalog store?
+a. Up to 10 flight plans
+b. Up to 25 flight plans
+*c. Up to 99 flight plans
+d. Only 1 active flight plan
+Explanation: The Flight Plan Catalog on the FPL Page Group can store up to 99 flight plans for reuse and inversion.
+
+27. What happens to stored flight plans when you select 'Invert Flight Plan' from the FPL Page Menu?
+a. It mirrors the route North-to-South
+*b. It reverses the sequence of waypoints in the flight plan for the return trip
+c. It converts all waypoints to user waypoints
+d. It deletes all altitude constraints
+Explanation: Inverting a flight plan reverses the waypoint order so you can fly the exact route back to your departure airport.
+
+28. Where is the PFD Inset Map displayed in normal mode versus Reversionary Mode?
+a. Upper-right in normal; upper-left in reversionary
+*b. Lower-left corner of the PFD in normal mode; lower-right corner in Reversionary Mode
+c. Center of the HSI in both modes
+d. Lower-right corner in both modes
+Explanation: In normal mode, the PFD Inset Map appears in the lower-left corner; in Reversionary Mode (when EIS occupies the left side), it moves to the lower-right corner.
+
+29. What is the purpose of the 'Measure Bearing/Distance' tool accessed from the Navigation Map MENU?
+a. Calibrates the GMU 44 magnetometer
+*b. Displays a dashed measurement line and pointer to measure exact bearing, distance, and terrain elevation between any two map points
+c. Computes wind drift angle automatically
+d. Sets the OBS radial
+Explanation: Selecting Measure Bearing/Distance displays a dashed line and pointer giving real-time bearing, distance, and land elevation between points.
+
+30. Which database types are displayed on the MFD Power-up Page for currency verification?
+a. Only the Jeppesen Navigation database
+*b. System version, Land, SafeTaxi, Terrain, Obstacle, Navigation, Airport Directory, and FliteCharts/ChartView databases
+c. Only Terrain and Obstacle databases
+d. Engine trend logs and pilot profiles
+Explanation: The MFD Power-up Page displays version/effective dates for System software, Land, SafeTaxi, Terrain, Obstacle, Navigation, Airport Directory, and Chart databases.
+
+`);
+
+registerChapterText("technical-specific", "G1000-S6", "Garmin G1000 NXi – Sections 6–8: Hazard Avoidance, AFCS & SVT", `
+1. Which line replaceable unit (LRU) provides active Traffic Advisory System (TAS) interrogations independent of ATC ground radar?
+a. GTX 335R
+*b. GTS 800
+c. GDL 69A
+d. GEA 71
+Explanation: The optional GTS 800 TAS uses active interrogations of Mode S and Mode C transponders to provide traffic advisories independent of ATC ground stations.
+
+2. In the G1000 NXi Traffic symbology, what symbols represent Non-Threat Traffic, Proximity Advisory, Traffic Advisory (TA), and Resolution Advisory (RA)?
+a. All are solid red circles
+*b. Hollow white/cyan diamond = Non-Threat; Solid white/cyan diamond = Proximity; Solid yellow/amber circle = Traffic Advisory (TA); Solid red square = Resolution Advisory (RA)
+c. Green triangle = Non-Threat; Yellow square = TA; Red diamond = RA
+d. Hollow blue circle = Non-Threat; Solid magenta circle = TA
+Explanation: Standard Garmin traffic symbology uses a hollow diamond (other traffic), solid diamond (proximity within 6 NM / ±1200 ft), solid yellow/amber circle (TA), and solid red square (RA).
+
+3. On traffic symbols, what does '+05' above a traffic icon with a down arrow next to it signify?
+a. Traffic is 5 NM away descending at 500 fpm
+*b. Traffic is 500 feet above your altitude and descending at > 500 fpm
+c. Traffic is at Flight Level 050 climbing
+d. Traffic closure rate is 50 knots
+Explanation: Relative altitude is shown in hundreds of feet (+05 = 500 ft above, -03 = 300 ft below), and a vertical arrow indicates climb or descent greater than 500 fpm.
+
+4. In TAWS-B / Terrain-SVT alerting, what colors represent terrain within 100 feet below (or above) aircraft altitude versus terrain 100 to 1000 feet below aircraft altitude?
+a. Blue and Green
+*b. Red (warning: within 100 ft below or above) and Yellow/Amber (caution: 100 to 1000 ft below)
+c. Magenta and Cyan
+d. White and Gray
+Explanation: TAWS-B / Terrain displays shade terrain red when within 100 ft below or above current altitude, and yellow/amber when between 100 ft and 1000 ft below current altitude.
+
+5. What aural and visual alerts accompany a TAWS-B Forward Looking Terrain Avoidance (FLTA) Caution versus Warning?
+a. Single chime for both
+*b. Amber 'TERRAIN' / 'OBSTACLE' annunciation + 'Caution, Terrain' voice alert; Red 'PULL UP' annunciation + 'Terrain, Terrain; Pull Up, Pull Up' voice alert
+c. Three chimes only, no voice
+d. Flashing white 'GND PROX'
+Explanation: FLTA Cautions display amber TERRAIN/OBSTACLE with 'Caution, Terrain/Obstacle' audio; Warnings display red PULL UP with 'Terrain/Obstacle; Pull Up' voice commands.
+
+6. What is the function of the optional L-3 Stormscope (WX-500) interfaced with the G1000 NXi?
+a. Measures wind shear ahead of the aircraft
+*b. Detects electrical discharges (lightning strikes) from thunderstorms and displays cell/strike icons on the Stormscope and Navigation maps
+c. Receives satellite NEXRAD radar images
+d. Detects clear air turbulence
+Explanation: The Stormscope detects lightning discharges around the aircraft and plots strike or cell symbols in 360° or 120° arc views.
+
+7. Why does Garmin issue a WARNING against using data link NEXRAD weather for maneuvering in or near hazardous weather?
+a. NEXRAD only shows cloud tops above FL300
+*b. Due to inherent time delays in gathering, processing, and transmitting data link weather, displayed radar may be significantly older than indicated
+c. NEXRAD disables GPS navigation
+d. NEXRAD cannot detect precipitation
+Explanation: Data link weather (SiriusXM / FIS-B) has inherent processing and transmission latency, so it must only be used for strategic avoidance, never tactical penetration.
+
+8. How does the GFC 700 Automatic Flight Control System (AFCS) indicate Flight Director (FD) active modes vs. armed modes in the AFCS Status Box at the top of the PFD?
+a. Armed modes in red; active modes in cyan
+*b. Active modes in green (center/left); armed modes in white (below/right)
+c. Active modes in magenta; armed modes in amber
+d. Both active and armed modes flash in white
+Explanation: In the PFD AFCS Status Box, currently active lateral and vertical modes are annunciated in green, while armed modes appear in white.
+
+9. What happens when you press the AP key on the PFD/MFD bezel while the Flight Director is off?
+a. Only the Flight Director turns on without servo engagement
+*b. Both the Autopilot and Flight Director engage in the default lateral (ROL) and vertical (PIT) modes
+c. The autopilot engages in HDG and ALT hold modes automatically
+d. Nothing happens unless FD is pressed first
+Explanation: Pressing the AP key engages both the Autopilot and Flight Director in the default Roll Hold (ROL) and Pitch Hold (PIT) modes.
+
+10. If the Autopilot is engaged, what happens if you press the FD key?
+a. The Flight Director command bars disappear while the autopilot stays engaged
+*b. The FD key is disabled while the Autopilot is engaged (you must disengage AP first)
+c. Both AP and FD disconnect immediately
+d. The aircraft enters Go-Around mode
+Explanation: Per Section 1.2 / Section 7 of the Pilot's Guide, if the Autopilot is engaged, the FD key is disabled.
+
+11. What warning does Garmin give regarding the autopilot when flying an approach with vertical guidance (ILS/LPV/VNAV)?
+a. The autopilot disconnects automatically at 1000 ft AGL
+*b. The autopilot will NOT level the aircraft at the MDA/DH even if the MDA/DH is set in the Selected Altitude box
+c. The autopilot automatically executes a missed approach at DH
+d. The autopilot cannot track a localizer
+Explanation: Garmin warns that when flying an approach with vertical guidance, the autopilot will follow the glideslope/glidepath through MDA/DH and will NOT level off at the selected altitude.
+
+12. What does pressing and holding the Control Wheel Steering (CWS) button on the control yoke allow the pilot to do while the autopilot is engaged?
+a. Permanently disconnects the autopilot
+*b. Temporarily hand-fly the aircraft to a new pitch/roll attitude without disengaging the autopilot, synchronizing pitch/roll references upon release
+c. Transfers control to the copilot's FMS
+d. Triggers the transponder IDENT
+Explanation: Holding CWS disengages the pitch and roll servos while pressed so you can manually maneuver; releasing CWS re-engages servos and syncs the pitch/heading reference.
+
+13. What is SafeTaxi on the G1000 NXi, and at what map range does it typically become visible?
+a. An autopilot auto-taxi system
+*b. Geo-referenced airport diagrams showing runways, taxiways, FBOs, and hot spots with ownship position, visible at close map ranges (default 1.5 NM, max 5 NM)
+c. A database of local ground transportation
+d. A runway friction estimator
+Explanation: SafeTaxi overlays detailed airport surface diagrams with ownship position on the map at ranges of 5 NM or below (default 1.5 NM).
+
+14. What is the difference between Garmin FliteCharts and Jeppesen ChartView on the MFD?
+a. FliteCharts are only for VFR; ChartView is only for IFR
+*b. FliteCharts are FAA/government terminal procedure charts (not geo-referenced ownship); ChartView are Jeppesen charts that display the ownship airplane symbol on plan views
+c. ChartView works without a database
+d. There is no difference
+Explanation: ChartView uses Jeppesen terminal charts and supports geo-referenced aircraft position on plan views, whereas FliteCharts uses government NACO charts.
+
+15. Where is Flight Data Logging stored on the G1000 NXi, and what file format does it record?
+a. Internal flash memory only in PDF format
+*b. Automatically recorded as .csv files onto an SD card inserted in the top MFD slot
+c. Transmitted via ADS-B to Garmin servers
+d. Stored on the GMA 1347 audio module
+Explanation: When an SD card is inserted in the top MFD slot, Flight Data Logging automatically records flight and engine parameters to .csv files for post-flight debriefing.
+
+16. What triggers the 'USP ACTIVE' (Underspeed Protection) CAS warning when the GFC 700 Autopilot is engaged?
+a. Airspeed exceeds Vne
+*b. Autopilot is engaged and airspeed falls below the minimum USP threshold or stall warning activates
+c. Engine load drops below 20%
+d. Flaps are extended above 102 KIAS
+Explanation: Underspeed Protection ('USP ACTIVE') engages when the autopilot is active and airspeed drops too low, preventing an autopilot-induced stall.
+
+17. In Synthetic Vision Technology (SVT), what do the magenta rectangular 'Pathways' boxes on the PFD represent?
+a. Restricted airspace boundaries
+*b. A 3D 'highway in the sky' depicting the active flight plan course, track, and vertical profile
+c. Thunderstorm cells
+d. Runway hold-short lines
+Explanation: SVT Pathways draw 3D magenta boxes along the active GPS flight plan route and vertical path for enhanced situational awareness.
+
+18. On the SVT PFD display, at what distance do airport position markers and 4-letter airport identifiers appear?
+a. Markers within 50 NM; identifiers within 25 NM
+*b. Markers within approximately 15 NM; airport identifiers within approximately 9 NM
+c. Markers within 5 NM; identifiers within 2 NM
+d. Only for the destination airport
+Explanation: When SVT Airport Signs (APT Sign) are enabled, airport markers appear within ~15 NM and identifiers appear within ~9 NM.
+
+19. What does the 'SurfaceWatch' feature (when installed and enabled) provide during takeoff and landing?
+a. Measures runway braking action
+*b. Provides visual and aural alerts if lining up on a taxiway, wrong runway, or a runway too short for the aircraft
+c. Controls nosewheel steering
+d. Turns on landing lights automatically
+Explanation: SurfaceWatch monitors GPS position against runway data to alert pilots of takeoff/landing on taxiways, short runways, or incorrect runways.
+
+20. In the PA-28-181 Archer DX, why does the POH warn against activating the FORCE B switch when operating solely on the FADEC backup battery?
+a. It drains the G1000 PFD battery
+*b. Only A-FADEC is connected to the FADEC backup battery; switching to FORCE B disconnects power to A-FADEC and shuts down the engine
+c. It causes propeller overspeed above 2500 RPM
+d. It trips the alternator circuit breaker
+Explanation: Per the PA-28-181 Supplement Section 3 & 7, only A-FADEC is wired to the 30-minute backup battery; activating FORCE B on backup battery cuts FADEC power and stops the engine.
+
+21. On the PFD/MFD bezel, what does pressing the Direct-To (D->) key allow the pilot to do?
+a. Automatically engages the autopilot in NAV mode
+*b. Activates direct-to navigation by entering a destination waypoint identifier or selecting one from the active route/nearest list
+c. Switches the HSI CDI between GPS and VOR1
+d. Resets the generic flight timer
+Explanation: Pressing the Direct-To (D->) key opens the Direct-To window to establish a direct course to a specified waypoint or active flight plan waypoint.
+
+22. What is the function of the FPL key on the PFD and MFD bezels?
+a. Displays fuel flow and fuel remaining calculations
+*b. Displays and manages the Active Flight Plan window (PFD) or Active Flight Plan and Flight Plan Catalog pages (MFD)
+c. Activates Flight Level Change (FLC) mode
+d. Tunes the emergency frequency 121.500 MHz
+Explanation: Pressing the FPL key opens the Active Flight Plan window on the PFD or the Active Flight Plan Page on the MFD.
+
+23. When entering data with the flashing cursor active, what are the distinct roles of the large (outer) FMS knob and small (inner) FMS knob?
+a. Large knob selects characters; small knob moves the cursor
+*b. Large knob moves the cursor location/scrolls lists; small knob selects individual characters/options for the highlighted field
+c. Large knob adjusts volume; small knob adjusts squelch
+d. Both knobs perform the exact same function
+Explanation: With the selection cursor ON, the large FMS knob moves the cursor between fields or scrolls lists, while the small FMS knob selects alphanumeric characters or options.
+
+24. What happens when you press the small inner FMS knob momentary push-button (PUSH CRSR)?
+a. Returns immediately to the Navigation Map
+*b. Turns the flashing selection cursor ON or OFF
+c. Transfers standby and active COM frequencies
+d. Activates OBS mode
+Explanation: Pressing the FMS knob (PUSH CRSR) toggles the flashing selection cursor ON or OFF for data entry.
+
+25. What does the 'Along Track Offset' (ATK) feature on the MFD Active Flight Plan Menu allow the pilot to create?
+a. A parallel airway 5 NM left or right of course
+*b. A temporary waypoint along the flight plan route at a specified distance before or after an existing flight plan waypoint
+c. A holding pattern at the destination airport
+d. A custom vertical descent angle
+Explanation: An Along Track Offset creates a waypoint along the active flight plan path at a specified distance prior to (-) or past (+) a selected waypoint.
+
+26. What is the purpose of the 'Parallel Track' feature on the MFD Active Flight Plan Menu?
+a. Tracks two VOR radials simultaneously
+*b. Offsets the entire active flight plan route laterally left or right by a pilot-specified distance (up to 99 NM)
+c. Displays both PFD and MFD maps on one screen
+d. Synchronizes GPS1 and GPS2
+Explanation: Parallel Track shifts the flight plan course laterally left or right by a specified offset distance while maintaining the original route geometry.
+
+27. In the G1000 NXi, when does the system automatically sequence from a Holding Pattern back to the active flight plan?
+a. After completing exactly two turns
+*b. When the pilot presses the SUSP softkey to unsuspend waypoint sequencing
+c. Automatically upon crossing the holding fix outbound
+d. When the HDG knob is pushed
+Explanation: When flying a user-defined or published hold, automatic sequencing is suspended ('SUSP'); pressing the SUSP softkey resumes normal flight plan sequencing.
+
+28. On the Aux – Trip Planning Page, which two modes can be used to compute ETE, ETA, fuel required, and sunrise/sunset times?
+a. VFR Mode and IFR Mode
+*b. Automatic Mode (using present position/active FPL) and Manual Mode (using pilot-entered waypoints, TAS, fuel flow, and winds)
+c. Day Mode and Night Mode
+d. Enroute Mode and Approach Mode
+Explanation: The Aux – Trip Planning Page operates in Automatic Mode (live flight plan/sensor data) or Manual Mode (pilot-entered route, speed, fuel flow, and wind inputs).
+
+29. When ADS-B In traffic (GTX 345R) is displayed on the G1000 NXi, what additional data can Conflict Situational Awareness (CSA) provide compared to basic TIS-A?
+a. Only traffic within 5 NM
+*b. Traffic velocity vectors, projected collision alerts, flight IDs, and both airborne and surface traffic depiction
+c. Weather radar imagery from nearby aircraft
+d. Automatic TCAS II climb/descend resolution commands
+Explanation: ADS-B In with CSA tracks traffic trajectories, displays velocity vectors/flight IDs, and provides airborne and surface traffic alerting.
+
+30. In the PA-28-181 Archer DX with G1000, what happens if both the Alternator and Main Battery fail in flight?
+a. The engine stops immediately
+*b. The engine continues operating on A-FADEC for up to 30 minutes powered by the FADEC backup battery (and PFD runs for ~30 min on Emergency Battery if >23.3V prior to flight)
+c. Only B-FADEC remains powered for 90 minutes
+d. The G1000 MFD remains powered while the PFD shuts off
+Explanation: Per the PA-28-181 Supplement, if both Main Battery and Alternator fail, A-FADEC runs for up to 30 minutes on the dedicated FADEC backup battery while the Emergency Battery powers essential flight instruments (PFD/G5/COM1/NAV1) for 30 minutes.
+
 `);
