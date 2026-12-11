@@ -2003,7 +2003,7 @@ Explanation: See the diagram below.
 [image: oilpx.png]
 
 16. Maximum Oil Pressure (cold start < 20 sec):
-*a. 2.3 bar (33.4 psi)
+*a. 6.5 bar
 b. 1.2 bar (14.5 psi)
 c. 1 bar
 d. 6 bar (94 psi)
@@ -7110,3 +7110,1167 @@ d. Stored on the GMA 1347
 Explanation: With an SD card inserted in the top MFD slot, Flight Data Logging automatically records flight and engine parameters as .csv files.
 
 `);
+registerChapterText("technical-specific", "PA28-SEC1-SEC2", "PA-28-181 Archer DX – Section 1 (General) & Section 2 (Limitations, CAS & G1000 Indications)", `
+1. Who is the manufacturer of the TAE 125-02-114 engine installed on the PA-28-181 Archer III (as listed in the POH Supplement)?
+*a. Technify Motors GmbH
+b. Textron Lycoming
+c. Rotax Aircraft Engines
+d. Thielert Aviation USA
+Explanation: The POH Supplement specifies Technify Motors GmbH as the manufacturer of the TAE 125-02-114 engine.
+
+2. What is the exact engine model designation for the Piper Archer III DX installation?
+a. TAE 125-02-99
+*b. TAE 125-02-114
+c. IO-360-A4M
+d. TAE 125-01-135
+Explanation: The engine model installed under EASA STC 10014364 is TAE 125-02-114.
+
+3. Which description accurately characterizes the TAE 125-02-114 engine?
+a. Air-cooled, horizontally opposed 4-cylinder with carburetors and dual magnetos
+*b. Liquid-cooled, in-line four-stroke 4-cylinder turbocharged engine with DOHC, direct fuel injection, and common-rail technology
+c. Liquid-cooled, V-6 twin-turbocharged engine with mechanical fuel injection
+d. Air-cooled, in-line 4-cylinder supercharged engine with single overhead camshaft
+Explanation: The TAE 125-02-114 is a liquid-cooled, in-line four-stroke 4-cylinder turbocharged engine with DOHC, direct fuel injection, and common-rail technology.
+
+4. What is the displacement of the TAE 125-02-114 engine?
+*a. 1991 ccm (121.5 cubic inches)
+b. 2400 ccm (146.5 cubic inches)
+c. 1598 ccm (97.5 cubic inches)
+d. 1991 ccm (155.0 cubic inches)
+Explanation: The engine has a displacement of 1991 ccm (121.5 cubic inches).
+
+5. What is the built-in reduction gearbox ratio (i) driving the propeller on the TAE 125-02-114?
+a. i = 1.45
+*b. i = 1.69
+c. i = 2.43
+d. i = 1.00 (direct drive)
+Explanation: The propeller is driven by a built-in gearbox with ratio i = 1.69 featuring mechanical vibration dampening and overload release.
+
+6. Due to the diesel/jet-fuel principle of the TAE 125-02-114, which original flight manual items are no longer valid?
+a. Wing flaps, stabilator trim, and rudder trim
+*b. Carburetor and carburetor pre-heating, ignition magnetos and spark plugs, and mixture control and priming system
+c. Fuel selector valve, parking brake, and main landing gear brakes
+d. Pitot heat, stall warning horn, and ELT
+Explanation: Carburetor/pre-heating, magnetos/spark plugs, and mixture/priming systems do not apply to the TAE 125-02-114 installation.
+
+7. If both the main battery and alternator fail, for how long can the engine operate on the FADEC backup battery, and which FADEC channel is powered?
+a. 15 minutes on B-FADEC
+*b. Maximum 30 minutes on A-FADEC
+c. 60 minutes on both A-FADEC and B-FADEC
+d. 90 minutes on B-FADEC
+Explanation: If the main battery and alternator fail, the engine operates on A-FADEC for a maximum of 30 minutes on FADEC backup battery power.
+
+8. Who manufactures the propeller on the PA-28-181 Archer DX, and how is blade pitch controlled?
+a. Sensenich; hydraulically controlled by engine oil pressure
+*b. MT Propeller Entwicklung GmbH; electronically controlled by FADEC
+c. McCauley; manually controlled by a cockpit lever
+d. Hartzell; pneumatically controlled by turbocharger bleed air
+Explanation: The constant-speed propeller is manufactured by MT Propeller Entwicklung GmbH and electronically controlled by FADEC.
+
+9. Which propeller model and diameter are fitted to the PA-28-181 Archer III?
+a. MTV-6-A/187-129 with 1.87 m (73.6 in) diameter
+*b. MTV-6-A/190-69 with 1.90 m (74.8 in) diameter
+c. MTV-6-A/190-69 with 1.87 m (73.6 in) diameter
+d. MTV-6-A/187-129 with 1.90 m (74.8 in) diameter
+Explanation: The PA-28-181 Archer III uses propeller model MTV-6-A/190-69 (3 wooden composite blades) with a diameter of 1.90 m (74.8 in).
+
+10. Which primary fuel and alternative fuels are approved for the TAE 125-02-114?
+a. AVGAS 100LL and AVGAS 100 only
+*b. JET A-1 / Jet A (ASTM 1655), JP-8 / JP-8+100, Fuel No. 3, Diesel (DIN EN 590), TS-1, and SASOL GTL Diesel
+c. Automotive Mogas and Jet A-1 only
+d. AVGAS 100LL mixed with up to 10% Diesel
+Explanation: JET A-1 / Jet A (ASTM 1655) is the primary fuel, with JP-8/JP-8+100, Fuel No. 3, Diesel (DIN EN 590), TS-1, and SASOL GTL Diesel approved as alternatives.
+
+11. Which of the following is an approved engine oil for the TAE 125-02-114?
+a. AeroShell Oil W100 Plus
+*b. AeroShell Oil Diesel Ultra, AeroShell Oil Diesel 10W-40, Shell Helix Ultra 5W-40, or Shell Helix Ultra 5W-30
+c. Mobil Jet Oil II
+d. Phillips 66 X/C 20W-50
+Explanation: The four approved engine oils are AeroShell Oil Diesel Ultra, AeroShell Oil Diesel 10W-40, Shell Helix Ultra 5W-40, and Shell Helix Ultra 5W-30.
+
+12. Which of the following is an approved gearbox oil for the TAE 125-02-114?
+a. AeroShell Oil Diesel 10W-40
+*b. Centurion Gearbox Oil N1 or Shell Spirax S6 GXME 75W-80
+c. MIL-H-5606 hydraulic fluid
+d. BASF Glysantin G48
+Explanation: Approved gearbox oils include Centurion Gearbox Oil N1, Shell Spirax S6 GXME 75W-80, Shell Spirax S4 G 75W-90, Shell Spirax EP 75W-90, Shell Getriebeöl EP 75W-90 API GL-4, Shell Spirax GSX 75W-80 GL-4, and Shell Spirax S6 ATF ZM.
+
+13. What is the required coolant mixture ratio and its freezing point?
+a. 70:30 water to radiator protection; freezing point -25°C
+*b. 50:50 water to radiator protection; freezing point -36°C
+c. 100% radiator protection concentrate; freezing point -50°C
+d. 50:50 water to radiator protection; freezing point -32°C
+Explanation: Coolant must be a 50:50 ratio of water and approved radiator protection (e.g., G48), which has a freezing point of -36°C.
+
+14. Under what fluid condition is starting the engine strictly prohibited under any circumstances?
+a. If engine oil is at the maximum dipstick mark
+*b. If any fluid level is too low
+c. If coolant temperature is 20°C
+d. If fuel tanks are filled to 24 US gal each
+Explanation: Section 1 and Section 2 state a WARNING that the engine must not be started under any circumstances if any fluid level is too low.
+
+15. In the POH Supplement, what is the distinction between WARNING and CAUTION?
+a. WARNING applies only to ground operations; CAUTION applies only in flight
+*b. WARNING means non-compliance could lead to injury or death; CAUTION means non-compliance could cause damage to the engine or other components
+c. WARNING is advisory info; CAUTION requires immediate landing
+d. Both have the exact same definition
+Explanation: WARNING warns of potential personal injury or death, while CAUTION warns of potential damage to the engine or other components.
+
+16. What are the wingspan, overall length, and height of the PA-28-181?
+a. Wingspan 30 ft; Length 24 ft; Height 10 ft
+*b. Wingspan 35 ft 6 in; Length 24 ft; Height 7 ft 3.6 in
+c. Wingspan 36 ft 6 in; Length 25 ft; Height 7 ft 6 in
+d. Wingspan 35 ft 6 in; Length 28 ft; Height 8 ft 2 in
+Explanation: Three-view dimensions list wingspan as 35 ft 6 in, length as 24 ft, and height as 7 ft 3.6 in (7 ft 3 in in summary notes).
+
+17. What are the elevator span, wing root chord, and wing tip chord of the PA-28-181?
+a. Elevator span 10 ft; Root chord 6 ft; Tip chord 4 ft
+*b. Elevator span 12 ft 10.48 in; Root chord 5 ft 3 in; Tip chord 3 ft 6.2 in
+c. Elevator span 14 ft 2 in; Root chord 5 ft 3 in; Tip chord 2 ft 10 in
+d. Elevator span 12 ft 10.48 in; Root chord 4 ft 6 in; Tip chord 3 ft 6.2 in
+Explanation: Elevator/stabilator span is 12 ft 10.48 in, root chord is 5 ft 3 in, and tip chord is 3 ft 6.2 in.
+
+18. What is the minimum turning radius (from pivot point to wingtip) and the distance between the main wheels?
+a. Turning radius 24 ft; Main wheels distance 6 ft 6.91 in
+*b. Turning radius 30 ft; Main wheels distance 10 ft
+c. Turning radius 35 ft 6 in; Main wheels distance 12 ft 10.48 in
+d. Turning radius 20 ft; Main wheels distance 10 ft
+Explanation: Minimum turning radius from pivot point to wingtip is 30 ft, main wheel distance is 10 ft, and nose-to-main wheel distance is 6 ft 6.91 in.
+
+19. What are the wing loading, power loading, and maximum baggage allowance for the PA-28-181?
+a. Wing loading 14.2 lbs/sq ft; Power loading 15.0 lbs/hp; Baggage 100 lbs
+*b. Wing loading 15.0 lbs/sq ft; Power loading 14.2 lbs/hp; Baggage 200 lbs (24 cu ft)
+c. Wing loading 18.0 lbs/sq ft; Power loading 12.5 lbs/hp; Baggage 200 lbs
+d. Wing loading 15.0 lbs/sq ft; Power loading 14.2 lbs/hp; Baggage 120 lbs
+Explanation: Wing loading is 15.0 lbs/sq ft, power loading is 14.2 lbs/hp, and maximum baggage weight is 200 lbs in a 24 cu ft compartment.
+
+20. What are the C.G. forward and rearward limits at 2550 lbs and at 2050 lbs, and where is the reference datum located?
+a. At 2550 lbs: 82.0 to 93.0 in; Datum is at the firewall
+*b. At 2550 lbs: 88.6 to 93.0 in; At 2050 lbs: 82.0 to 93.0 in; Datum is 78.4 in ahead of the wing leading edge at the straight/tapered intersection
+c. At 2550 lbs: 85.0 to 95.0 in; Datum is at the propeller spinner tip
+d. At 2550 lbs: 88.6 to 91.0 in; Datum is 78.4 in aft of the leading edge
+Explanation: Forward C.G. limit is 88.6 in at 2550 lbs and 82.0 in at 2050 lbs, rearward limit is 93.0 in, and the datum is 78.4 in ahead of the wing leading edge at the intersection of the straight and tapered sections.
+
+21. What are the take-off and maximum continuous power and RPM limits for the TAE 125-02-114?
+*a. 114 kW (155 hp) at 2300 RPM
+b. 99 kW (135 hp) at 2300 RPM
+c. 114 kW (155 hp) at 2700 RPM
+d. 135 kW (180 hp) at 2400 RPM
+Explanation: Take-off and max continuous power is 114 kW (155 hp) and take-off/max continuous propeller RPM is 2300 RPM.
+
+22. Unless explicitly stated otherwise in the POH Supplement, all RPM values refer to:
+a. Engine crankshaft RPM
+*b. Propeller RPM
+c. Turbocharger turbine RPM
+d. Alternator rotor RPM
+Explanation: Section 2 Note states that all RPM values in the supplement refer to propeller RPM unless stated otherwise.
+
+23. What is the maximum certified operating altitude for the TAE 125-02-114 installation?
+a. 12,000 ft (3,658 m)
+b. 14,000 ft (4,267 m)
+*c. 16,400 ft (5,000 m)
+d. 18,000 ft (5,486 m)
+Explanation: The installation is certified up to a maximum altitude of 16,400 ft (5,000 m).
+
+24. What does Section 2 state regarding starting the engine with external power?
+a. Allowed only when battery voltage is below 20 V
+*b. Starting the engine with external power is not allowed; if starting is not possible using battery power, battery condition must be verified before flight
+c. Allowed only in cold weather below -20°C
+d. Allowed provided the alternator switch is OFF
+Explanation: Section 2 explicitly prohibits starting the engine with external power.
+
+25. What are the minimum starting, minimum operating limit, and maximum operating limit temperatures for engine oil?
+*a. Min start: -32°C; Min operating: 50°C; Max operating: 140°C
+b. Min start: -32°C; Min operating: 60°C; Max operating: 105°C
+c. Min start: -30°C; Min operating: 50°C; Max operating: 120°C
+d. Min start: 0°C; Min operating: 60°C; Max operating: 140°C
+Explanation: Engine oil limits are -32°C min start, 50°C min operating limit, and 140°C max operating limit.
+
+26. What are the minimum starting, minimum operating limit, and maximum operating limit temperatures for engine coolant?
+a. Min start: -32°C; Min operating: 50°C; Max operating: 140°C
+*b. Min start: -32°C; Min operating: 60°C; Max operating: 105°C
+c. Min start: -36°C; Min operating: 60°C; Max operating: 120°C
+d. Min start: -30°C; Min operating: 50°C; Max operating: 105°C
+Explanation: Coolant limits are -32°C min start, 60°C min operating limit, and 105°C max operating limit.
+
+27. What are the minimum and maximum operating limit temperatures for the reduction gearbox?
+a. Min: -32°C; Max: 140°C
+*b. Min: -30°C; Max: 120°C
+c. Min: -35°C; Max: 105°C
+d. Min: 0°C; Max: 115°C
+Explanation: Gearbox operating limits are -30°C minimum and 120°C maximum.
+
+28. What is the operational meaning of the "minimum operating limit temperature" for oil and coolant?
+a. The engine cannot be started below this temperature
+*b. Below this temperature, the engine may be started, but must not be operated at take-off RPM (warm-up RPM must be used)
+c. Above this temperature, the engine must be shut down immediately
+d. It is the freezing point of the fluid
+Explanation: Per Section 2 Note, below the operating limit temperature the engine may be started, but not operated at take-off RPM until warmed up.
+
+29. What are the minimum tank fuel temperatures before take-off and during flight for JET A-1, JET A, Fuel No. 3, JP-8, JP-8+100, and TS-1?
+*a. Before take-off: -30°C; During flight: -35°C
+b. Before take-off: -35°C; During flight: -30°C
+c. Before take-off: > 0°C; During flight: -5°C
+d. Before take-off: -20°C; During flight: -25°C
+Explanation: Table 2-1 lists -30°C before take-off and -35°C during flight for JET A-1, JET A, Fuel No. 3, JP-8, JP-8+100, and TS-1.
+
+30. What are the minimum tank fuel temperatures before take-off and during flight for Diesel and Sasol GTL Diesel?
+a. Before take-off: -30°C; During flight: -35°C
+*b. Before take-off: greater than 0°C; During flight: -5°C
+c. Before take-off: -5°C; During flight: -10°C
+d. Before take-off: > 5°C; During flight: 0°C
+Explanation: Table 2-1 requires fuel temperature greater than 0°C before take-off and at least -5°C during flight for Diesel and Sasol GTL Diesel.
+
+31. When operating with a mixture of Diesel and Jet fuel in the tank, what rule governs fuel temperature limitations?
+a. Jet fuel limits apply as long as Diesel is under 50%
+*b. Whenever the proportion of Diesel is more than 10% (or if fuel type is uncertain), Diesel fuel temperature limits must be observed
+c. The average of Jet and Diesel limits applies
+d. Mixtures of Diesel and Jet fuel are prohibited
+Explanation: Section 2 states that as soon as Diesel exceeds 10% in the tank—or if fuel type is uncertain—Diesel fuel temperature limits must be observed.
+
+32. What are all five engine oil pressure limits and the maximum oil consumption specified in Section 2?
+*a. Min: 1.2 bar; Min at T/O: 2.3 bar; Min in flight: 2.3 bar; Max: 6.0 bar; Max cold start (<20 sec): 6.5 bar; Max consumption: 0.1 l/h
+b. Min: 1.0 bar; Min at T/O: 2.0 bar; Min in flight: 2.0 bar; Max: 6.5 bar; Max cold start: 7.0 bar; Max consumption: 0.5 l/h
+c. Min: 2.3 bar; Min at T/O: 3.0 bar; Min in flight: 2.3 bar; Max: 5.1 bar; Max cold start: 6.0 bar; Max consumption: 0.1 l/h
+d. Min: 1.2 bar; Min at T/O: 1.2 bar; Min in flight: 2.3 bar; Max: 6.0 bar; Max cold start: 6.5 bar; Max consumption: 0.25 l/h
+Explanation: Oil pressure limits are 1.2 bar min, 2.3 bar min at T/O and in flight, 6.0 bar max, 6.5 bar max during cold start (<20 sec), and 0.1 l/h max oil consumption.
+
+33. In the POH Supplement, what does the engine parameter "Load" represent?
+a. Total aircraft gross weight in kilograms
+*b. Available percentage of maximum engine power
+c. Alternator electrical load in amperes
+d. Propeller blade pitch angle in degrees
+Explanation: Section 2 Note defines "Load" as the available percentage of maximum engine power.
+
+34. In Table 2-2b (G1000 Markings), what are the green and red ranges for the Tachometer [RPM]?
+*a. Green: 0–2300 RPM; Red: > 2300 RPM
+b. Green: 500–2300 RPM; Amber: 2301–2400 RPM; Red: > 2400 RPM
+c. Green: 0–2400 RPM; Red: > 2400 RPM
+d. Green: 890–2300 RPM; Red: < 890 and > 2300 RPM
+Explanation: Table 2-2b lists Tachometer green range as 0–2300 RPM and red range as > 2300 RPM (no amber range).
+
+35. In Table 2-2b (G1000 Markings), what are the ranges for Oil Pressure during OFF, START, and IDLE?
+a. Red: 0–1.1 bar; Lower Amber: 1.2–2.2 bar; Green: 2.3–5.1 bar; Upper Amber: 5.2–6.5 bar; Red: > 6.5 bar
+*b. Red: 0–1.1 bar (0–14 psi); Lower Amber: none; Green: 1.2–5.1 bar (17.4–74 psi); Upper Amber: 5.2–6.5 bar (75.4–94.2 psi); Red: > 6.5 bar (> 94.2 psi)
+c. Red: 0–2.2 bar; Green: 2.3–6.0 bar; Red: > 6.0 bar
+d. Green: 1.2–6.0 bar; Red: > 6.0 bar
+Explanation: During OFF, START, and IDLE on G1000, there is no lower amber range; green starts at 1.2 bar (17.4 psi) up to 5.1 bar (74 psi).
+
+36. In Table 2-2b (G1000 Markings), how does Oil Pressure ABOVE IDLE differ from OFF/START/IDLE?
+a. The red range increases to 0–2.2 bar
+*b. A lower amber range of 1.2–2.2 bar (17.4–32 psi) appears, and the green range narrows to 2.3–5.1 bar (33.3–74 psi)
+c. The upper red limit drops to > 6.0 bar
+d. There is no difference between IDLE and ABOVE IDLE
+Explanation: Above IDLE, 1.2–2.2 bar (17.4–32 psi) is amber and green is 2.3–5.1 bar (33.3–74 psi).
+
+37. In Table 2-2a (Conventional Avionics AED/CED Markings), how do the oil pressure ranges compare to G1000 above idle?
+a. They are completely identical in every number
+*b. Conventional AED/CED has 0–1.1 bar (0–16 psi) red, 1.2–2.2 bar (17.4–32 psi) lower amber, 2.3–5.1 bar (33.4–74 psi) green, 5.2–6.5 bar (75.4–87.0 psi) upper amber, and > 6.5 bar (> 87.0 psi) red
+c. Conventional AED/CED has no amber ranges
+d. Conventional AED/CED green range is 1.2–6.0 bar
+Explanation: Table 2-2a lists conventional AED/CED oil pressure markings with 0–1.1 bar red, 1.2–2.2 bar amber, 2.3–5.1 bar green, 5.2–6.5 bar amber, and > 6.5 bar red.
+
+38. In Table 2-2b (G1000 Markings), what are all five color bands for Coolant Temperature [°C]?
+*a. Red: < -32; Lower Amber: -32 to +59; Green: 60–100; Upper Amber: 101–105; Red: > 105
+b. Red: < -32; Lower Amber: -32 to +49; Green: 50–129; Upper Amber: 130–140; Red: > 140
+c. Red: < -30; Lower Amber: -30 to -1; Green: 0–65; Upper Amber: 66–75; Red: > 75
+d. Red: < 0; Green: 60–105; Red: > 105
+Explanation: G1000 Coolant Temperature is red < -32°C, amber -32 to +59°C, green 60–100°C, amber 101–105°C, and red > 105°C.
+
+39. In Table 2-2b (G1000 Markings), what are all five color bands for Oil Temperature [°C]?
+a. Red: < -32; Lower Amber: -32 to +59; Green: 60–100; Upper Amber: 101–105; Red: > 105
+*b. Red: < -32; Lower Amber: -32 to +49; Green: 50–129; Upper Amber: 130–140; Red: > 140
+c. Red: < -30; Green: 50–140; Red: > 140
+d. Red: < 0; Lower Amber: 0–49; Green: 50–120; Upper Amber: 121–140; Red: > 140
+Explanation: G1000 Oil Temperature is red < -32°C, amber -32 to +49°C, green 50–129°C, amber 130–140°C, and red > 140°C.
+
+40. In Table 2-2b (G1000 Markings), what are the green, amber, and red ranges for Gearbox Temperature [°C]?
+*a. Green: < 115°C; Amber: 115–120°C; Red: > 120°C
+b. Green: < 100°C; Amber: 101–105°C; Red: > 105°C
+c. Green: < 120°C; Amber: 121–130°C; Red: > 130°C
+d. Lower Red: < -30°C; Green: -30 to 115°C; Red: > 115°C
+Explanation: Table 2-2b lists Gearbox Temperature green as < 115°C, amber as 115–120°C, and red as > 120°C (with no lower red/amber range).
+
+41. In Table 2-2b (G1000 Markings), what is the green range for Load [%]?
+a. 0–75%
+b. 0–85%
+*c. 0–100%
+d. 10–95%
+Explanation: Table 2-2b shows Load [%] as 0–100% green range with no amber or red bands.
+
+42. In Table 2-2b (G1000 Markings), what are the five color bands for Fuel Temperature ON GROUND [°C]?
+*a. Red: < -30; Lower Amber: -30 to -1; Green: 0–65; Upper Amber: 66–75; Red: > 75
+b. Red: < -35; Lower Amber: -35 to -6; Green: -5 to +65; Upper Amber: 66–75; Red: > 75
+c. Red: < -30; Lower Amber: -30 to -1; Green: 0–69; Upper Amber: 70–75; Red: > 75
+d. Red: < 0; Green: 0–65; Red: > 65
+Explanation: Fuel Temp on ground (G1000) is red < -30°C, amber -30 to -1°C, green 0–65°C, amber 66–75°C, and red > 75°C.
+
+43. In Table 2-2b (G1000 Markings), what are the five color bands for Fuel Temperature IN FLIGHT [°C]?
+a. Red: < -30; Lower Amber: -30 to -1; Green: 0–65; Upper Amber: 66–75; Red: > 75
+*b. Red: < -35; Lower Amber: -35 to -6; Green: -5 to +65; Upper Amber: 66–75; Red: > 75
+c. Red: < -35; Green: -35 to +75; Red: > 75
+d. Red: < -30; Lower Amber: -30 to -6; Green: -5 to +69; Upper Amber: 70–75; Red: > 75
+Explanation: Fuel Temp in flight (G1000) is red < -35°C, amber -35 to -6°C, green -5 to +65°C, amber 66–75°C, and red > 75°C.
+
+44. How does Fuel Temperature on conventional avionics (Table 2-2a AED/CED) differ from G1000 (Table 2-2b)?
+a. Conventional AED/CED splits into on-ground and in-flight ranges
+*b. Conventional AED/CED has a single combined range: Red < -30°C, Lower Amber -30 to -1°C, Green 0–69°C, Upper Amber 70–75°C, Red > 75°C
+c. Conventional AED/CED has green from -35 to +75°C
+d. Conventional AED/CED does not display Fuel Temperature
+Explanation: Table 2-2a shows AED/CED Fuel Temperature as Red < -30°C, Amber -30 to -1°C, Green 0–69°C, Amber 70–75°C, and Red > 75°C.
+
+45. In Table 2-2b (G1000 Markings), what are the green, amber, and red ranges for Alternator Current [A]?
+*a. Green: 0–52 A; Amber: 53–60 A; Red: > 60 A
+b. Green: 0–84 A; Amber: 85–90 A; Red: > 90 A
+c. Green: 0–70 A; Amber: 71–75 A; Red: > 75 A
+d. Green: 0–52.4 A; Amber: 52.5–60 A; Red: > 60 A
+Explanation: Table 2-2b (G1000 28V) lists Alternator Current green as 0–52 A, amber as 53–60 A, and red as > 60 A (whereas Table 2-2c 14V AED lists 0–84 A green, 85–90 A amber, > 90 A red).
+
+46. In Table 2-2b (G1000 Markings), what are the red and green ranges for Electrical System Voltage [V]?
+*a. Lower Red: 0–24.9 V; Green: 25–29.9 V; Upper Red: ≥ 30 V
+b. Lower Red: 0–21 V; Lower Amber: 22–24 V; Green: 25–29.4 V; Upper Amber: 29.5–30 V; Upper Red: > 30 V
+c. Lower Red: 0–10 V; Lower Amber: 11–12.5 V; Green: 12.6–14.0 V; Upper Amber: 15.0 V; Upper Red: > 15.0 V
+d. Green: 24–28 V; Red: > 28 V
+Explanation: Table 2-2b (G1000) shows Electrical System Voltage as Lower Red 0–24.9 V, Green 25–29.9 V, and Upper Red ≥ 30 V (no amber bands).
+
+47. In Table 2-2a (Conventional Avionics 28V), what are the five voltage bands for Electrical System Voltage [V]?
+a. Red: 0–24.9 V; Green: 25–29.9 V; Red: ≥ 30 V
+*b. Red: 0–21 V; Lower Amber: 22–24 V; Green: 25–29.4 V; Upper Amber: 29.5–30 V; Red: > 30 V
+c. Red: 0–10 V; Lower Amber: 11–12.5 V; Green: 12.6–14.0 V; Upper Amber: 15.0 V; Red: > 15.0 V
+d. Green: 24–30 V; Red: > 30 V
+Explanation: Table 2-2a (conventional 28V) lists 0–21 V red, 22–24 V amber, 25–29.4 V green, 29.5–30 V amber, and > 30 V red.
+
+48. In Table 2-2c (14V AED Markings), what are the green ranges for Alternator Current and Electrical System Voltage?
+a. Alternator Current: 0–52 A; Voltage: 25–29.9 V
+*b. Alternator Current: 0–84 A; Voltage: 12.6–14.0 V
+c. Alternator Current: 0–70 A; Voltage: 12.0–14.5 V
+d. Alternator Current: 0–60 A; Voltage: 11.0–15.0 V
+Explanation: Table 2-2c (14V AED) specifies Alternator Current 0–84 A green (85–90 A amber, > 90 A red) and Electrical System Voltage 12.6–14.0 V green (0–10 V red, 11–12.5 V amber, 15.0 V amber, > 15.0 V red).
+
+49. On conventional avionics (AED/CED), what happens when an engine reading enters the amber or red range, and how is a self-test initiated?
+a. It extinguishes automatically after 5 seconds; press for 5 seconds for self-test
+*b. A caution is indicated and only extinguishes when the "Confirm" button is pressed; pressing it longer than 1 second initiates an instrument self-test
+c. Master Warning flashes; pull the CED circuit breaker to reset
+d. An aural voice alert sounds continuously until landed
+Explanation: Per the Note under Table 2-2c, an amber/red reading triggers a caution that extinguishes only when "Confirm" is pressed; holding "Confirm" > 1 second initiates a self-test.
+
+50. In Table 2-3 (Warnings/Cautions – Conventional Avionics), how is a FADEC Warning indicated?
+*a. FADEC A Red Light and FADEC B Red Light on the lightpanel
+b. FADEC Amber Light on the AED
+c. ECU A FAIL text on the CED
+d. Flashing Green Light on the overhead panel
+Explanation: Table 2-3 shows FADEC Warning on conventional avionics via "FADEC A Red Light" and "FADEC B Red Light".
+
+51. In Table 2-3 (Conventional Avionics), what indicates Alternator Failure versus AED/CED Failure?
+a. Alternator Failure: Alt Amber Light; AED/CED Failure: Red Lights
+*b. Alternator Failure: Alt Red Light; AED/CED Failure: AED Amber Light and CED Amber Light
+c. Alternator Failure: ALTR FAIL text; AED/CED Failure: No indication
+d. Both illuminate a single red Master Warning light only
+Explanation: Table 2-3 specifies "Alt Red Light" for Alternator Failure, and "AED Amber Light" / "CED Amber Light" for AED/CED Failure.
+
+52. In Table 2-3 (Conventional Avionics), how are Glow Failure and Low Fuel Quantity indicated?
+a. Glow Failure: Glow Red Light; Fuel Quantity: Fuel L / Fuel R Red Lights
+*b. Glow Failure: Glow Amber Light; Fuel Quantity: Fuel L Amber Light and Fuel R Amber Light
+c. Glow Failure: GLOW ON white light; Fuel Quantity: Fuel L / R Green Lights
+d. Glow Failure: No light; Fuel Quantity: Water Level light
+Explanation: Table 2-3 shows Glow Failure as "Glow Amber Light" and low Fuel Quantity as "Fuel L Amber Light" and "Fuel R Amber Light".
+
+53. In Table 2-3 (Conventional Avionics), which parameters are displayed on the AED versus the CED?
+*a. AED: Fuel Temp (Green, Amber, or Red Range); CED: Coolant Temp, Gearbox Temp, Oil Temp, Oil Pressure (Green/Amber/Red), % Power (Green Range, Load [%]), and Propeller Speed (Green/Red Range, Value [RPM])
+b. AED: Oil Pressure and RPM; CED: Fuel Temp and Voltage
+c. AED: Propeller Speed and % Power; CED: Fuel Quantity only
+d. Both AED and CED display identical parameters
+Explanation: Per Table 2-3, Fuel Temp is on the AED, while Coolant Temp, Gearbox Temp, Oil Temp, Oil Pressure, % Power, and Propeller Speed are on the CED.
+
+54. In Table 2-3 (Conventional Avionics), how are "FORCE B active" and "Engine coolant level is low" indicated?
+a. FORCE B active: Red warning light; Low coolant: COOL LVL text message
+*b. FORCE B active: Indicated by switch position; Low coolant: "Water Level" light illuminates
+c. FORCE B active: Amber light on lightpanel; Low coolant: Alt Red Light
+d. FORCE B active: Green light on CED; Low coolant: CED Amber Light
+Explanation: Table 2-3 states that FORCE B active is indicated by switch position, and low engine coolant level illuminates the "Water Level" light.
+
+55. In Table 2-4 (G1000 Warnings/Cautions/Indications), when is a CAS message considered "active"?
+a. For 30 seconds after it appears
+*b. From the time it is triggered until the condition is no longer valid (i.e., has been resolved)
+c. Only until the pilot presses Master Warning or Master Caution
+d. Only while the aircraft is airborne
+Explanation: Table 2-4 states: "A CAS message shall be considered 'active' from the time it is triggered until the condition is no longer valid (i.e. has been resolved)."
+
+56. In Table 2-4 (G1000 CAS Messages), what are the exact CAS text and priority for a FADEC Warning?
+*a. Text: ECU A FAIL / ECU B FAIL; Priority: Warning
+b. Text: FADEC A FAIL / FADEC B FAIL; Priority: Caution
+c. Text: ECU A WARN / ECU B WARN; Priority: Warning
+d. Text: FADEC FAIL; Priority: Advisory
+Explanation: Table 2-4 lists G1000 CAS text "ECU A FAIL" and "ECU B FAIL" with Priority "Warning".
+
+57. In Table 2-4 (G1000 CAS Messages), what are the exact CAS text and priority when engine coolant level is low?
+a. Text: WATER LVL; Priority: Warning
+*b. Text: COOL LVL; Priority: Caution
+c. Text: COOLANT LOW; Priority: Advisory
+d. Text: COOL LVL; Priority: Warning
+Explanation: Table 2-4 lists "COOL LVL" with Priority "Caution" when engine coolant level is low.
+
+58. In Table 2-4 (G1000 CAS Messages), what are the exact CAS text and priority for "Glow Failure, Engine glow plug is active"?
+*a. Text: GLOW ON; Priority: Advisory
+b. Text: GLOW FAIL; Priority: Caution
+c. Text: GLOW ON; Priority: Caution
+d. Text: GLOW PLUG; Priority: Warning
+Explanation: Table 2-4 lists "GLOW ON" with Priority "Advisory" for the aircraft event "Glow Failure, Engine glow plug is active".
+
+59. In Table 2-4 (G1000 CAS Messages), what are the exact CAS text and priority when the FORCE B switch is active?
+a. Text: FORCE B; Priority: Caution
+*b. Text: ECU B ACTIVE; Priority: Advisory
+c. Text: ECU B FAIL; Priority: Warning
+d. Text: B FADEC ON; Priority: Advisory
+Explanation: Table 2-4 lists "ECU B ACTIVE" with Priority "Advisory" when the FORCE B switch is active.
+
+60. In Table 2-4 (G1000 CAS Messages), what are the exact CAS text and priority for Alternator Failure (as determined by the ALTREG)?
+a. Text: ALT FAIL; Priority: Caution
+*b. Text: ALTR FAIL; Priority: Warning
+c. Text: ALTR OFF; Priority: Advisory
+d. Text: ALTREG FAIL; Priority: Warning
+Explanation: Table 2-4 lists "ALTR FAIL" with Priority "Warning" for Alternator Failure as determined by the ALTREG.
+
+61. In Table 2-4 (G1000 CAS Messages), what are the exact CAS text and priority when the engine starter motor is energized while the engine is running?
+a. Text: STARTER; Priority: Caution
+*b. Text: START ENGD; Priority: Warning
+c. Text: START ON; Priority: Advisory
+d. Text: ENG START; Priority: Warning
+Explanation: Table 2-4 lists "START ENGD" with Priority "Warning".
+
+62. According to the Note under Table 2-4, under what two conditions is the STARTER ENGAGED warning CAS message active, and does it have inhibits?
+a. Has takeoff inhibits; active only when starter is held > 10 seconds
+*b. Without inhibits; active when starter switch is engaged for more than 20 seconds OR the engine is running and the starter would engage
+c. Has landing inhibits; active when starter switch is engaged for more than 30 seconds
+d. Without inhibits; active whenever Engine Master is ON
+Explanation: The Note states STARTER ENGAGED is a warning CAS message without inhibits, active when the starter switch is engaged for > 20s or when the engine is running and the starter would engage.
+
+63. How is a G1000 CAS Advisory message visually formatted?
+*a. White text and black background (Info only)
+b. Black text and yellow background
+c. Yellow text and black background
+d. Red text and black background
+Explanation: Advisory CAS messages are Info only and appear as white text on a black background.
+
+64. How does a G1000 CAS Caution message look BEFORE it is accepted (unaccepted)?
+a. Yellow text on a black background
+*b. Black text on a yellow background
+c. White text on a yellow background
+d. Flashing black text on a red background
+Explanation: An unaccepted Caution CAS message displays black text on a yellow background.
+
+65. How does a G1000 CAS Caution message look AFTER it is accepted via the Master Caution switch?
+*a. Yellow text on a black background
+b. Black text on a yellow background
+c. White text on a black background
+d. Red text on a black background
+Explanation: Once accepted via the Master Caution switch, a Caution CAS message changes to yellow text on a black background.
+
+66. How does a G1000 CAS Warning message appear BEFORE it is accepted (unaccepted)?
+a. Steady red text on a black background
+b. Steady white text on a red background
+*c. Flashes between white text on red background and red text on white background
+d. Flashes between black text on yellow background and yellow text on black background
+Explanation: An unaccepted Warning CAS message flashes between white text/red background and red text/white background.
+
+67. How does a G1000 CAS Warning message appear AFTER it is accepted via the Master Warning switch?
+a. White text on a black background
+b. Yellow text on a black background
+*c. Steady red text on a black background
+d. White text on a red background
+Explanation: Once accepted via the Master Warning switch, a Warning CAS message displays as steady red text on a black background.
+
+68. Which G1000 Engine Page indications display color ranges WITHOUT a numerical value listed in Table 2-4?
+*a. % Power (Green Range, Load [%])
+b. Propeller Speed
+c. Oil Pressure
+d. Fuel Quantity (Fuel L, Fuel R)
+Explanation: In Table 2-4, % Power shows Green Range, Load [%], whereas Propeller Speed [RPM], Oil Pressure [bar], Oil/Coolant/Gearbox Temps [°C], and Fuel Quantity [GAL] include explicit numerical values with units.
+
+69. Which G1000 Engine Page indication in Table 2-4 displays a numerical value [°C] WITHOUT Green, Amber, or Red range bars listed in the Engine Page Indication column?
+a. Oil Temp
+b. Coolant Temp
+c. Gearbox Temp
+*d. Fuel Temp (Value [°C])
+Explanation: In Table 2-4's G1000 Engine Page Indication sub-table, Fuel Temp is listed simply as "Value [°C]".
+
+70. In Table 2-4 (G1000 Engine Page Indication), what ranges and units are specified for Fuel Quantity (Fuel L, Fuel R)?
+a. Green or Red Range, Value [Liters]
+*b. Green, Amber, or Red Range, Value [GAL]
+c. Green Range only, Value [%]
+d. Amber or Red Range, Value [lbs]
+Explanation: Table 2-4 lists Fuel Quantity (Fuel L, Fuel R) as "Green, Amber or Red Range, Value [GAL]".
+
+71. In Table 2-4 (G1000 Engine Page Indication), what ranges and units are specified for Oil Pressure?
+a. Green or Red Range, Value [PSI]
+*b. Green, Amber or Red Range, Value [bar]
+c. Green Range only, Value [bar]
+d. Green, Amber or Red Range, Value [kPa]
+Explanation: Table 2-4 lists Oil Pressure on the G1000 Engine Page as "Green, Amber or Red Range, Value [bar]".
+
+72. In Table 2-4 (G1000 Engine Page Indication), what ranges and units are specified for Propeller Speed?
+*a. Green or Red Range, Value [RPM]
+b. Green, Amber or Red Range, Value [RPM]
+c. Green Range only, Value [%]
+d. Green or Amber Range, Value [RPM]
+Explanation: Table 2-4 lists Propeller Speed as "Green or Red Range, Value [RPM]".
+
+73. In the G1000 CAS Messages reference (Section 3 overview in notes), what aural alerts accompany Master Warning, Master Caution, and Advisory messages?
+a. Master Warning: single chime; Master Caution: 2 chimes; Advisory: 3 chimes
+*b. Master Warning: repeating 3-chime; Master Caution: non-repeating 2-chime; Advisory: non-repeating single chime
+c. Master Warning: continuous horn; Master Caution: voice alert; Advisory: no chime
+d. Master Warning: non-repeating 2-chime; Master Caution: single chime; Advisory: none
+Explanation: Master Warning sounds a repeating 3-chime alert, Master Caution sounds a non-repeating 2-chime alert, and Advisory sounds a non-repeating single chime.
+
+74. Which G1000 Caution CAS message has its double chime suppressed?
+a. COOL LVL
+b. PITOT HT FAIL
+*c. PITOT HT OFF
+d. L FUEL QTY
+Explanation: Per the G1000 CAS Caution table, "PITOT HT OFF" (Pitot heat is selected OFF) suppresses the double chime.
+
+75. In the G1000 CAS tables, what triggers the Warning versus Caution text messages for "CO LVL HIGH"?
+a. Warning: > 100 PPM; Caution: 25–100 PPM
+*b. Warning: > 200 PPM; Caution: ≥ 50 and < 200 PPM
+c. Warning: > 500 PPM; Caution: 100–500 PPM
+d. Warning: ≥ 50 PPM; Caution: < 50 PPM
+Explanation: CO LVL HIGH triggers a Warning when CO level is greater than 200 PPM, and a Caution when CO level is ≥ 50 but < 200 PPM.
+
+76. In the G1000 CAS tables, at what individual tank fuel quantities do "L FUEL QTY" or "R FUEL QTY" trigger a Caution versus a Warning?
+*a. Caution: ≤ 5 gals; Warning: ≤ 3 gals
+b. Caution: ≤ 10 gals; Warning: ≤ 5 gals
+c. Caution: ≤ 6 gals; Warning: ≤ 2 gals
+d. Caution: ≤ 8 gals; Warning: ≤ 4 gals
+Explanation: Individual tank L/R FUEL QTY triggers an amber Caution at ≤ 5 gals and a red Warning at ≤ 3 gals.
+
+77. In the G1000 CAS EIS indications, at what total fuel quantities do "Total Fuel Quantity Low" Caution and Warning trigger?
+a. Caution: ≤ 12 gals; Warning: ≤ 5 gals
+*b. Caution: ≤ 10 gals; Warning: ≤ 6 gals
+c. Caution: ≤ 8 gals; Warning: ≤ 4 gals
+d. Caution: ≤ 5 gals; Warning: ≤ 3 gals
+Explanation: Total Fuel Quantity Low triggers a Caution EIS indication at ≤ 10 gals and a Warning EIS indication at ≤ 6 gals.
+
+78. In the G1000 CAS Warning table, what causes the "USP ACTIVE" Warning message?
+a. Uncommanded starter engagement
+*b. Autopilot is engaged and airspeed has fallen below the Underspeed Protection (USP) threshold or stall warning has activated
+c. Alternator voltage exceeds 32 V
+d. Fuel imbalance exceeds 10 gallons
+Explanation: USP ACTIVE indicates Underspeed Protection has activated while the autopilot is engaged because airspeed fell below the USP threshold or stall warning activated.
+
+79. In the G1000 CAS EIS Warning indications, what thresholds trigger a Primary Battery Voltage Warning?
+a. Less than 22 V at any RPM or greater than 30 V
+*b. Less than 24 V when RPM < 1100, less than 25 V when RPM > 1100, or greater than 32 V
+c. Less than 23.3 V or greater than 28 V
+d. Less than 20 V or greater than 32 V
+Explanation: Primary Battery Voltage Warning triggers when voltage is < 24 V (RPM < 1100), < 25 V (RPM > 1100), or > 32 V.
+
+80. In the G1000 CAS EIS indications, what voltage ranges trigger Emergency Battery Voltage Caution versus Warning?
+*a. Caution: > 20 V and < 23.3 V; Warning: < 20 V or > 32 V
+b. Caution: 23.3–25 V; Warning: < 23.3 V or > 30 V
+c. Caution: < 24 V; Warning: < 20 V
+d. Caution: 20–24 V; Warning: > 28 V
+Explanation: Emergency Battery Voltage triggers an EIS Caution between > 20 V and < 23.3 V, and an EIS Warning when < 20 V or > 32 V.
+
+81. Which G1000 CAS Advisory messages indicate cooling fan failures and fuel imbalance?
+*a. AV FAN FAIL, MFD FAN FAIL, PFD FAN FAIL, and FUEL IMBAL (left and right tank fuel quantities differ by 10 gals)
+b. AVIONICS HOT, MFD HOT, and FUEL LOW
+c. COOL FAN FAIL and FUEL DIFF (differ by 5 gals)
+d. GIA FAN FAIL and TANK IMBAL (differ by 8 gals)
+Explanation: White Advisory text messages include AV FAN FAIL, MFD FAN FAIL, PFD FAN FAIL, EMERG BAT ON, and FUEL IMBAL (when L and R tank quantities differ by 10 gals).
+
+82. What are the Maximum Ramp Weight, Maximum Takeoff Weight, and Maximum Landing Weight for the PA-28-181 Archer III in Normal Category?
+*a. Ramp: 1160 kg (2558 lbs); Takeoff: 1157 kg (2550 lbs); Landing: 1157 kg (2550 lbs)
+b. Ramp: 1110 kg (2447 lbs); Takeoff: 1107 kg (2440 lbs); Landing: 1107 kg (2440 lbs)
+c. Ramp: 1056 kg (2328 lbs); Takeoff: 1055 kg (2325 lbs); Landing: 1055 kg (2325 lbs)
+d. Ramp: 970 kg (2138 lbs); Takeoff: 966 kg (2130 lbs); Landing: 966 kg (2130 lbs)
+Explanation: For PA-28-181 Normal Category, Max Ramp Weight is 1160 kg (2558 lbs), Max Takeoff Weight is 1157 kg (2550 lbs), and Max Landing Weight is 1157 kg (2550 lbs).
+
+83. What are the Maximum Ramp Weight, Maximum Takeoff Weight, and Maximum Landing Weight for the PA-28-181 Archer III in Utility Category?
+a. Ramp: 1160 kg; Takeoff: 1157 kg; Landing: 1157 kg
+b. Ramp: 917 kg; Takeoff: 916 kg; Landing: 916 kg
+*c. Ramp: 970 kg (2138 lbs); Takeoff: 966 kg (2130 lbs); Landing: 966 kg (2130 lbs)
+d. Ramp: 886 kg; Takeoff: 885 kg; Landing: 885 kg
+Explanation: For PA-28-181 Utility Category, Max Ramp Weight is 970 kg (2138 lbs), Max Takeoff Weight is 966 kg (2130 lbs), and Max Landing Weight is 966 kg (2130 lbs).
+
+84. What is the maximum usable fuel quantity permitted in Utility Category for the PA-28-181 Archer III (G1000)?
+a. 181.7 l (48 US gal)
+b. 113.5 l (30 US gal)
+*c. 75.7 l (20 US gal total; placard 57.0 l / 15 US gal usable)
+d. 162.8 l (43 US gal)
+Explanation: Section 2 Maneuver Limits lists max usable fuel quantity in Utility Category for Archer III (G1000) as 75.7 l (20 gal), with the Utility Category fuel cap placard stating 57.0 l (15 US gal) usable per tank.
+
+85. Why is the permissible fuel tank capacity reduced on PA-28-151 and PA-28-161 models with the TAE 125-02-114 installation?
+a. Because the diesel engine burns half as much fuel
+*b. Due to the higher specific density of Kerosene and Diesel in comparison to Aviation Gasoline (AVGAS)
+c. Because larger fuel pumps occupy tank volume
+d. To prevent wingtip flutter
+Explanation: Section 2 explains that due to the higher specific density of Kerosene and Diesel compared to AVGAS, permissible tank capacity is reduced on PA-28-151/161 models (170.4 l total / 162.8 l usable).
+
+86. On conventional avionics, at what fuel quantity does the "Fuel L" or "Fuel R" low fuel warning light illuminate?
+a. Below 20 liters
+*b. Below 10 liters (approx. 2.6 USG)
+c. Below 5 liters
+d. Below 15 liters
+Explanation: Section 2 Note states that for conventional avionics, if the fuel level is below 10 liters, the "Fuel L" or "Fuel R" warning light illuminates.
+
+87. Why must pilots use alternate means to determine exact fuel quantity above 21.5 US gal (81.4 l) on a G1000-equipped PA-28-181?
+a. The G1000 fuel gauges turn off above 21.5 gal
+*b. Between 21.5 gal and 24 gal (full tank), the G1000 displays 21.5 gal permanently and does not indicate exact quantity above 21.5 gal
+c. The tank sensors only measure up to 15 gal
+d. Fuel above 21.5 gal is unusable
+Explanation: Section 2 Note states that with G1000, the correct fuel quantity above 21.5 gal (81.4 l) is not indicated and 21.5 gal is displayed permanently up to 24 gal.
+
+88. What happens if air penetrates into the fuel system by running a fuel tank completely dry?
+a. The engine automatically purges air with zero effect
+*b. Running tanks dry must be avoided; as soon as the "Low Level" warning illuminates, switch to a tank with sufficient fuel or land (and the high-pressure pump must be checked if run dry)
+c. The FADEC switches to AVGAS mode
+d. Only the electric fuel pump needs to be cycled
+Explanation: Section 2 Caution warns to avoid running tanks dry to prevent air from entering the fuel system and to switch tanks or land as soon as the Low Level warning illuminates.
+
+89. What are the flight load factor limits in Normal Category for the PA-28-181?
+*a. Positive: +3.8 g; Negative: -1.5 g (no inverted maneuvers approved)
+b. Positive: +4.4 g; Negative: -1.7 g
+c. Positive: +3.8 g; Negative: -1.9 g
+d. Positive: +6.0 g; Negative: -3.0 g
+Explanation: Normal category max positive load factor is +3.8 g and negative load factor is -1.5 g (Utility category is +4.4 g / -1.7 g, with intentional negative G maneuvers prohibited).
+
+90. Why does Section 2 CAUTION against extended negative g-load duration?
+a. It causes cabin doors to unlatch
+*b. Extended negative g-loads can cause propeller control and engine problems
+c. It trips the alternator circuit breaker
+d. It drains the FADEC backup battery
+Explanation: Section 2 Caution states: "Avoid extended negative g-loads duration. Extended negative g-loads can cause propeller control and engine problems."
+
+91. What are VNE (Never Exceed Speed) and VNO (Max Structural Cruising Speed) in KIAS and KCAS for the PA-28-181?
+*a. VNE: 154 KIAS (148 KCAS); VNO: 125 KIAS (121 KCAS)
+b. VNE: 163 KIAS (158 KCAS); VNO: 129 KIAS (125 KCAS)
+c. VNE: 154 KIAS (154 KCAS); VNO: 113 KIAS (111 KCAS)
+d. VNE: 148 KIAS (154 KCAS); VNO: 121 KIAS (125 KCAS)
+Explanation: VNE is 154 KIAS (148 KCAS) and VNO is 125 KIAS (121 KCAS).
+
+92. What is VFE (Maximum Flap Extended Speed) in KIAS and KCAS for the PA-28-181?
+a. 113 KIAS (111 KCAS)
+*b. 102 KIAS (100 KCAS)
+c. 99 KIAS (97 KCAS)
+d. 125 KIAS (121 KCAS)
+Explanation: VFE is 102 KIAS (100 KCAS).
+
+93. How does Design Maneuvering Speed (VO / VA) change with aircraft gross weight?
+a. 125 KIAS at 2550 lbs; 113 KIAS at 1917 lbs
+*b. 113 KIAS (111 KCAS) at 2550 lbs; 98 KIAS (96 KCAS) at 1917 lbs
+c. 102 KIAS at 2550 lbs; 89 KIAS at 1917 lbs
+d. 113 KIAS regardless of aircraft weight
+Explanation: Maneuvering speed decreases with weight: 113 KIAS (111 KCAS) at 2550 lbs and 98 KIAS (96 KCAS) at 1917 lbs.
+
+94. What are the power-off stall speeds at 2550 lbs with 0° flaps and with full flaps (40°)?
+*a. 0° flaps: 50 KIAS; Full flaps: 45 KIAS
+b. 0° flaps: 55 KIAS; Full flaps: 48 KIAS
+c. 0° flaps: 45 KIAS; Full flaps: 40 KIAS
+d. 0° flaps: 60 KIAS; Full flaps: 50 KIAS
+Explanation: At 2550 lbs, power-off stall speed is 50 KIAS with flaps up (0°) and 45 KIAS with full flaps.
+
+95. What are the recommended entry speeds for steep turns, lazy eights, and chandelles, and what is the turbulent air operating speed?
+a. 125 KIAS for all maneuvers
+*b. 113 KIAS
+c. 102 KIAS
+d. 87 KIAS
+Explanation: Entry speed for steep turns, lazy eights, and chandelles—as well as turbulent air operating speed—is 113 KIAS.
+
+96. What are the white, green, yellow, and red markings on the Airspeed Indicator (ASI)?
+*a. White arc: 45–102 KIAS; Green arc: 50–125 KIAS; Yellow arc: 125–154 KIAS; Red radial: 154 KIAS
+b. White arc: 45–104 KIAS; Green arc: 50–124 KIAS; Yellow arc: 125–154 KIAS; Red radial: 154 KIAS
+c. White arc: 40–100 KIAS; Green arc: 50–130 KIAS; Yellow arc: 130–160 KIAS; Red radial: 160 KIAS
+d. White arc: 50–102 KIAS; Green arc: 55–125 KIAS; Yellow arc: 125–154 KIAS; Red radial: 154 KIAS
+Explanation: Section 2 ASI markings: White arc 45–102 KIAS, Green arc 50–125 KIAS, Yellow arc 125–154 KIAS, and Red radial (VNE) 154 KIAS.
+
+97. What are the alternator rating and main battery voltage in the 28V electrical system of the PA-28-181?
+a. 60 A alternator and 12 V main battery
+*b. 70 A (28 V) alternator and 24 V main battery
+c. 85 A alternator and 28 V main battery
+d. 50 A alternator and 24 V main battery
+Explanation: System limitations specify a 70 Amp alternator and a 24 V primary battery (with a 24 V emergency battery).
+
+98. What are the proper strut inflation extensions (in mm and inches) for the main gear and nose gear?
+*a. Main gear: 114 ± 6 mm (4.50 ± 0.25 in); Nose gear: 83 ± 6 mm (3.25 ± 0.25 in)
+b. Main gear: 83 ± 6 mm (3.25 ± 0.25 in); Nose gear: 114 ± 6 mm (4.50 ± 0.25 in)
+c. Main gear: 100 ± 5 mm (4.00 ± 0.20 in); Nose gear: 75 ± 5 mm (3.00 ± 0.20 in)
+d. Main gear: 127 ± 6 mm (5.00 ± 0.25 in); Nose gear: 90 ± 6 mm (3.50 ± 0.25 in)
+Explanation: Proper strut inflation is 114 ± 6 mm (4.50 ± 0.25 in) for the main gear and 83 ± 6 mm (3.25 ± 0.25 in) for the nose gear.
+
+99. What are the required nose wheel and main wheel tire pressures on the PA-28-181?
+a. Nose wheel: 24 psi; Main wheels: 18 psi
+*b. Nose wheel: 18 psi; Main wheels: 24 psi
+c. Nose wheel: 22 psi; Main wheels: 30 psi
+d. Nose wheel: 30 psi; Main wheels: 35 psi
+Explanation: Nose wheel tire pressure is 18 psi and main wheel tire pressure is 24 psi.
+
+100. Which placard text must be displayed on the oil funnel or at the flap of the engine cowling?
+a. "Use AeroShell W100 Only"
+*b. "Oil, see POH supplement"
+c. "Check oil every 10 hours"
+d. "Synthetic Oil Prohibited"
+Explanation: Section 2 Placards requires "Oil, see POH supplement" on the oil funnel or at the engine cowling flap.
+
+101. What placard text is required near the External Power Receptacle (if installed)?
+a. "USE FOR ENGINE START ONLY"
+*b. "ATTENTION 12 V DC OBSERVE CORRECT POLARITY" or "ATTENTION 24 V DC OBSERVE CORRECT POLARITY"
+c. "MAX 50 AMPS GROUND POWER"
+d. "28 V AC GROUND SUPPLY ONLY"
+Explanation: Section 2 Placards specifies either "ATTENTION 12 V DC OBSERVE CORRECT POLARITY" or "ATTENTION 24 V DC OBSERVE CORRECT POLARITY" at the external power flap.
+
+102. What is the maximum demonstrated crosswind velocity for the PA-28-181 Archer III?
+a. 12 knots
+b. 15 knots
+*c. 17 knots
+d. 20 knots
+Explanation: Maximum demonstrated crosswind velocity is 17 knots.
+
+103. Which liquid fuel additive is approved for use in jet and diesel fuel systems to eliminate fungal growth?
+a. Prist Hi-Flash
+*b. Biopor JF
+c. Ethylene Glycol G48
+d. Tetraethyl Lead
+Explanation: Section 1 notes that the liquid fuel additive Biopor JF can be used in jet and diesel fuel systems to eliminate fungal growth.
+
+104. Which of the following radiator protection concentrates (at a 50:50 ratio with water) is approved in Section 1 of the POH Supplement?
+a. Dextron III ATF
+*b. BASF Glysantin Protect Plus/G48, Mobil Antifreeze Extra/G48, ESSO Antifreeze Extra/G48, Comma Xstream Green - Concentrate/G48, or Zerex Glysantin G48
+c. Pure distilled water without additives
+d. Propylene Glycol Aircraft De-icing Fluid Type IV
+Explanation: Section 1 lists BASF Glysantin Protect Plus/G48, Mobil Antifreeze Extra/G48, ESSO Antifreeze Extra/G48, Comma Xstream Green - Concentrate/G48, and Zerex Glysantin G48.
+
+105. Which sections of the Technify Motors POH Supplement (Doc.-No. 40-0310-40122) are EASA-approved versus non-approved?
+a. All sections (1 through 8) are EASA-approved
+*b. Section 2 (Limitations) is approved by EASA; Sections 1 and 3 through 8 are non-approved sections (approved under Technify Motors DOA)
+c. Sections 2, 3, and 4 are EASA-approved; Section 1 is non-approved
+d. Only Section 6 (Weight & Balance) is EASA-approved
+Explanation: The Table of Contents specifies that Section 2 (Limitations) is an approved section, while Sections 1, 3, 4, 5, 6, 7, and 8 are non-approved sections.
+`);
+registerChapterText("technical-specific", "PA28-LOCATIONS-FULL", "PA-28-181 Archer DX – Complete Location & Placement MCQs (60 Qns)", `
+1. Where is the pitot head installed on the Piper Archer?
+a. On the bottom of the right wing
+*b. On the bottom of the left wing
+c. On the upper nose cowling
+d. On the vertical stabilizer leading edge
+Explanation: The pitot head is installed on the bottom of the left wing.
+
+2. Where is the switch for the heated pitot head located in the cockpit?
+a. On the overhead switch panel
+*b. On the instrument panel above and to the left of the throttle quadrant
+c. On the center pedestal aft of the trim wheel
+d. On the left sidewall next to the fuel selector
+Explanation: The switch for the heated pitot head is located on the instrument panel above and to the left of the throttle quadrant.
+
+3. On which wing is the pitot head mounted, and on which panel is its heater switch mounted?
+a. Right wing; overhead panel
+*b. Left wing underside; instrument panel above and to the left of the throttle quadrant
+c. Left wing upper surface; right side of the pedestal
+d. Right wing underside; left sidewall
+Explanation: The pitot head is on the bottom of the left wing, while its switch is on the instrument panel above and to the left of the throttle quadrant.
+
+4. Where is the engine oil dipstick accessed on the TAE 125-02-114 installation?
+a. Through a door on the lower left-hand side of the engine cowling
+*b. Through a door on the upper right-hand side of the engine cowling
+c. Inside the cabin behind the pilot seat
+d. Through a panel on the aft fuselage
+Explanation: The oil dipstick is accessible through a door on the upper right-hand side of the engine cowling.
+
+5. Where is the engine oil drain screw located on the TAE 125-02-114 installation?
+a. On the top of the oil pan
+*b. On the lower left-hand outside of the oil pan
+c. On the right front face of the firewall
+d. At the bottom of the reduction gearbox
+Explanation: The engine oil drain screw is located on the lower left-hand outside of the oil pan.
+
+6. Where is the engine oil filter located on the TAE 125-02-114 installation?
+a. On the lower right side of the engine cowling
+*b. On the upper left side of the engine housing
+c. Inside the baggage compartment
+d. Beneath the left wing root
+Explanation: The engine oil filter is located on the upper left side of the engine housing.
+
+7. Compared to the engine oil dipstick, where are the oil drain screw and oil filter located?
+a. Both are on the upper right-hand side of the engine cowling
+*b. The dipstick is on the upper right cowling door, while the drain screw is on the lower left outside of the oil pan and the oil filter is on the upper left side of the engine housing
+c. Both are on the lower right side of the oil pan
+d. The dipstick is on the lower left cowling, while the filter is on the upper right housing
+Explanation: Dipstick is accessed on the upper right cowling; drain screw is lower left outside of the oil pan; oil filter is upper left side of the engine housing.
+
+8. Where can the reduction gearbox oil level be checked on the TAE 125-02-114 installation?
+a. Through a dipstick on the upper right cowling
+*b. Through a viewing glass on the lower leading edge of the gearbox, accessed via a door on the left front side of the engine cowling
+c. Through a sight tube inside the cabin floor
+d. Through a panel on the right wing root
+Explanation: Gearbox oil level is checked through a viewing glass on the lower leading edge of the gearbox by opening the door on the left front side of the engine cowling.
+
+9. Which cowling door must be opened to view the gearbox oil level?
+a. Upper right-hand engine cowling door
+*b. Door on the left front side of the engine cowling
+c. Lower right-hand engine cowling door
+d. Aft fuselage inspection door
+Explanation: Opening the door on the left front side of the engine cowling gives access to the viewing glass on the lower leading edge of the gearbox.
+
+10. Where is the gearbox oil drain screw located?
+a. On the upper left side of the gearbox
+*b. At the lowest point of the gearbox
+c. On the firewall
+d. On the right side of the oil pan
+Explanation: The gearbox oil drain screw is located at the lowest point of the gearbox.
+
+11. Where are the two microfilters / filters associated with the reduction gearbox and constant speed unit located?
+a. Inside the left and right wing fuel tanks
+*b. Upstream of the pump and a microfilter in the Constant Speed Unit
+c. On the top of the firewall
+d. Inside the cabin air duct
+Explanation: A filter is installed upstream of the gearbox pump, along with a microfilter in the Constant Speed Unit.
+
+12. Where is the fuel selector valve located in the cockpit?
+a. On the floor between the front seats
+*b. On the left side panel forward of the pilot's seat
+c. On the overhead panel above the windshield
+d. On the right side of the center pedestal
+Explanation: The fuel selector valve is located on the left side panel forward of the pilot's seat with positions LEFT, RIGHT, and OFF.
+
+13. Where is the auxiliary electric fuel pump switch located in the PA-28?
+a. On the left sidewall beside the seat
+*b. In the switch panel above the throttle quadrant
+c. On the pilot control yoke
+d. Behind the copilot seat
+Explanation: The electric fuel pump switch is located in the switch panel above the throttle quadrant.
+
+14. Where is the fuel drain located on each wing tank?
+a. At the outboard wingtip
+*b. At the lowest inboard corner of each wing tank
+c. At the top filler cap
+d. Along the trailing edge flap hinge
+Explanation: Each wing tank fuel drain is at the lowest inboard corner of the tank.
+
+15. Where is the fuel strainer located during the preflight inspection?
+a. In the baggage compartment
+*b. In the nose area (drained and checked for water, sediment, and proper fuel)
+c. On the left wingtip
+d. Under the rear seat
+Explanation: The fuel strainer is drained and checked during the NOSE portion of the preflight inspection.
+
+16. Where is the thermostat-controlled fuel pre-heater installed relative to the fuel filter module?
+a. Downstream of the fuel filter module, inside the wing tank
+*b. Upstream of the fuel filter module
+c. Inside the cabin heater duct
+d. Directly on the propeller hub
+Explanation: A thermostat-controlled fuel pre-heater is installed upstream of the fuel filter module.
+
+17. Where is the temperature sensor that controls heat exchange between fuel feed and return located?
+a. In the left wingtip tank
+*b. In the fuel filter module
+c. On the propeller spinner
+d. In the tailcone
+Explanation: A temperature sensor in the fuel filter module controls the heat exchange between the fuel feed and return lines.
+
+18. Where are the additional fuel sensors for fuel temperature and "Low Level" warning installed?
+a. Inside the reduction gearbox
+*b. In the fuel system / fuel tanks of the Piper PA-28
+c. On the engine air filter housing
+d. In the cabin overhead panel
+Explanation: Additional sensors for fuel temperature and "Low Level" warning are installed in the fuel system tanks.
+
+19. Where is coolant temperature measured on the TAE 125-02-114 cooling system?
+a. In the radiator lower tank
+*b. In the housing of the thermostat (and passed on to FADEC and CED 125)
+c. Inside the cabin heat exchanger
+d. At the fuel selector valve
+Explanation: Coolant temperature is measured in the thermostat housing and sent to the FADEC and CED 125.
+
+20. Where is the low coolant level sensor located in the cooling system?
+a. Inside the gearbox
+*b. In the expansion reservoir (sending a signal to the "Water Level" caution light / COOL LVL)
+c. In the left wing fuel tank
+d. Behind the PFD
+Explanation: A sensor in the expansion reservoir detects low coolant level and triggers the "Water Level" light / COOL LVL caution.
+
+21. Where does warm air for cabin heating and windscreen defrosting come from?
+a. A dedicated electric cabin heater under the seat
+*b. The heat exchanger of the TAE 125-02-114 cooling system
+c. Engine exhaust manifold shroud
+d. Air conditioning compressor
+Explanation: Warm air for cabin heating and windscreen defrosting is supplied from the heat exchanger of the TAE 125-02-114 cooling system.
+
+22. Where is the elevator (stabilator) trim control wheel located in the cockpit?
+a. On the left sidewall forward of the pilot's seat
+*b. On the floor between the front seats
+c. On the overhead panel
+d. On the left side of the instrument panel
+Explanation: The stabilator trim tab is actuated by a control wheel on the floor between the front seats.
+
+23. Where is the rudder trim adjustment mounted in the cockpit?
+a. On the floor between the front seats
+*b. On the right side of the pedestal below the throttle quadrant
+c. On the left wing root
+d. On the ceiling above the rear seats
+Explanation: The rudder trim adjustment is mounted on the right side of the pedestal below the throttle quadrant.
+
+24. Where is the alternate air door control located relative to the thrust lever?
+a. To the left of the thrust lever
+*b. To the right of the thrust lever
+c. On the overhead panel
+d. On the aft fuselage
+Explanation: The alternate air door control (opened if the air filter is blocked) is located to the right of the thrust lever.
+
+25. Where is the thrust lever friction lock knob located?
+a. On the top of the thrust lever grip
+*b. As the lower knob on the thrust lever
+c. On the center pedestal behind the flaps
+d. On the instrument sub-panel
+Explanation: The friction lock is the lower knob on the thrust lever and can be operated with the forefinger and middle finger.
+
+26. On which side of the aircraft can the retracted flap be used as a step when in the full up position?
+a. On the left side only
+*b. On the right side
+c. On both left and right sides equally
+d. Neither side; flaps can never be stepped on
+Explanation: A past-center lock holds the flap in the full up position so it can be used as a step on the right side (only when completely retracted).
+
+27. Where are the dual toe brakes attached, and where is the hand brake lever located?
+a. Both are located on the floor between the front seats
+*b. Dual toe brakes are attached to the rudder pedals; the hand brake lever and master cylinder sit below and behind the left center of the instrument sub-panel
+c. Toe brakes are on the right seat only; hand brake is on the overhead panel
+d. Hand brake is on the right sidewall; toe brakes are on the pedestal
+Explanation: Dual toe brakes are attached to the rudder pedals, while the hand brake lever and master cylinder sit below and behind the left center of the instrument sub-panel.
+
+28. Where is the parking brake actuating knob located on the hand brake lever?
+a. On the right side of the handle
+*b. Attached to the left side of the brake handle
+c. On the center pedestal
+d. On the left rudder pedal
+Explanation: The parking brake is actuated by pulling back on the brake lever, depressing the knob attached to the left side of the handle, and releasing the lever.
+
+29. Where is the common brake fluid reservoir installed for the toe brakes and hand brake?
+a. In the aft fuselage shelf
+*b. On the top left front face of the firewall
+c. Under the rear passenger seat
+d. Inside the left wingtip
+Explanation: Both the toe brakes and hand brake share a common brake fluid reservoir installed on the top left front face of the firewall.
+
+30. Where is the primary (main) battery mounted in the aircraft?
+a. Under the nose cowling
+*b. On a shelf in the aft fuselage area
+c. Inside the right wing root
+d. Beneath the pilot's seat
+Explanation: The primary battery is mounted on a shelf in the aft fuselage area.
+
+31. Where is the emergency battery located relative to the primary battery?
+a. Forward of the firewall
+*b. On a shelf in the aft fuselage area, just forward of the primary battery
+c. Inside the left wing fuel tank
+d. On the overhead panel
+Explanation: The emergency battery is mounted on a shelf in the aft fuselage area just forward of the primary battery.
+
+32. Where is the voltage regulator located in the PA-28?
+a. In the aft fuselage beside the batteries
+*b. Forward of the instrument panel on the left side of the aircraft
+c. On the right side of the engine cowling
+d. Below the center pedestal
+Explanation: The voltage regulator is located forward of the instrument panel on the left side of the aircraft.
+
+33. Where is the external power installation (receptacle) located on the exterior of the aircraft?
+a. On the left side of the nose cowling
+*b. On the right side of the fuselage aft of the wing
+c. On the underside of the left wing
+d. On the dorsal fin
+Explanation: The external power installation is located on the right side of the fuselage aft of the wing.
+
+34. Where is the stall warning lift detector located?
+a. On the leading edge of the right wing
+*b. On the leading edge of the left wing
+c. On the lower nose cowling
+d. On the horizontal stabilator leading edge
+Explanation: The stall warning aural alert is activated by a lift detector on the leading edge of the left wing.
+
+35. Where is the Emergency Locator Transmitter (ELT) unit located, and through which side is it accessed?
+a. Inside the engine cowling; accessed from the top
+*b. In the aft portion of the fuselage just below the stabilator leading edge; accessed through a plate on the right side of the fuselage
+c. Under the front floorboard; accessed from below
+d. Inside the left wingtip; accessed via a wingtip cap
+Explanation: The ELT is located in the aft fuselage just below the stabilator leading edge and is accessed through a plate on the right side of the fuselage.
+
+36. Where is the remote switch for the ELT located in the cockpit?
+a. On the overhead panel
+*b. On the copilot's panel
+c. On the left sidewall
+d. On the thrust lever
+Explanation: A remote switch is located on the copilot's panel to switch the ELT ON from the cockpit.
+
+37. Where is the reference datum located for weight and balance calculations in the PA-28 notes?
+a. At the firewall
+*b. 78.4 inches ahead of the wing leading edge at the intersection of the straight and tapered section
+c. At the nose wheel axle
+d. At the leading edge of the stabilator
+Explanation: The datum is 78.4 inches ahead of the wing leading edge at the intersection of the straight and tapered sections.
+
+38. Where is the Engine Indication System (EIS) strip displayed on the G1000 in normal mode versus Reversionary Mode?
+a. Right side of the PFD in both modes
+*b. Left side of the MFD in normal mode; left side of the remaining display in Reversionary Mode
+c. Top of the PFD in normal mode; bottom of the MFD in Reversionary Mode
+d. Only on the separate AED/CED instruments
+Explanation: The EIS strip appears on the left side of the MFD in normal mode and moves to the left side of the remaining display during Reversionary Mode.
+
+39. Where is Outside Air Temperature (OAT) displayed on the G1000 PFD?
+a. Upper right corner of the PFD
+*b. Lower left corner of the PFD
+c. Center of the HSI
+d. On the MFD engine page only
+Explanation: OAT is displayed in the lower left corner of the PFD.
+
+40. Where is the SD card slot used for G1000 NXi Flight Data Logging located?
+a. Bottom slot of the PFD
+*b. Top slot of the MFD
+c. On the GMA 1347 audio panel
+d. Inside the glovebox
+Explanation: Flight Data Logging (.csv files) is automatically recorded to an SD card inserted in the top MFD slot.
+
+41. Where is the cabin heat control ("Shut off Cabin Heat") operated in the cockpit?
+a. On the overhead panel
+*b. On the instrument/sub-panel area (pushed full forward for OFF, and OPEN for normal cabin heat)
+c. On the tailcone inspection hatch
+d. On the right wing root
+Explanation: The cabin heat control is operated in the cockpit (pushed full forward for OFF during preflight/high coolant temp, and OPEN for normal operation).
+
+42. Where are the pitot drain and static drain checked during the preflight inspection?
+a. On the outer wingtips
+*b. During the COCKPIT portion of the preflight inspection (DRAIN, CLOSE)
+c. Inside the baggage compartment
+d. Under the tailcone
+Explanation: The preflight checklist lists pitot drain (DRAIN, CLOSE) and static drain (DRAIN, CLOSE) under COCKPIT.
+
+43. Where is the main wing spar attached relative to the fuselage?
+a. Cantilevered only at the wing root skin
+*b. Spars attach into a spar box carry-through integral with the fuselage structure, plus fore and aft attachments at the rear spar and auxiliary front spar
+c. Attached only to the lower engine mount
+d. Mounted above the cabin roof
+Explanation: The tapered wings attach via spars into an integral fuselage spar box carry-through, with fore and aft attachments at the rear spar and auxiliary front spar.
+
+44. Which airframe parts of the PA-28-181 are constructed of fiberglass or ABS thermoplastic rather than aluminum alloy or steel?
+a. Main wing spars and fuselage skin
+*b. Wingtips, cowling, and tail surfaces (fiberglass or ABS thermoplastic)
+c. Landing gear struts and engine mount
+d. Rudder pedals and control cables
+Explanation: Basic airframe and structure are aluminum alloy (with tubular steel engine mount and steel landing gear struts), while wingtips, cowling, and tail surfaces are fiberglass or ABS thermoplastic.
+
+45. Where is the shimmy dampener installed on the PA-28?
+a. On the left main landing gear
+*b. On the nose landing gear
+c. On the stabilator trim tab
+d. On the propeller spinner
+Explanation: A shimmy dampener is included in the nose landing gear.
+
+46. Where are the single hydraulically operated external caliper and disc brake assemblies installed?
+a. On all three wheels including the nose wheel
+*b. On each main landing gear wheel
+c. On the nose wheel only
+d. Inside the fuselage belly
+Explanation: Each main gear wheel has a brake drum and Cleveland single-disc hydraulic brake assembly (external caliper and disc).
+
+47. Where are the nose gear steering limit stops located?
+a. On the cockpit rudder pedals
+*b. On the bottom of the nose gear forging
+c. Inside the wheel well
+d. On the firewall
+Explanation: The nose wheel steering arc (30° +2° each side of center, or 20° on later/specified installations) is limited by stops on the bottom of the forging.
+
+48. Where are the fuel tank cap placards located?
+a. Inside the cabin door frame
+*b. Near the fuel tank caps on the wings
+c. On the overhead switch panel
+d. On the baggage door
+Explanation: Fuel capacity placards are located near the fuel tank caps.
+
+49. Where is the oil specification placard located?
+a. On the left wingtip
+*b. On the oil funnel or at the flap of the engine cowling
+c. On the floor between the front seats
+d. On the rudder trim wheel
+Explanation: Section 2 Placards specifies placing "Oil, see POH supplement" on the oil funnel or at the flap of the engine cowling.
+
+50. Where is the external power polarity placard located (if installed)?
+a. On the aft fuselage battery shelf
+*b. At the flap of the engine cowling near the external power receptacle
+c. On the copilot's instrument panel
+d. Inside the left wheel well
+Explanation: The external power DC voltage/polarity placard is located at the flap of the engine cowling to the external power receptacle.
+
+51. In the G1000 circuit breaker / electrical schematic (Section 7), where are the NON ESS BUS and Lighting BUS circuit breakers located?
+a. Row 5, Col 1 and Row 5, Col 2
+*b. Row 1, Col 1 (NON ESS BUS) and Row 1, Col 2 (Lighting BUS)
+c. Row 3, Col 13
+d. Inside the baggage compartment
+Explanation: Section 3 G1000 checklist specifies pulling NON ESS BUS Circuit Breaker (Row 1, Col. 1) and Lighting BUS Circuit Breaker (Row 1, Col. 2).
+
+52. In the G1000 circuit breaker panel (Section 3), where is the ALTR Circuit Breaker located?
+a. Row 1, Col 1
+*b. Row 1, Col. 13
+c. Row 2, Col. 5
+d. Row 1, Col. 2
+Explanation: The Alternator (ALTR) circuit breaker is at Row 1, Col. 13.
+
+53. Where is the alternator located and how is it driven on the TAE 125-02-114?
+a. Mounted in the aft fuselage; electrically driven
+*b. Mounted on the engine; belt-driven by the engine
+c. Mounted on the left wing; air-turbine driven
+d. Mounted below the cabin floor; shaft-driven from the tail
+Explanation: The alternator is belt-driven by the engine.
+
+54. Where are the left and right wing fresh air inlets checked during preflight?
+a. On the vertical fin
+*b. On the right wing, left wing, and fuselage (checked CLEAR during preflight)
+c. Inside the oil pan
+d. Beneath the spinner
+Explanation: Fresh air inlets are checked CLEAR during preflight on the right wing, left wing, and fuselage.
+
+55. Where are static wicks located on the aircraft?
+a. On the nose cowling and propeller blades
+*b. On the right wing and left wing
+c. Inside the cabin ceiling
+d. On the main gear tires
+Explanation: Static wicks are checked on both the right wing and left wing during preflight inspection.
+
+56. Where are the flight control surface hinges and trim tab checked during preflight?
+a. Only on the vertical stabilizer
+*b. On the right wing, left wing (control surfaces and hinges), and fuselage/empennage (stabilator and trim tab)
+c. Only inside the cockpit
+d. On the nose gear strut
+Explanation: Control surfaces and hinges are checked on both wings, and the stabilator and trim tab are checked on the fuselage/empennage.
+
+57. Where is the optional overhead ventilating cabin air blower switch located and what are its positions?
+a. On the floor between the front seats; ON/OFF only
+*b. On the overhead ventilating system; 3 positions: OFF, LOW, HIGH
+c. On the right side of the pedestal; 2 positions
+d. On the left wing root; 4 positions
+Explanation: The optional overhead ventilating system cabin air blower is operated by a 3-position fan switch: OFF, LOW, HIGH.
+
+58. Where is the fuel tank filler indicator tab located relative to the fuel level when refueling?
+a. At the very bottom of the fuel tank
+*b. Inside the fuel tank filler neck (fuel level should not be above the bottom of the filler indicator tab)
+c. On the outside wing skin
+d. Inside the fuselage
+Explanation: Preflight and placard instructions state fuel level should not be above the bottom of the filler indicator tab.
+
+59. Where are the seats and seat belts/harnesses located and configured for taxi, take-off, and landing?
+a. Rear seats are removed for all take-offs
+*b. Four-place seating (front and rear/aft seats); all occupied seat backrests upright and empty seat belts snugly fastened
+c. Two-place tandem seating only
+d. Front seats only; rear seats prohibited in Normal category
+Explanation: The PA-28-181 has 4-place seating; occupied backrests must be erect and empty seat belts snugly fastened for take-off/landing.
+
+60. In the Piper PA-28 overhead/cockpit switch layout (Figure 7-15d / Section 7), where are FADEC TEST, FORCE B, ALTR, and FUEL PUMP switches positioned relative to legacy switches?
+a. None of them exist on the panel
+*b. In the TAE 125-02-114 modification, PRIME was removed, and switches correspond to FUEL PUMP, FADEC TEST, ALTR, and FORCE B (alongside BATT MASTR, ENGINE MASTER, and EMERG BATT)
+c. All four are located on the rudder pedals
+d. They are located on the tailcone exterior
+Explanation: Figure 7-15d and Section 7 show PRIME removed and the TAE 125-02-114 / G1000 engine/electrical controls (Engine Master, Batt Master, Alternator, Fuel Pump, FADEC Test, Force B, Emerg Batt) on the cockpit/overhead switch panels.
+
+61. Where is the fuel filter (fuel filter module) located relative to the electric fuel pump in the TAE 125-02-114 fuel system?
+*a. After the fuel pump
+b. Before the fuel pump
+c. In the fuel pump
+d. Inside the wing fuel tank
+Explanation: Fuel flows from the selector valve through the electric fuel pump and fuel pre-heater to the fuel filter module, making the filter module downstream (after) the electric fuel pump.
+`)
