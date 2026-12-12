@@ -8274,3 +8274,705 @@ c. In the fuel pump
 d. Inside the wing fuel tank
 Explanation: Fuel flows from the selector valve through the electric fuel pump and fuel pre-heater to the fuel filter module, making the filter module downstream (after) the electric fuel pump.
 `)
+
+registerChapterText("technical-specific", "G1000-MANUAL-MCQS-100", "Garmin G1000 – Complete 100-Question Bank (Locations, Colours, Instruments & System)", `
+1. Where is the NAV Frequency Box located on the Primary Flight Display (PFD)?
+*a. Upper left corner of the PFD (showing NAV1 and NAV2 active and standby frequencies)
+b. Lower left corner of the PFD
+c. Upper right corner of the PFD
+d. Inside the HSI compass card
+Explanation: In the PFD layout (Figure 2-1), item 1 is the NAV Frequency Box in the upper left corner.
+
+2. Where is the COM Frequency Box located on the Primary Flight Display (PFD)?
+a. Lower right corner of the PFD
+*b. Upper right corner of the PFD (showing COM1 and COM2 frequencies)
+c. Lower left corner of the PFD
+d. Below the Attitude Indicator
+Explanation: In Figure 2-1, item 17 is the COM Frequency Box in the upper right corner.
+
+3. Where is the Navigation Status Box located on the PFD?
+a. At the bottom right next to System Time
+*b. Along the top bar between the NAV Frequency Box and COM Frequency Box (showing active leg/waypoint, DIS, and BRG)
+c. Below the Transponder Data Box
+d. Inside the Airspeed Indicator
+Explanation: Figure 2-1 shows the Navigation Status Box (item 18) along the top header bar between the NAV and COM frequency boxes.
+
+4. Where is System Time located on the PFD in normal display mode?
+a. Upper left corner above NAV1
+*b. Lower right corner of the PFD (to the right of the Transponder Data Box, above the softkeys)
+c. Top center of the Attitude Indicator
+d. Left of the Airspeed Indicator
+Explanation: In Figure 2-1, item 9 is System Time in the lower right corner of the PFD.
+
+5. Where is the Transponder Data Box located on the PFD?
+a. Upper left corner
+*b. Lower right area of the PFD, to the left of System Time and above the softkeys
+c. Upper right corner
+d. Left of the VSI
+Explanation: Figure 2-1 shows the Transponder Data Box (item 10) at the bottom right above the softkeys, just left of System Time.
+
+6. Where is Outside Air Temperature (OAT) displayed under normal PFD display conditions?
+a. Below the True Airspeed readout
+*b. Lower left corner of the PFD (left of the softkeys)
+c. Upper left corner below NAV2
+d. Inside the HSI
+Explanation: Under normal display conditions, OAT is displayed in the lower left of the PFD (item 7 in Figure 2-1).
+
+7. Where is Outside Air Temperature (OAT) displayed when the G1000 is in Reversionary Mode?
+a. Lower left corner of the PFD
+*b. Below the True Airspeed (TAS) readout (to the right of the Engine Indication strip)
+c. Top center of the MFD
+d. Inside the Transponder Data Box
+Explanation: In Reversionary Mode (Figure 2-28), OAT is displayed below the True Airspeed readout.
+
+8. Where is True Airspeed (TAS) displayed on the PFD?
+a. Above the Selected Altitude box
+*b. Below the Airspeed Indicator tape
+c. To the right of the VSI
+d. Inside the Navigation Status Box
+Explanation: True Airspeed is displayed in knots below the Airspeed Indicator (item 3 in Figure 2-1).
+
+9. Where is the Selected Altitude displayed and set on the Altimeter / PFD?
+a. Below the Barometric Setting box; set with the CRS knob
+*b. Above the Altimeter in a box with a selection bug symbol; set using the ALT knob (large knob 1000-ft increments, small knob 100-ft increments)
+c. Left of the VSI; set with the HDG knob
+d. Bottom left of the PFD; set automatically
+Explanation: Selected Altitude is shown above the Altimeter in a box with a selection bug symbol and set with the ALT knob (large = 1000 ft, small = 100 ft).
+
+10. When metric altitude units are selected, where is the metric Selected Altitude and metric Indicated Altitude displayed?
+a. Inside the HSI
+*b. Metric Selected Altitude appears in a separate box above the Selected Altitude; metric Indicated Altitude appears in a box on the altitude tape/pointer
+c. Only on the MFD
+d. In the lower left corner
+Explanation: Figure 2-8 shows metric Selected Altitude in a separate box above the Selected Altitude box and metric Indicated Altitude displayed in meters.
+
+11. Where is the Barometric Altimeter Setting (e.g., 29.92 IN or 1013 HPA) located on the PFD?
+a. Above the Selected Altitude box
+*b. At the bottom of the Altimeter tape
+c. To the left of the Airspeed Indicator
+d. In the lower left corner
+Explanation: Figure 2-1 (item 12) and Figure 2-8 show the Barometric Setting box at the bottom of the Altimeter.
+
+12. Where is the Glideslope or Glidepath Indicator located on the PFD?
+a. To the right of the Airspeed Indicator
+*b. To the left of the Altimeter
+c. Above the HSI compass card
+d. In the top header bar
+Explanation: The Glideslope/Glidepath Indicator appears to the left of the Altimeter.
+
+13. Where is Wind Data displayed on the PFD when selected?
+a. Lower right corner next to System Time
+*b. In a window to the upper left of the HSI
+c. Above the Airspeed Indicator
+d. Top center of the Attitude Indicator
+Explanation: Wind direction and speed in knots can be displayed in a window to the upper left of the HSI.
+
+14. Where are the Bearing Information Windows and DME Information Window located on the PFD?
+a. Upper right corner of the PFD
+*b. Around/below the HSI (Bearing info windows at the bottom corners of the HSI/PFD; DME info window to the left of the HSI)
+c. Inside the Attitude Indicator
+d. On the top header bar
+Explanation: Figure 2-2 identifies item 6 as the DME Information Window and item 7 as the Bearing Information Windows below/beside the HSI.
+
+15. Where are the Annunciation Window and Flight Plan Window shown in Figure 2-2?
+a. Top left and top right corners
+*b. Annunciation Window on the lower right above System Time/XPDR; Flight Plan Window on the right side above the Annunciation/XPDR area
+c. Both inside the HSI
+d. Left of the Airspeed Indicator
+Explanation: Figure 2-2 labels item 9 as the Flight Plan Window and item 10 as the Annunciation Window on the right side of the PFD.
+
+16. Where are AFCS Status, Terrain Annunciation, Marker Beacon Annunciation, and Traffic Annunciation positioned on the PFD in Figure 2-2?
+a. All four are at the bottom of the PFD
+*b. Along the upper portion of the PFD (AFCS status at top left, Terrain and Marker Beacon near top center/right, Traffic below/left of the attitude scale)
+c. All four are inside the HSI
+d. Only on the MFD
+Explanation: Figure 2-2 shows AFCS Status (16), Terrain Annunciation (15), Marker Beacon Annunciation (14), and Traffic Annunciation (1) in the upper PFD region.
+
+17. What colour is the Airspeed Trend Vector on the PFD?
+a. Green
+*b. Magenta (a vertical magenta line to the right of the color-coded speed range strip)
+c. Cyan
+d. White
+Explanation: The Airspeed Trend Vector is a vertical magenta line anchored to the airspeed pointer.
+
+18. What colour is the Indicated Airspeed pointer normally, and what colour does it turn when reaching VNE?
+a. Normally white; turns yellow at VNE
+*b. Normally black; turns red when reaching never-exceed speed (VNE)
+c. Normally green; turns magenta at VNE
+d. Normally blue; turns red at VNE
+Explanation: The indicated airspeed pointer remains black until reaching VNE, at which point it turns red.
+
+19. If the magenta Airspeed Trend Vector crosses VNE, what happens to the colour of the actual airspeed readout text?
+a. It turns green
+*b. It changes to yellow
+c. It turns cyan
+d. It disappears
+Explanation: If the trend vector crosses VNE, the text of the actual airspeed readout changes to yellow.
+
+20. What are the four speed range strip colours on the Airspeed Indicator, and what do they denote?
+a. Red, orange, blue, and white
+*b. White, green, yellow, and red (denoting flaps operating range, normal operating range, caution range, and never-exceed speed VNE, plus a low-speed red awareness range)
+c. Green, amber, cyan, and purple
+d. White, blue, yellow, and black
+Explanation: The color-coded strip uses white, green, yellow, and red to denote flaps operating range, normal operating range, caution range, and VNE (plus low-speed awareness red).
+
+21. On the Attitude Indicator, what colours represent the sky, ground, and horizon line?
+a. Light blue sky, grey ground, yellow horizon line
+*b. Virtual blue sky, brown ground, and a white horizon line
+c. Cyan sky, green ground, black horizon line
+d. Dark blue sky, tan ground, magenta horizon line
+Explanation: Attitude information is displayed over a virtual blue sky and brown ground with a white horizon line.
+
+22. On the Attitude Indicator, what marks the zero position on the roll scale?
+a. A magenta diamond
+*b. An inverted white triangle
+c. A green chevron
+d. A yellow crossbar
+Explanation: An inverted white triangle indicates zero on the roll scale.
+
+23. What colour is the Altitude Trend Vector on the Altimeter?
+a. Green
+*b. Magenta (extending up or down the left of the altitude tape)
+c. Yellow
+d. White
+Explanation: A magenta Altitude Trend Vector extends up or down the left of the altitude tape to show approximate altitude in six seconds.
+
+24. What colour is the Required Vertical Speed Indication (RVSI) chevron and the Vertical Deviation Indicator (VDI) chevron on the VSI/VDI?
+a. Green
+*b. Magenta
+c. Cyan
+d. White
+Explanation: Both the Required Vertical Speed Indication (RVSI) and Vertical Deviation Indicator (VDI) are displayed as magenta chevrons.
+
+25. What colour and shape is the Glideslope Indicator on the PFD?
+a. Magenta diamond
+*b. Green diamond (shown to the left of the altimeter when an ILS frequency is tuned in active NAV and heading/course are within 107°)
+c. White triangle
+d. Yellow square
+Explanation: The Glideslope Indicator is a green diamond (or "NO GS" if a localizer without glideslope is tuned).
+
+26. What colour and shape is the Glidepath Indicator for GPS approaches supporting SBAS vertical guidance (LNAV+V, L/VNAV, LPV)?
+a. Green diamond
+*b. Magenta diamond
+c. Cyan chevron
+d. White circle
+Explanation: When GPS is the selected navigation source and an SBAS vertical approach is loaded, the Glidepath Indicator appears as a magenta diamond (or "NO GP" if downgraded past FAF).
+
+27. What colour represents the Current Track indicator on the HSI?
+a. Green arrow
+*b. Magenta diamond
+c. White triangle
+d. Yellow bar
+Explanation: Current track is represented on the HSI by a magenta diamond.
+
+28. What colour is the GPS navigation source / GPS CDI / GPS course pointer on the G1000 HSI?
+a. Green
+*b. Magenta
+c. White
+d. Amber
+Explanation: In Garmin G1000 displays (Figures 2-1, 2-12, and 2-28), GPS navigation / GPS CDI / GPS course pointer is magenta.
+
+29. What colour are VOR1/LOC1 and VOR2/LOC2 on the G1000 HSI, and how do their course pointers differ in shape?
+a. Both are magenta with identical pointers
+*b. VOR1/LOC1 and VOR2/LOC2 are green; VOR1/LOC1 uses a single-line arrow pointer while VOR2/LOC2 uses a double-line arrow pointer
+c. VOR1 is blue and VOR2 is red
+d. VOR1 is yellow and VOR2 is white
+Explanation: The course pointer is a single-line arrow for GPS, VOR1, and LOC1, and a double-line arrow for VOR2 and LOC2; VOR/LOC indications use green.
+
+30. What colour are the Heading Bug, Selected Heading (HDG) box text, Selected Altitude Bug, and Barometric Minimums Bug on the PFD?
+a. Magenta
+*b. Cyan (light blue)
+c. Green
+d. Amber
+Explanation: As shown in Figures 2-1, 2-8, and 2-12, the Heading Bug, Selected Heading readout, Selected Altitude Bug, and Barometric Minimums Bug are cyan (light blue).
+
+31. What colour is the Selected Course (CRS) readout box text when GPS is active versus when VOR/LOC is active?
+a. Always white
+*b. Magenta when GPS is active; green when VOR/LOC is active
+c. Cyan in all modes
+d. Yellow when GPS is active
+Explanation: As shown in Figures 2-1/2-12 (GPS active -> magenta CRS) and Figure 2-2/2-28 (LOC1/VOR1 active -> green CRS), Selected Course matches the active navigation source colour.
+
+32. What colour is the aircraft symbol on the Attitude Indicator versus the aircraft symbol in the center of the HSI?
+a. Both are white
+*b. Yellow on the Attitude Indicator; white in the center of the HSI
+c. Green on the Attitude Indicator; magenta on the HSI
+d. White on the Attitude Indicator; yellow on the HSI
+Explanation: Figures 2-6 and 2-12 show a yellow aircraft symbol on the Attitude Indicator and a white aircraft symbol in the center of the HSI.
+
+33. Which major Line Replaceable Units (LRUs) are shown in the G1000 System Overview diagram (Figure 1-9)?
+*a. PFD and MFD (GDU 1040 or GDU 1044B), GMA 1347 Audio Panel, No. 1 & No. 2 GIA 63/63W Integrated Avionics Units, GDC 74A Air Data Computer, GRS 77 AHRS, GMU 44 Magnetometer, GTX 33 Transponder, and GEA 71 Engine/Airframe Unit
+b. Only PFD, MFD, and a single GPS antenna
+c. Only vacuum gyro instruments and a mechanical HSI
+d. Only a single GIA 63 unit with no magnetometer or transponder
+Explanation: Figure 1-9 illustrates the GDU displays, GMA 1347, dual GIA 63/63W units, GDC 74A, GRS 77, GMU 44, GTX 33, GEA 71, and autopilot/traffic/data-link interfaces.
+
+34. Which unit in the G1000 system architecture (Figure 1-9) supplies OAT, Airspeed, Altitude, and Vertical Speed?
+a. GMU 44 Magnetometer
+*b. GDC 74A Air Data Computer
+c. GMA 1347 Audio Panel
+d. GTX 33 Transponder
+Explanation: Figure 1-9 shows the GDC 74A Air Data Computer providing OAT, Airspeed, Altitude, and Vertical Speed.
+
+35. Which units in the G1000 system architecture provide Attitude, Rate of Turn, Slip/Skid, and Heading?
+a. GDC 74A and GEA 71
+*b. GRS 77 AHRS (Attitude, Rate of Turn, Slip/Skid) and GMU 44 Magnetometer (Heading)
+c. GTX 33 and GMA 1347
+d. GIA 63W only
+Explanation: Figure 1-9 shows GRS 77 AHRS providing Attitude, Rate of Turn, and Slip/Skid, and GMU 44 Magnetometer providing Heading.
+
+36. Which unit interfaces engine and airframe sensors into the G1000 system in Figure 1-9?
+a. GMU 44
+*b. GEA 71 Engine/Airframe Unit
+c. GRS 77
+d. GMA 1347
+Explanation: Figure 1-9 shows the GEA 71 Engine/Airframe Unit connected to the GIA 63/63W units.
+
+37. What functions are housed inside each GIA 63/63W Integrated Avionics Unit in Figure 1-9?
+*a. System integration processors, I/O processors, VHF COM, VHF NAV/LOC, GPS/WAAS, glideslope, and GFC 700 flight director (where applicable)
+b. Attitude gyro and magnetic compass only
+c. Audio amplification and marker beacon lights only
+d. Fuel pump control and cabin pressurization
+Explanation: Each GIA 63/63W integrates system/I/O processors, VHF COM, VHF NAV/LOC, GPS/WAAS, glideslope, and flight director interfaces.
+
+38. How does the GMA 1347 Audio Panel connect to the PFD and MFD in Reversionary Mode (Figure 1-9)?
+a. It does not connect to the displays
+*b. It provides Reversionary Control lines to both the PFD and MFD (via the red Display Backup button at the bottom of the audio panel)
+c. It only connects to the transponder
+d. It powers the engine starter
+Explanation: Figure 1-9 shows Reversionary Control links from the GMA 1347 Audio Panel to both the PFD and MFD.
+
+39. How are numeric labels, major tick marks, and minor tick marks spaced on the PFD Airspeed Indicator tape?
+a. Major every 20 kt; minor every 2 kt
+*b. Numeric labels and major tick marks every 10 knots; minor tick marks every 5 knots (starting at 20 knots with 60 knots viewable at a time)
+c. Major every 5 kt; minor every 1 kt
+d. Major every 50 kt; minor every 10 kt
+Explanation: Numeric labels and major tick marks appear every 10 knots, minor tick marks every 5 knots, starting at 20 knots with 60 knots viewable at once.
+
+40. For any constant rate of acceleration or deceleration, where does the moving end of the Airspeed Trend Vector point?
+a. The airspeed in 2 seconds
+*b. Approximately the indicated airspeed value that will be reached in six seconds
+c. The airspeed in 30 seconds
+d. The stall speed
+Explanation: The moving end of the Airspeed Trend Vector shows approximately what indicated airspeed will be reached in six seconds at a constant rate.
+
+41. Under what two conditions is the Airspeed Trend Vector absent from the Airspeed Indicator?
+a. Whenever flaps are extended or gear is down
+*b. If the speed remains constant OR if any data needed to calculate airspeed is not available due to a system failure
+c. Above 10,000 feet MSL
+d. When flying in GPS mode
+Explanation: The trend vector is absent if speed remains constant or if airspeed calculation data is unavailable due to a system failure.
+
+42. Which V-speeds can be changed and have their reference flags turned on/off from the Timer/References Window?
+a. VNE and VNO only
+*b. Glide, VR, VX, and VY (displayed to the right of the airspeed scale when active)
+c. VA and VFE only
+d. VLO and VLE only
+Explanation: V-speeds (Glide, VR, VX, and VY) can be adjusted and toggled on/off in the Timer/References Window and appear to the right of the airspeed scale.
+
+43. How are pitch marks and numeric labels spaced on the Attitude Indicator?
+a. Major every 5°; minor every 1°
+*b. Major pitch marks and labels every 10° up to 80°; minor pitch marks every 5° (up to 25° below and 45° above horizon), and every 2.5° between 20° below and 20° above the horizon
+c. Major every 20°; minor every 10°
+d. Major every 15°; minor every 5°
+Explanation: The Attitude Indicator shows major pitch marks/labels every 10° up to 80°, minor marks every 5° (to -25° and +45°), and 2.5° minor marks between -20° and +20°.
+
+44. What are the major and minor tick marks on the Attitude Indicator roll scale?
+a. Major at 15° and 45°; minor at 5° and 30°
+*b. Zero marked by inverted white triangle; major tick marks at 30° and 60°; minor tick marks at 10°, 20°, and 45° left and right of zero
+c. Major at 20° and 40°; minor at 10°
+d. Major at 45° and 90°; minor at 15°
+Explanation: Roll scale zero is an inverted white triangle, with major marks at 30° and 60° and minor marks at 10°, 20°, and 45°.
+
+45. How does the Slip/Skid Indicator behave on the Attitude Indicator?
+a. It stays fixed in the center of the sky
+*b. It sits beneath the roll pointer, moves with the roll pointer, and shifts laterally away from the pointer to indicate slip (inside turn) or skid (outside turn)
+c. It only appears during steep turns
+d. It rotates opposite to the compass card
+Explanation: One bar displacement equals one ball displacement on a traditional inclinometer, moving laterally away from the roll pointer to indicate slip or skid.
+
+46. How much barometric altitude is displayed at one time on the PFD Altimeter tape, and at what intervals are major and minor tick marks placed?
+a. 1000 ft total; major every 500 ft, minor every 100 ft
+*b. 600 ft of altitude at a time; numeric labels and major tick marks every 100 ft, minor tick marks every 20 ft
+c. 500 ft total; major every 50 ft, minor every 10 ft
+d. 1200 ft total; major every 200 ft, minor every 50 ft
+Explanation: The Altimeter displays 600 feet at a time with major tick marks/labels every 100 feet and minor tick marks every 20 feet.
+
+47. Where does the Selected Altitude bug appear if the Selected Altitude is outside the 600-foot range currently shown on the Altimeter tape?
+a. It disappears completely
+*b. It appears at the upper or lower edge of the tape
+c. It moves to the VSI scale
+d. It flashes in the center of the attitude display
+Explanation: If Selected Altitude exceeds the visible tape range, the bug sits at the upper or lower edge of the altitude tape.
+
+48. On the Vertical Speed Indicator (VSI), where are labels and minor tick marks placed, and when do digits appear inside the pointer?
+a. Labels every 500 fpm; digits appear above 500 fpm
+*b. Labels at 1000 and 2000 fpm with minor tick marks every 500 fpm; digits appear in the pointer when climb/descent rate is > 100 fpm (and pointer sits at the edge with rate inside if > 2000 fpm)
+c. Labels every 2000 fpm; digits always visible
+d. Labels every 100 fpm; digits appear above 200 fpm
+Explanation: VSI has labels at 1000 and 2000 fpm, minor marks every 500 fpm, and displays digits inside the pointer when vertical speed exceeds 100 fpm (or at the edge if > 2000 fpm).
+
+49. What is full-scale deflection (two dots) on the Glideslope / Glidepath scale?
+a. 200 feet
+*b. 1000 feet
+c. 500 feet
+d. 2500 feet
+Explanation: Full-scale deflection of two dots equals 1000 feet.
+
+50. Which two display formats are available for the HSI, and what is the softkey sequence to change them?
+a. Rose and Map; press MFD -> HSI -> ROSE
+*b. 360° compass rose and 140° arc; press PFD Softkey -> HSI FRMT Softkey -> 360 HSI or ARC HSI Softkey
+c. North-up and South-up; press OBS -> FMT
+d. Arc only; cannot be changed
+Explanation: The HSI offers a 360° compass rose and a 140° arc, selected via PFD Softkey -> HSI FRMT Softkey -> 360 HSI or ARC HSI Softkey.
+
+51. What are the compass card label and tick mark intervals on the HSI?
+a. Labels every 45°; major every 15°, minor every 5°
+*b. Cardinal letters with numeric labels every 30°, major tick marks every 10°, and minor tick marks every 5° in a heading-up orientation
+c. Labels every 10°; major every 5°, minor every 1°
+d. Labels every 60°; major every 20°, minor every 10°
+Explanation: The rotating heading-up compass card shows cardinal letters, numeric labels every 30°, major ticks every 10°, and minor ticks every 5°.
+
+52. What are the two GDU display unit models listed in the G1000 System Overview (Figure 1-9) for the PFD and MFD?
+a. GDU 620 and GDU 700
+*b. GDU 1040 or GDU 1044B
+c. GNS 430 and GNS 530
+d. GTN 650 and GTN 750
+Explanation: Figure 1-9 identifies the PFD and MFD hardware as GDU 1040 or GDU 1044B.
+
+53. Which LRU provides transponder functions in the G1000 System Overview (Figure 1-9)?
+*a. GTX 33 Transponder
+b. GTS 800
+c. GDL 90
+d. GMU 44
+Explanation: Figure 1-9 shows the GTX 33 Transponder interfaced between No. 1 and No. 2 GIA 63/63W units.
+
+54. Which optional traffic and data-link LRUs are shown in the G1000 System Overview (Figure 1-9)?
+a. GFC 700 and KAP 140
+*b. GTS 800 TAS or GDL 90 Data Link (ADS-B Traffic Data)
+c. GDC 74A and GRS 77
+d. GMA 1347 and GEA 71
+Explanation: Figure 1-9 lists GTS 800 TAS or GDL 90 Data Link (ADS-B Traffic Data) connected to the GIA 63/63W units.
+
+55. Which autopilot systems/servos are depicted in the G1000 System Overview (Figure 1-9)?
+*a. GSA 81 Pitch, Pitch Trim, and Roll Servos (GFC 700 Flight Director) or Honeywell KAP 140 Autopilot
+b. S-TEC 55X only
+c. Century IIB only
+d. Bendix/King KFC 225 only
+Explanation: Figure 1-9 shows GSA 81 Pitch, Pitch Trim, and Roll Servos (for GFC 700) as well as the Honeywell KAP 140 Autopilot.
+
+56. Which G1000 unit receives GPS Output directly from both No. 1 and No. 2 GIA 63/63W units in Figure 1-9?
+a. GMA 1347 Audio Panel
+*b. GRS 77 AHRS
+c. GMU 44 Magnetometer
+d. GEA 71 Engine/Airframe Unit
+Explanation: Figure 1-9 shows "GPS Output" arrows from both No. 1 and No. 2 GIA 63/63W units feeding into the GRS 77 AHRS.
+
+57. Where are the NAV, HDG, and ALT knobs located on the GDU bezel (Figure 1-9 / Page 1)?
+*a. Along the left side of the PFD/MFD bezel (NAV at top left, HDG below NAV, ALT at bottom left)
+b. Along the right side of the PFD/MFD bezel
+c. Along the bottom row of softkeys
+d. On the GMA 1347 audio panel
+Explanation: Page 1 and Figure 1-9 show NAV (top left), HDG (upper-middle left), and ALT (bottom left) knobs on the left bezel column.
+
+58. Where are the COM, CRS/BARO, RANGE/PAN, and FMS knobs located on the GDU bezel (Page 1)?
+a. Along the left side of the PFD/MFD bezel
+*b. Along the right side of the PFD/MFD bezel (COM at top right, CRS/BARO below COM, RANGE/PAN joystick in middle right, FMS at bottom right)
+c. Along the top edge of the screen
+d. On the GMA 1347 audio panel
+Explanation: Page 1 shows COM, CRS/BARO, RANGE/PAN, and FMS along the right side of each GDU bezel.
+
+59. Where are the softkeys located on the PFD and MFD?
+a. Along the top edge above the frequency boxes
+*b. Along the bottom edge of the display (item 8 in Figure 2-1: INSET, PFD, OBS, CDI, DME, XPDR, IDENT, TMR/REF, NRST, ALERTS)
+c. Down the center between PFD and MFD
+d. On the left side of the airspeed tape
+Explanation: Figure 2-1 shows the row of 12 softkeys along the bottom edge of the PFD.
+
+60. Which four items are listed under the Timer/References Window on the PFD overview (Page 2)?
+a. Fuel flow, oil pressure, EGT, and CHT
+*b. Generic timer, V-speed values, Barometric Minimum Descent Altitude (MDA), and Wind data
+c. Active flight plan, nearest airports, traffic list, and terrain profile
+d. COM1, COM2, NAV1, and NAV2 frequencies
+Explanation: Page 2 states the Timer/References Window shows: Generic timer, V-speed values, Barometric Minimum Descent Altitude (MDA), and Wind data.
+
+61. What three items are shown in the Transponder Data Box at the bottom right of the PFD (Page 2 & Figure 2-1)?
+a. Squawk code, altitude, and groundspeed
+*b. Transponder Mode, Code (e.g., 1200), and Ident/Reply indicator (plus time mode LCL/UTC adjacent)
+c. Active COM frequency, volume, and squelch
+d. Outside air temperature, density altitude, and TAS
+Explanation: Page 2 specifies Transponder Mode, Code, and Ident/Reply in the Transponder Data Box.
+
+62. In Figure 2-2 (Additional PFD Information), where is the Inset Map located when enabled?
+a. Upper right corner of the PFD
+*b. Lower left corner of the PFD (above the OAT box and softkeys)
+c. Center of the Attitude Indicator
+d. Right of the Altimeter
+Explanation: Figure 2-2 shows the Inset Map (item 5) in the lower left corner of the PFD.
+
+63. In Figure 2-2, where is the Minimum Descent Altitude / Decision Height (BARO MIN) box displayed?
+a. Above the Airspeed Indicator
+*b. Below the Altimeter / to the upper right of the HSI (item 8)
+c. In the top header bar
+d. Inside the Transponder Data Box
+Explanation: Figure 2-2 labels item 8 ("BARO MIN 250 FT") just to the upper right of the HSI / below the left edge of the Altimeter.
+
+64. In Figure 2-2, where are Selected Heading (HDG) and Selected Course (CRS) digital boxes located?
+a. At the very top of the PFD above the Attitude Indicator
+*b. Just above the upper left (HDG) and upper right (CRS) of the HSI compass card
+c. Below the HSI
+d. Next to System Time
+Explanation: Figure 2-1 (item 4) and Figure 2-2 (items 3 and 11) show HDG to the upper left of the HSI and CRS to the upper right of the HSI.
+
+65. In Figure 2-2, where is Current Vertical Speed displayed on the VSI?
+a. At the top of the Altimeter
+*b. Inside the black pointer on the right side of the VSI scale (item 12)
+c. Below the Airspeed tape
+d. Inside the Navigation Status Box
+Explanation: Figure 2-2 labels item 12 as Current Vertical Speed inside the VSI pointer.
+
+66. On the Airspeed Indicator (Figure 2-3), at what airspeed does the moving tape start, and how many knots of airspeed are viewable at any time?
+a. Starts at 0 knots; 100 knots viewable
+*b. Starts at 20 knots; 60 knots of airspeed viewable at any time
+c. Starts at 30 knots; 80 knots viewable
+d. Starts at 40 knots; 50 knots viewable
+Explanation: Page 5 states speed indication starts at 20 knots, with 60 knots of airspeed viewable at any time.
+
+67. Where is the Airspeed Trend Vector located relative to the color-coded speed range strip on the Airspeed Indicator?
+a. To the left of the white/green/yellow speed strip
+*b. To the right of the color-coded speed range strip (with one end anchored to the tip of the airspeed pointer)
+c. Inside the black indicated airspeed box
+d. Below the TAS box
+Explanation: The Airspeed Trend Vector appears to the right of the color-coded speed range strip, anchored to the tip of the airspeed pointer.
+
+68. Where are active V-speed reference flags (such as R, X, Y, G) displayed on the Airspeed Indicator?
+a. To the left of the airspeed numbers
+*b. To the right of the airspeed scale
+c. Inside the Attitude Indicator
+d. Above the white arc
+Explanation: When active (on), V-speed flags are displayed to the right of the airspeed scale (Figure 2-3).
+
+69. On the Attitude Indicator (Figure 2-6), which numbered callouts correspond to the Roll Pointer, Roll Scale, and Roll Scale Zero?
+a. 3, 4, and 5
+*b. 1 (Roll Pointer), 2 (Roll Scale), and 9 (Roll Scale Zero)
+c. 6, 7, and 8
+d. 2, 5, and 7
+Explanation: Figure 2-6 labels 1 = Roll Pointer, 2 = Roll Scale, and 9 = Roll Scale Zero.
+
+70. On the Attitude Indicator (Figure 2-6), where is the Slip/Skid Indicator located and what does one bar displacement represent?
+a. Above the Roll Scale Zero; equals 10° of bank
+*b. Beneath the roll pointer; one bar displacement equals one ball displacement on a traditional inclinometer
+c. On the horizon line; equals 500 fpm climb
+d. Inside the aircraft symbol; equals 1 G load factor
+Explanation: The Slip/Skid Indicator is the bar beneath the roll pointer, where one bar displacement equals one ball displacement on a traditional inclinometer.
+
+71. On the Attitude Indicator, how do you distinguish a slip from a skid using the Slip/Skid Indicator bar?
+a. The bar turns red in a skid and green in a slip
+*b. Slip is indicated when the bar shifts to the inside of the turn relative to the roll pointer; skid is indicated when the bar shifts to the outside of the turn
+c. The bar flashes in a slip
+d. The bar disappears in a skid
+Explanation: Page 6 notes that slip (inside the turn) or skid (outside the turn) is indicated by the location of the bar relative to the roll pointer.
+
+72. What is the function of the magenta Altitude Trend Vector on the Altimeter, and when is it hidden?
+a. Shows altitude in 1 minute; hidden above 10,000 ft
+*b. Extends up or down the left of the altitude tape to show approximate altitude in 6 seconds; not shown if altitude remains constant or if data is unavailable due to system failure
+c. Shows terrain clearance; hidden in VFR
+d. Shows selected altitude; hidden when autopilot is off
+Explanation: The magenta Altitude Trend Vector shows approximate altitude in 6 seconds and disappears when altitude is constant or altitude data fails.
+
+73. On the Altimeter (Figure 2-8), what colour and shape is the Barometric Minimums Bug?
+a. Magenta diamond
+*b. Cyan (light blue) bracket/bug on the left side of the altitude tape
+c. Red triangle
+d. Yellow circle
+Explanation: Figure 2-8 illustrates the Barometric Minimums Bug in cyan alongside the Selected Altitude Bug on the left side of the altitude tape.
+
+74. When does the Required Vertical Speed Indication (RVSI) magenta chevron appear on the VSI?
+a. Whenever the aircraft climbs above 500 fpm
+*b. Once the "TOD [Top of Descent] within 1 minute" alert has been generated for reaching a VNV Target Altitude
+c. Whenever an ILS frequency is tuned
+d. Only during missed approach
+Explanation: Page 8 states a magenta chevron is displayed as the RVSI once the "TOD within 1 minute" alert has been generated.
+
+75. When does the Vertical Deviation Indicator (VDI) appear and when is it removed?
+a. Appears on takeoff; removed at cruise altitude
+*b. Appears in conjunction with the "TOD within 1 minute" alert when baro-VNV is used; removed if vertical deviation becomes invalid
+c. Appears whenever GPS is selected; never removed
+d. Appears only when glideslope is captured
+Explanation: The magenta chevron VDI appears with the "TOD within 1 minute" alert during VNV and is removed if vertical deviation becomes invalid.
+
+76. Under what conditions does the green diamond Glideslope Indicator appear to the left of the Altimeter?
+a. Whenever GPS is active in ENR mode
+*b. Whenever an ILS frequency is tuned in the active NAV field AND the aircraft heading and selected course are within 107°
+c. Whenever a VOR frequency is tuned
+d. Only when the autopilot APR mode is armed
+Explanation: The Glideslope Indicator appears to the left of the Altimeter when an ILS frequency is in the active NAV field and aircraft heading and selected course are within 107°.
+
+77. What is displayed in place of the green glideslope diamond if a localizer frequency is tuned that has no glideslope?
+a. "NO GP"
+*b. "NO GS"
+c. "LOC ONLY"
+d. "GS FAIL"
+Explanation: Page 8 states: "If a localizer frequency is tuned and there is no glideslope, 'NO GS' is displayed in place of the diamond."
+
+78. What is displayed in place of the magenta glidepath diamond if a GPS SBAS approach downgrades past the Final Approach Fix (FAF)?
+a. "NO GS"
+*b. "NO GP"
+c. "LNAV ONLY"
+d. "VDI FAIL"
+Explanation: Page 9 states: "If the approach type downgrades past the final approach fix (FAF), 'NO GP' is displayed in place of the diamond."
+
+79. Which GPS approach types support SBAS vertical guidance with the magenta Glidepath Indicator?
+a. LNAV and VOR/DME only
+*b. LNAV+V, L/VNAV, and LPV (when loaded into the flight plan and GPS is the selected navigation source)
+c. NDB and LOC-BC only
+d. Visual approaches only
+Explanation: Page 8 specifies LNAV+V, L/VNAV, and LPV approaches supporting SBAS vertical guidance.
+
+80. On the HSI (Figure 2-12), what is the Lubber Line (item 17) and where is it located?
+a. A magenta diamond at the bottom of the HSI
+*b. A white index line at the top center of the HSI compass card directly below the Current Heading readout box
+c. A green bar inside the CDI
+d. A cyan triangle on the left edge
+Explanation: Figure 2-12 shows the Lubber Line (item 17) at the top center of the HSI right below the Current Heading box (item 16).
+
+81. On the HSI (Figure 2-12), what is item 15 at the top of the compass card?
+a. Glideslope scale
+*b. Turn Rate and Heading Trend Vector (curved magenta arc/line along the top of the compass rose)
+c. Wind direction arrow
+d. DME distance bar
+Explanation: Figure 2-12 labels item 15 as the Turn Rate and Heading Trend Vector along the top of the HSI.
+
+82. On the HSI (Figure 2-12), what does item 13 ("TERM") indicate?
+a. Terminal weather active
+*b. Flight Phase (e.g., ENR, TERM, APR) displayed inside the HSI
+c. Terrain warning active
+d. Timer running
+Explanation: Figure 2-12 labels item 13 ("TERM") as the Flight Phase annunciation inside the HSI.
+
+83. When is the To/From arrow displayed on the 360° HSI?
+a. At all times, even when no station is tuned
+*b. It rotates with the course pointer and is displayed when the active NAVAID is received
+c. Only when in OBS mode
+d. Only when GPS is selected
+Explanation: Page 10 states the To/From arrow rotates with the course pointer and is displayed when the active NAVAID is received.
+
+84. In what temperature units can Outside Air Temperature (OAT) be displayed on the PFD?
+a. Degrees Celsius (°C) only
+*b. Degrees Celsius (°C) or Fahrenheit (°F) as selected by the pilot
+c. Kelvin (K) only
+d. Degrees Celsius (°C) on PFD and Fahrenheit (°F) on MFD only
+Explanation: Page 10 states OAT is displayed in degrees Celsius (°C) or Fahrenheit (°F) as selected by the pilot.
+
+85. When the G1000 is switched to Reversionary Mode (Figure 2-28), what three major layout changes occur on the display?
+a. The display turns black and white
+*b. The Engine Indication System (EIS) strip appears on the left side, OAT moves below True Airspeed, and a mini navigation inset map appears in the lower right corner
+c. The Attitude Indicator disappears and only the MFD map is shown
+d. COM and NAV frequency boxes move to the bottom of the screen
+Explanation: Figure 2-28 (Reversionary Mode) shows the EIS strip on the left edge, OAT directly under TAS, and the inset map in the lower right corner.
+
+86. In Figure 2-30 (Wind Data), what does "Option 1" display?
+a. Wind direction arrow with magnetic bearing in degrees and speed in mph
+*b. Headwind/tailwind and crosswind components relative to the aircraft symbol (orthogonal arrows showing crosswind and head/tailwind speeds in knots)
+c. A single arrow pointing toward the wind with speed in knots
+d. True wind direction in degrees (e.g., 315°T) and speed in knots
+Explanation: Option 1 in Figure 2-30 displays headwind/tailwind and crosswind component arrows relative to the aircraft symbol (e.g., 19 kt crosswind, 4 kt headwind).
+
+87. In Figure 2-30 (Wind Data), what does "Option 2" display?
+a. Headwind and crosswind components separately
+*b. A single relative wind arrow showing wind direction relative to aircraft heading alongside total wind speed in knots (e.g., arrow + 20)
+c. True wind direction in degrees and speed in knots
+d. "NO WIND DATA" at all times
+Explanation: Option 2 in Figure 2-30 shows a single relative wind direction arrow and wind speed in knots.
+
+88. In Figure 2-30 (Wind Data), what does "Option 3" display?
+a. Headwind/tailwind components only
+*b. A wind direction arrow with true wind direction in degrees and wind speed in knots (e.g., 315°T / 4KT)
+c. Magnetic wind direction only
+d. Density altitude and TAS
+Explanation: Option 3 in Figure 2-30 displays a directional arrow alongside true wind direction in degrees (315°T) and speed in knots (4KT).
+
+89. What message is displayed in the Wind Data window when the window is selected for display but wind information is invalid or unavailable?
+a. "WIND FAIL"
+*b. "NO WIND DATA"
+c. "--- KT"
+d. "OAT INVALID"
+Explanation: Page 11 states that when wind information is invalid or unavailable, the window displays "NO WIND DATA".
+
+90. What are the three softkeys shown at the bottom left of the PFD in Figure 2-30 when configuring Wind Data?
+a. WIND 1, WIND 2, WIND 3
+*b. OPTN 1, OPTN 2, OPTN 3
+c. TRUE, MAG, REL
+d. HDG, CRS, BRG
+Explanation: Figure 2-30 shows the softkeys OPTN 1, OPTN 2, and OPTN 3 at the bottom left of the PFD.
+
+91. Which colour are the active NAV and COM frequencies versus the standby NAV and COM frequencies in the top PFD header boxes (Figures 2-1, 2-2, 2-28)?
+a. Active are white; standby are cyan
+*b. Active frequencies (inner columns next to the transfer arrows) are cyan (light blue) or green (for active NAV when tuned/selected); standby frequencies (outer columns) are white
+c. Both active and standby are yellow
+d. Active are red; standby are green
+Explanation: In the PFD frequency boxes (Figures 2-1, 2-2, 2-28), the outer standby frequencies are white while the inner active frequencies are highlighted in cyan/green.
+
+92. In Figure 2-1, what colour is the active leg arrow and waypoint text (e.g., KORD / HIVAK fof -> RW30L) in the Navigation Status Box at the top of the PFD?
+a. Green
+*b. Magenta
+c. Cyan
+d. Yellow
+Explanation: The active waypoint/leg and transfer arrow in the Navigation Status Box are displayed in magenta.
+
+93. In Figure 2-2, what colours are the AFCS, TRAFFIC, TERRAIN, and Marker Beacon ("M") annunciations at the top of the PFD?
+a. All four are white on black
+*b. AFCS is amber text on black; TRAFFIC is black text on yellow/amber; TERRAIN is black text on yellow; Marker Beacon "M" is black text on yellow/amber
+c. All four are red on black
+d. All four are green on black
+Explanation: Figure 2-2 displays AFCS in amber text, TRAFFIC on a yellow/amber background, TERRAIN on a yellow background, and the middle marker "M" on an amber/yellow background.
+
+94. In Figure 2-2, what colour are the "LOW FUEL R" and "LOW FUEL L" alerts in the Annunciation Window at the lower right of the PFD?
+a. White text on black background
+*b. Black text on yellow/amber background (caution alerts)
+c. Green text on black background
+d. Cyan text on black background
+Explanation: Figure 2-2 shows LOW FUEL R and LOW FUEL L highlighted in black text on a yellow/amber background in the Annunciation Window.
+
+95. What are the two letter codes shown inside the Glideslope and Glidepath vertical scale header boxes in Figure 2-11?
+a. "ILS" for both
+*b. "G" in green for the Glideslope Indicator, and "G" in magenta for the Glidepath Indicator
+c. "GS" in white and "GP" in cyan
+d. "V" in yellow for both
+Explanation: Figure 2-11 shows a green "G" at the top of the Glideslope scale and a magenta "G" at the top of the Glidepath scale (and a magenta "V" for VNV VDI).
+
+96. What are the four circles/dots along the vertical deviation / glideslope / glidepath scale in Figure 2-11?
+a. Four solid green squares
+*b. Two dots above and two dots below the center index line (representing 1000 feet for full-scale two-dot deflection)
+c. Three dots above and one dot below
+d. Five dots spaced every 100 feet
+Explanation: Figure 2-11 shows two circular dots above and two below the center reference mark on the vertical deviation/glideslope/glidepath scale.
+
+97. On the Airspeed Indicator (Figure 2-3), what is the colour of the low-speed awareness range at the bottom of the speed strip (below ~40 kt)?
+a. White
+*b. Red
+c. Yellow
+d. Green
+Explanation: Figure 2-3 and Page 5 show a red range at the bottom of the airspeed strip for low-speed awareness.
+
+98. In Figure 2-1, what colour is the transponder squawk code ("1200") and mode ("ALT") when active/replying in the Transponder Data Box?
+a. White
+*b. Green
+c. Magenta
+d. Red
+Explanation: Figures 2-1 and 2-28 show the active transponder code (1200 / 6717) and mode (ALT) in green.
+
+99. On the Attitude Indicator (Figure 2-6), which numbered callouts represent the Horizon Line, Aircraft Symbol, Pitch Scale, and Slip/Skid Indicator?
+a. 1, 2, 8, and 9
+*b. 3 (Horizon Line), 4 (Aircraft Symbol), 6 (Pitch Scale), and 7 (Slip/Skid Indicator)
+c. 2, 5, 7, and 9
+d. 1, 4, 5, and 8
+Explanation: Figure 2-6 identifies 3 = Horizon Line, 4 = Aircraft Symbol, 6 = Pitch Scale, and 7 = Slip/Skid Indicator.
+
+100. Which two LRUs in the G1000 System Overview (Figure 1-9) are duplicated (No. 1 and No. 2) for redundancy?
+a. GDC 74A Air Data Computer and GMU 44 Magnetometer
+*b. GIA 63/63W Integrated Avionics Units (No. 1 and No. 2) and GDU 1040/1044B displays (PFD and MFD)
+c. GTX 33 Transponder and GMA 1347 Audio Panel
+d. GEA 71 Engine/Airframe Unit and GRS 77 AHRS
+Explanation: Figure 1-9 shows dual GDU displays (PFD and MFD) and dual Integrated Avionics Units (No. 1 GIA 63/63W and No. 2 GIA 63/63W).
+`);
