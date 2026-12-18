@@ -8274,705 +8274,2175 @@ c. In the fuel pump
 d. Inside the wing fuel tank
 Explanation: Fuel flows from the selector valve through the electric fuel pump and fuel pre-heater to the fuel filter module, making the filter module downstream (after) the electric fuel pump.
 `)
+registerChapterText("technical-specific", "PA28-FINAL3-ALL-PART1", "PA-28-181 Archer DX (PA-28 Final_3.pdf) – Complete Bank Part 1 (Q1–Q155)", `
+1. What does the abbreviation FADEC stand for?
+*a. Full Authority Digital Engine Control
+b. Fuel and Air Digital Engine Computer
+c. Full Automatic Direct Engine Control
+d. Flight Avionics Digital Engine Control
+Explanation: FADEC stands for Full Authority Digital Engine Control.
 
-registerChapterText("technical-specific", "G1000-MANUAL-MCQS-100", "Garmin G1000 – Complete 100-Question Bank (Locations, Colours, Instruments & System)", `
-1. Where is the NAV Frequency Box located on the Primary Flight Display (PFD)?
-*a. Upper left corner of the PFD (showing NAV1 and NAV2 active and standby frequencies)
-b. Lower left corner of the PFD
-c. Upper right corner of the PFD
-d. Inside the HSI compass card
-Explanation: In the PFD layout (Figure 2-1), item 1 is the NAV Frequency Box in the upper left corner.
+2. What does the abbreviation CED 125 stand for?
+a. Central Electronic Display (navigation data)
+*b. Compact Engine Display (engine data only)
+c. Cockpit Engine Data (fuel data only)
+d. Cabin Environmental Display
+Explanation: CED 125 stands for Compact Engine Display (engine data only).
 
-2. Where is the COM Frequency Box located on the Primary Flight Display (PFD)?
-a. Lower right corner of the PFD
-*b. Upper right corner of the PFD (showing COM1 and COM2 frequencies)
-c. Lower left corner of the PFD
-d. Below the Attitude Indicator
-Explanation: In Figure 2-1, item 17 is the COM Frequency Box in the upper right corner.
+3. What does the abbreviation AED 125 stand for?
+a. Automatic Engine Diagnostic
+*b. Auxiliary Engine Display (engine and airplane data)
+c. Airframe Electrical Display
+d. Altitude Error Display
+Explanation: AED 125 stands for Auxiliary Engine Display (engine and airplane data).
 
-3. Where is the Navigation Status Box located on the PFD?
-a. At the bottom right next to System Time
-*b. Along the top bar between the NAV Frequency Box and COM Frequency Box (showing active leg/waypoint, DIS, and BRG)
-c. Below the Transponder Data Box
-d. Inside the Airspeed Indicator
-Explanation: Figure 2-1 shows the Navigation Status Box (item 18) along the top header bar between the NAV and COM frequency boxes.
+4. What does the abbreviation G1000 stand for?
+*a. Garmin 1000 (Multifunctional Display)
+b. Ground 1000 Avionics
+c. General 1000 Instrument
+d. Garmin 1000 Autopilot
+Explanation: G1000 stands for Garmin 1000 (Multifunctional Display).
 
-4. Where is System Time located on the PFD in normal display mode?
-a. Upper left corner above NAV1
-*b. Lower right corner of the PFD (to the right of the Transponder Data Box, above the softkeys)
-c. Top center of the Attitude Indicator
-d. Left of the Airspeed Indicator
-Explanation: In Figure 2-1, item 9 is System Time in the lower right corner of the PFD.
+5. What does the abbreviation AHRS stand for?
+a. Airframe Heading Reference System
+*b. Attitude and Heading Reference System
+c. Automatic Horizon Radio System
+d. Airspace Height Reference System
+Explanation: AHRS stands for Attitude and Heading Reference System.
 
-5. Where is the Transponder Data Box located on the PFD?
-a. Upper left corner
-*b. Lower right area of the PFD, to the left of System Time and above the softkeys
-c. Upper right corner
-d. Left of the VSI
-Explanation: Figure 2-1 shows the Transponder Data Box (item 10) at the bottom right above the softkeys, just left of System Time.
+6. What does the abbreviation PFD stand for?
+*a. Primary Flight Display
+b. Pilot Function Display
+c. Primary Fuel Display
+d. Panel Flight Data
+Explanation: PFD stands for Primary Flight Display.
 
-6. Where is Outside Air Temperature (OAT) displayed under normal PFD display conditions?
-a. Below the True Airspeed readout
-*b. Lower left corner of the PFD (left of the softkeys)
-c. Upper left corner below NAV2
-d. Inside the HSI
-Explanation: Under normal display conditions, OAT is displayed in the lower left of the PFD (item 7 in Figure 2-1).
+7. What does the abbreviation MFD stand for?
+a. Master Flight Display
+*b. Multi Function Display
+c. Main Fuel Display
+d. Manual Flight Data
+Explanation: MFD stands for Multi Function Display.
 
-7. Where is Outside Air Temperature (OAT) displayed when the G1000 is in Reversionary Mode?
-a. Lower left corner of the PFD
-*b. Below the True Airspeed (TAS) readout (to the right of the Engine Indication strip)
-c. Top center of the MFD
-d. Inside the Transponder Data Box
-Explanation: In Reversionary Mode (Figure 2-28), OAT is displayed below the True Airspeed readout.
+8. What does the abbreviation DOHC stand for?
+*a. Double Overhead Camshaft
+b. Direct Oil Hydraulic Control
+c. Dual Oxygen Heat Control
+d. Direct Overhead Crankshaft
+Explanation: DOHC stands for Double Overhead Camshaft.
 
-8. Where is True Airspeed (TAS) displayed on the PFD?
-a. Above the Selected Altitude box
-*b. Below the Airspeed Indicator tape
-c. To the right of the VSI
-d. Inside the Navigation Status Box
-Explanation: True Airspeed is displayed in knots below the Airspeed Indicator (item 3 in Figure 2-1).
+9. What does the abbreviation EPU stand for?
+a. Engine Power Unit
+*b. External Power Unit
+c. Electrical Pump Unit
+d. Emergency Pressure Unit
+Explanation: EPU stands for External Power Unit.
 
-9. Where is the Selected Altitude displayed and set on the Altimeter / PFD?
-a. Below the Barometric Setting box; set with the CRS knob
-*b. Above the Altimeter in a box with a selection bug symbol; set using the ALT knob (large knob 1000-ft increments, small knob 100-ft increments)
-c. Left of the VSI; set with the HDG knob
-d. Bottom left of the PFD; set automatically
-Explanation: Selected Altitude is shown above the Altimeter in a box with a selection bug symbol and set with the ALT knob (large = 1000 ft, small = 100 ft).
+10. How many total sections are listed in the PA-28-181 POH outline in PA-28 Final_3.pdf?
+a. 8
+b. 9
+*c. 10
+d. 12
+Explanation: The 10 sections are General, Limitations, Emergency Procedures, Normal Procedures, Performance, Mass and Balance, Description/Operation, Handling/Servicing/Maintenance, Supplements, and Operating tips.
 
-10. When metric altitude units are selected, where is the metric Selected Altitude and metric Indicated Altitude displayed?
-a. Inside the HSI
-*b. Metric Selected Altitude appears in a separate box above the Selected Altitude; metric Indicated Altitude appears in a box on the altitude tape/pointer
-c. Only on the MFD
-d. In the lower left corner
-Explanation: Figure 2-8 shows metric Selected Altitude in a separate box above the Selected Altitude box and metric Indicated Altitude displayed in meters.
+11. What is Section 1 of the PA-28 POH?
+*a. General
+b. Limitations
+c. Performance
+d. Emergency Procedures
+Explanation: Section 1 is General.
 
-11. Where is the Barometric Altimeter Setting (e.g., 29.92 IN or 1013 HPA) located on the PFD?
-a. Above the Selected Altitude box
-*b. At the bottom of the Altimeter tape
-c. To the left of the Airspeed Indicator
-d. In the lower left corner
-Explanation: Figure 2-1 (item 12) and Figure 2-8 show the Barometric Setting box at the bottom of the Altimeter.
+12. What is Section 2 of the PA-28 POH?
+a. General
+*b. Limitations
+c. Normal Procedures
+d. Supplements
+Explanation: Section 2 is Limitations.
 
-12. Where is the Glideslope or Glidepath Indicator located on the PFD?
-a. To the right of the Airspeed Indicator
-*b. To the left of the Altimeter
-c. Above the HSI compass card
-d. In the top header bar
-Explanation: The Glideslope/Glidepath Indicator appears to the left of the Altimeter.
+13. What is Section 3 of the PA-28 POH?
+a. Normal Procedures
+*b. Emergency Procedures
+c. Performance
+d. Mass and Balance
+Explanation: Section 3 is Emergency Procedures.
 
-13. Where is Wind Data displayed on the PFD when selected?
-a. Lower right corner next to System Time
-*b. In a window to the upper left of the HSI
-c. Above the Airspeed Indicator
-d. Top center of the Attitude Indicator
-Explanation: Wind direction and speed in knots can be displayed in a window to the upper left of the HSI.
+14. What is Section 4 of the PA-28 POH?
+a. Limitations
+b. Performance
+*c. Normal Procedures
+d. Operating tips
+Explanation: Section 4 is Normal Procedures.
 
-14. Where are the Bearing Information Windows and DME Information Window located on the PFD?
-a. Upper right corner of the PFD
-*b. Around/below the HSI (Bearing info windows at the bottom corners of the HSI/PFD; DME info window to the left of the HSI)
-c. Inside the Attitude Indicator
-d. On the top header bar
-Explanation: Figure 2-2 identifies item 6 as the DME Information Window and item 7 as the Bearing Information Windows below/beside the HSI.
+15. What is Section 5 of the PA-28 POH?
+a. Mass and Balance
+*b. Performance
+c. Supplements
+d. General
+Explanation: Section 5 is Performance.
 
-15. Where are the Annunciation Window and Flight Plan Window shown in Figure 2-2?
-a. Top left and top right corners
-*b. Annunciation Window on the lower right above System Time/XPDR; Flight Plan Window on the right side above the Annunciation/XPDR area
-c. Both inside the HSI
-d. Left of the Airspeed Indicator
-Explanation: Figure 2-2 labels item 9 as the Flight Plan Window and item 10 as the Annunciation Window on the right side of the PFD.
+16. What is Section 6 of the PA-28 POH?
+a. Performance
+*b. Mass and Balance
+c. Description and operation of the airplane and its system
+d. Airplane handling, servicing, and maintenance
+Explanation: Section 6 is Mass and Balance.
 
-16. Where are AFCS Status, Terrain Annunciation, Marker Beacon Annunciation, and Traffic Annunciation positioned on the PFD in Figure 2-2?
-a. All four are at the bottom of the PFD
-*b. Along the upper portion of the PFD (AFCS status at top left, Terrain and Marker Beacon near top center/right, Traffic below/left of the attitude scale)
-c. All four are inside the HSI
-d. Only on the MFD
-Explanation: Figure 2-2 shows AFCS Status (16), Terrain Annunciation (15), Marker Beacon Annunciation (14), and Traffic Annunciation (1) in the upper PFD region.
+17. What is Section 7 of the PA-28 POH?
+a. Supplements
+*b. Description and operation of the airplane and its system
+c. Normal Procedures
+d. Operating tips
+Explanation: Section 7 is Description and operation of the airplane and its system.
 
-17. What colour is the Airspeed Trend Vector on the PFD?
-a. Green
-*b. Magenta (a vertical magenta line to the right of the color-coded speed range strip)
-c. Cyan
-d. White
-Explanation: The Airspeed Trend Vector is a vertical magenta line anchored to the airspeed pointer.
+18. What is Section 8 of the PA-28 POH?
+a. Mass and Balance
+b. Supplements
+*c. Airplane handling, servicing, and maintenance
+d. Operating tips
+Explanation: Section 8 is Airplane handling, servicing, and maintenance.
 
-18. What colour is the Indicated Airspeed pointer normally, and what colour does it turn when reaching VNE?
-a. Normally white; turns yellow at VNE
-*b. Normally black; turns red when reaching never-exceed speed (VNE)
-c. Normally green; turns magenta at VNE
-d. Normally blue; turns red at VNE
-Explanation: The indicated airspeed pointer remains black until reaching VNE, at which point it turns red.
+19. What is Section 9 of the PA-28 POH?
+*a. Supplements
+b. Operating tips
+c. Limitations
+d. Performance
+Explanation: Section 9 is Supplements.
 
-19. If the magenta Airspeed Trend Vector crosses VNE, what happens to the colour of the actual airspeed readout text?
-a. It turns green
-*b. It changes to yellow
-c. It turns cyan
-d. It disappears
-Explanation: If the trend vector crosses VNE, the text of the actual airspeed readout changes to yellow.
+20. What is Section 10 of the PA-28 POH?
+a. Supplements
+*b. Operating tips
+c. General
+d. Emergency Procedures
+Explanation: Section 10 is Operating tips.
 
-20. What are the four speed range strip colours on the Airspeed Indicator, and what do they denote?
-a. Red, orange, blue, and white
-*b. White, green, yellow, and red (denoting flaps operating range, normal operating range, caution range, and never-exceed speed VNE, plus a low-speed red awareness range)
-c. Green, amber, cyan, and purple
-d. White, blue, yellow, and black
-Explanation: The color-coded strip uses white, green, yellow, and red to denote flaps operating range, normal operating range, caution range, and VNE (plus low-speed awareness red).
+21. What is the elevator (stabilator) span of the PA-28-181?
+a. 10 feet
+b. 11 feet 6 inches
+*c. 12 feet 10.48 inches
+d. 14 feet 2 inches
+Explanation: Elevator span is 12 feet 10.48 inches.
 
-21. On the Attitude Indicator, what colours represent the sky, ground, and horizon line?
-a. Light blue sky, grey ground, yellow horizon line
-*b. Virtual blue sky, brown ground, and a white horizon line
-c. Cyan sky, green ground, black horizon line
-d. Dark blue sky, tan ground, magenta horizon line
-Explanation: Attitude information is displayed over a virtual blue sky and brown ground with a white horizon line.
+22. What is the root chord of the PA-28-181 wing?
+a. 3 feet 6.2 inches
+*b. 5 feet 3 inches
+c. 6 feet 6.91 inches
+d. 7 feet 3.6 inches
+Explanation: Root chord of the wing is 5 feet 3 inches.
 
-22. On the Attitude Indicator, what marks the zero position on the roll scale?
-a. A magenta diamond
-*b. An inverted white triangle
-c. A green chevron
-d. A yellow crossbar
-Explanation: An inverted white triangle indicates zero on the roll scale.
+23. What is the tip chord of the PA-28-181 wing?
+*a. 3 feet 6.2 inches
+b. 5 feet 3 inches
+c. 2 feet 10 inches
+d. 4 feet 2 inches
+Explanation: Tip chord of the wing is 3 feet 6.2 inches.
 
-23. What colour is the Altitude Trend Vector on the Altimeter?
-a. Green
-*b. Magenta (extending up or down the left of the altitude tape)
-c. Yellow
-d. White
-Explanation: A magenta Altitude Trend Vector extends up or down the left of the altitude tape to show approximate altitude in six seconds.
+24. What is the wingspan (wing tip to wing tip) of the PA-28-181?
+a. 30 feet
+b. 33 feet 6 inches
+*c. 35 feet 6 inches
+d. 36 feet 6 inches
+Explanation: Wingspan (wing tip to wing tip) is 35 feet 6 inches.
 
-24. What colour is the Required Vertical Speed Indication (RVSI) chevron and the Vertical Deviation Indicator (VDI) chevron on the VSI/VDI?
-a. Green
-*b. Magenta
-c. Cyan
-d. White
-Explanation: Both the Required Vertical Speed Indication (RVSI) and Vertical Deviation Indicator (VDI) are displayed as magenta chevrons.
+25. What is the main wheels track distance on the PA-28-181?
+a. 6 feet 6.91 inches
+b. 8 feet
+*c. 10 feet
+d. 12 feet 10.48 inches
+Explanation: Main wheels distance is 10 feet.
 
-25. What colour and shape is the Glideslope Indicator on the PFD?
-a. Magenta diamond
-*b. Green diamond (shown to the left of the altimeter when an ILS frequency is tuned in active NAV and heading/course are within 107°)
-c. White triangle
-d. Yellow square
-Explanation: The Glideslope Indicator is a green diamond (or "NO GS" if a localizer without glideslope is tuned).
+26. What is the distance between the nose wheel and main wheels (wheelbase) on the PA-28-181?
+*a. 6 feet 6.91 inches
+b. 10 feet
+c. 7 feet 3.6 inches
+d. 5 feet 3 inches
+Explanation: Nose and main wheel distance is 6 feet 6.91 inches.
 
-26. What colour and shape is the Glidepath Indicator for GPS approaches supporting SBAS vertical guidance (LNAV+V, L/VNAV, LPV)?
-a. Green diamond
-*b. Magenta diamond
-c. Cyan chevron
-d. White circle
-Explanation: When GPS is the selected navigation source and an SBAS vertical approach is loaded, the Glidepath Indicator appears as a magenta diamond (or "NO GP" if downgraded past FAF).
+27. What is the minimum turning radius from the pivot point to the wing tip?
+a. 20 feet
+b. 24 feet
+*c. 30 feet
+d. 35 feet 6 inches
+Explanation: Minimum turning radius from pivot point to wing tip is 30 feet.
 
-27. What colour represents the Current Track indicator on the HSI?
-a. Green arrow
-*b. Magenta diamond
-c. White triangle
-d. Yellow bar
-Explanation: Current track is represented on the HSI by a magenta diamond.
+28. What is the overall length of the PA-28-181 shown in the Three View diagram?
+a. 20 feet
+*b. 24 feet
+c. 28 feet
+d. 30 feet
+Explanation: The Three View diagram shows an overall length of 24 feet.
 
-28. What colour is the GPS navigation source / GPS CDI / GPS course pointer on the G1000 HSI?
-a. Green
-*b. Magenta
-c. White
-d. Amber
-Explanation: In Garmin G1000 displays (Figures 2-1, 2-12, and 2-28), GPS navigation / GPS CDI / GPS course pointer is magenta.
+29. What is the overall height of the PA-28-181 shown in the Three View diagram?
+a. 6 feet 6.91 inches
+*b. 7 feet 3.6 inches
+c. 8 feet 2 inches
+d. 10 feet
+Explanation: The Three View diagram shows an overall height of 7 feet 3.6 inches.
 
-29. What colour are VOR1/LOC1 and VOR2/LOC2 on the G1000 HSI, and how do their course pointers differ in shape?
-a. Both are magenta with identical pointers
-*b. VOR1/LOC1 and VOR2/LOC2 are green; VOR1/LOC1 uses a single-line arrow pointer while VOR2/LOC2 uses a double-line arrow pointer
-c. VOR1 is blue and VOR2 is red
-d. VOR1 is yellow and VOR2 is white
-Explanation: The course pointer is a single-line arrow for GPS, VOR1, and LOC1, and a double-line arrow for VOR2 and LOC2; VOR/LOC indications use green.
+30. In the DGCA exam, which engine manufacturer should be selected for the TAE 125-02-114?
+a. Lycoming
+*b. Technify Motors GmbH
+c. Pratt & Whitney
+d. Rotax
+Explanation: The PDF notes Continental Aerospace Technologies GmbH, and explicitly instructs: "(In DGCA Exam Select Technify Motors GmbH)".
 
-30. What colour are the Heading Bug, Selected Heading (HDG) box text, Selected Altitude Bug, and Barometric Minimums Bug on the PFD?
-a. Magenta
-*b. Cyan (light blue)
+31. What is the exact engine model installed in the PA-28-181 Archer DX?
+a. TAE 125-02-99
+*b. TAE 125-02-114
+c. IO-360-A4M
+d. TAE 125-01-135
+Explanation: The engine model is TAE 125-02-114.
+
+32. What type of cooling and cylinder layout does the TAE 125-02-114 use?
+a. Air-cooled, horizontally opposed 4-cylinder
+*b. Liquid-cooled, in-line four-stroke 4-cylinder turbocharged with DOHC
+c. Liquid-cooled, V-4 naturally aspirated
+d. Air-cooled, in-line 6-cylinder supercharged
+Explanation: It is a liquid-cooled, in-line four-stroke 4-cylinder turbocharged engine with DOHC.
+
+33. What fuel injection technology does the TAE 125-02-114 use?
+a. Float carburetor
+*b. Direct fuel injection and common rail technology
+c. Single-point throttle body injection
+d. Gravity-fed primer system
+Explanation: The TAE 125-02-114 uses direct fuel injection and common rail technology.
+
+34. What is the displacement of the TAE 125-02-114 engine?
+*a. 1991 ccm (121.5 cubic inches)
+b. 2000 ccm (125 cubic inches)
+c. 1690 ccm (103 cubic inches)
+d. 1550 ccm (94.6 cubic inches)
+Explanation: Displacement is 1991 ccm (121.5 cubic inches).
+
+35. What system controls the TAE 125-02-114 engine?
+a. Dual magnetos
+*b. FADEC system
+c. Mechanical governor only
+d. Manual mixture control
+Explanation: The engine is controlled by a FADEC system.
+
+36. What is the built-in reduction gearbox ratio (i) on the TAE 125-02-114?
+a. i = 1.42
+*b. i = 1.69
+c. i = 1.90
+d. i = 2.30
+Explanation: The propeller is driven by a built-in gearbox (i = 1.69) with mechanical vibration dampening and overload release.
+
+37. What is the take-off and maximum continuous power of the TAE 125-02-114?
+a. 99 kW (135 hp)
+*b. 114 kW (155 hp)
+c. 114 hp (155 kW)
+d. 135 kW (180 hp)
+Explanation: Take-off and max continuous power is 114 kW (155 hp).
+
+38. What is the take-off and maximum continuous RPM of the TAE 125-02-114?
+a. 2000 rpm
+*b. 2300 rpm
+c. 2400 rpm
+d. 2700 rpm
+Explanation: Take-off and max continuous RPM is 2300 rpm.
+
+39. What is the maximum cruise power listed in Section 1?
+a. 70%
+b. 75%
+*c. 85%
+d. 100%
+Explanation: Section 1 lists max cruise power as 85%.
+
+40. Above what cruise power percentage is NOT recommended?
+a. 65%
+b. 70%
+*c. 75%
+d. 80%
+Explanation: Cruise power above 75% is not recommended.
+
+41. For economic cruise, what engine load should be set?
+a. 85% or less
+b. 75% or less
+*c. 70% or less
+d. 50% or less
+Explanation: For economic cruise, set load to 70% or less.
+
+42. What is the certified ceiling altitude of the PA-28-181 with TAE 125-02-114?
+a. 14,000 feet (4267 m)
+*b. 16,400 feet (5000 m)
+c. 18,000 feet (5486 m)
+d. 12,000 feet (3658 m)
+Explanation: Certified ceiling altitude is 16,400 feet (5000 m).
+
+43. For how long will the engine operate on A-FADEC if both main battery and alternator fail?
+a. 15 minutes
+*b. Maximum 30 minutes
+c. 60 minutes
+d. 90 minutes
+Explanation: It will operate on A-FADEC for a maximum of 30 minutes on FADEC backup battery power.
+
+44. Is starting the engine with external power allowed?
+a. Yes, anytime
+*b. No, not allowed
+c. Only below 0°C
+d. Only with a 12V EPU
+Explanation: Starting of the engine with external power is not allowed.
+
+45. Who is the manufacturer of the propeller on the PA-28-181 Archer DX?
+*a. MT Propeller Entwicklung GmbH
+b. Sensenich
+c. McCauley
+d. Hartzell
+Explanation: The propeller manufacturer is MT Propeller Entwicklung GmbH.
+
+46. What is the propeller model number on the PA-28-181 Archer DX?
+a. MTV-6-A/187-129
+*b. MTV-6-A/190-69
+c. MT-6-A/190-68
+d. MTV-3-A/190-69
+Explanation: Model number is MTV-6-A/190-69.
+
+47. How many blades does the MTV-6-A/190-69 propeller have and what material is it made of?
+a. 2 blades, aluminum alloy
+*b. 3 blades, composite wooden
+c. 3 blades, solid steel
+d. 4 blades, carbon fiber
+Explanation: It has 3 composite wooden blades.
+
+48. What is the diameter of the MTV-6-A/190-69 propeller?
+a. 1.69 m (66.5 in)
+*b. 1.9 m (74.8 in)
+c. 1.87 m (73.6 in)
+d. 2.1 m (82.7 in)
+Explanation: Diameter is 1.9 m (74.8 in).
+
+49. What type of propeller is the MTV-6-A/190-69?
+a. Fixed pitch
+*b. Variable pitch (constant speed), electronically controlled by FADEC
+c. Ground-adjustable pitch
+d. Full-feathering reversible
+Explanation: It is a variable-pitch constant-speed propeller electronically controlled by FADEC.
+
+50. What is the engine oil capacity listed in Section 1?
+a. 6 U.S. Quarts
+*b. 8 U.S. Quarts
+c. 10 U.S. Quarts
+d. 4 U.S. Quarts
+Explanation: Section 1 lists oil capacity as 8 U.S. Quarts.
+
+51. Which of the following is an approved engine oil for the TAE 125-02-114?
+a. AeroShell W100
+*b. Aero Shell Oil Diesel Ultra
+c. Mobil Jet II
+d. Shell Spirax EP 75W-90
+Explanation: Approved engine oils are Aero Shell Oil Diesel Ultra, Aero Shell Oil Diesel 10W-40, Shell Helix Ultra 5W-40, and Shell Helix Ultra 5W-30.
+
+52. What are the approved viscosity grades for Shell Helix Ultra engine oil?
+*a. 5W-40 and 5W-30
+b. 10W-40 and 15W-40
+c. 20W-50 and 5W-30
+d. 75W-80 and 75W-90
+Explanation: Shell Helix Ultra 5W-40 and Shell Helix Ultra 5W-30 are approved engine oils.
+
+53. What is the required coolant ratio (water to radiator protection)?
+a. 70:30
+b. 60:40
+*c. 50:50
+d. 40:60
+Explanation: Coolant is a water/radiator protection ratio of 50:50.
+
+54. What is the freezing point of the coolant?
+a. -32°C
+b. -30°C
+*c. -36°C
+d. -40°C
+Explanation: Freezing point of coolant is -36°C.
+
+55. Which of the following is an approved gearbox oil?
+a. Shell Helix Ultra 5W-40
+*b. Centurion Gearbox Oil N1
+c. Aero Shell Oil Diesel Ultra
+d. BASF Glysantin G48
+Explanation: Approved gearbox oils are Centurion Gearbox Oil N1, Shell Spirax S6 GXME 75W-80, and Shell Spirax EP 75W-90.
+
+56. What is the Maximum Ramp Weight of the PA-28-181 in Normal category?
+a. 1157 kg (2550 lbs)
+*b. 1160 kg (2558 lbs)
+c. 1110 kg (2447 lbs)
+d. 970 kg (2138 lbs)
+Explanation: Max Ramp Weight is 1160 kg (2558 lbs).
+
+57. What is the Maximum Take-off Weight of the PA-28-181 in Normal category?
+*a. 1157 kg (2550 lbs)
+b. 1160 kg (2558 lbs)
+c. 1107 kg (2440 lbs)
+d. 1055 kg (2325 lbs)
+Explanation: Max T/O weight is 1157 kg (2550 lbs).
+
+58. What is the Maximum Landing Weight of the PA-28-181 in Normal category?
+*a. 1157 kg (2550 lbs)
+b. 1160 kg (2558 lbs)
+c. 1100 kg (2425 lbs)
+d. 966 kg (2130 lbs)
+Explanation: Max Landing Weight is 1157 kg (2550 lbs).
+
+59. What is the maximum allowed weight in the baggage compartment?
+a. 100 lbs
+b. 120 lbs
+*c. 200 lbs
+d. 250 lbs
+Explanation: Maximum weight in the baggage compartment is 200 lbs.
+
+60. What are the baggage compartment volume, entry width, and entry height?
+*a. Volume: 24 cu ft; Width: 22 in; Height: 20 in
+b. Volume: 20 cu ft; Width: 24 in; Height: 22 in
+c. Volume: 30 cu ft; Width: 20 in; Height: 18 in
+d. Volume: 24 cu ft; Width: 18 in; Height: 16 in
+Explanation: Baggage space is 24 cubic feet, entry width 22 inches, and entry height 20 inches.
+
+61. What are the wing loading and power loading of the PA-28-181?
+*a. Wing loading: 15 lbs/sq ft; Power loading: 14.2 lbs/hp
+b. Wing loading: 14.2 lbs/sq ft; Power loading: 15 lbs/hp
+c. Wing loading: 12 lbs/sq ft; Power loading: 16 lbs/hp
+d. Wing loading: 18 lbs/sq ft; Power loading: 12 lbs/hp
+Explanation: Wing loading is 15 lbs/sq ft and power loading is 14.2 lbs/hp.
+
+62. At 2550 lbs, what are the forward and rearward C.G. limits?
+*a. Forward: 88.6 in (225 cm); Rearward: 93 in (236.22 cm)
+b. Forward: 82 in (208.28 cm); Rearward: 93 in (236.22 cm)
+c. Forward: 85 in; Rearward: 95 in
+d. Forward: 88.6 in; Rearward: 91 in
+Explanation: At 2550 lbs, C.G. limits are 88.6 in (225 cm) forward and 93 in (236.22 cm) rearward.
+
+63. At 2050 lbs, what are the forward and rearward C.G. limits?
+a. Forward: 88.6 in; Rearward: 93 in
+*b. Forward: 82 in (208.28 cm); Rearward: 93 in (235.22 cm)
+c. Forward: 80 in; Rearward: 90 in
+d. Forward: 84 in; Rearward: 96 in
+Explanation: At 2050 lbs, C.G. limits are 82 in (208.28 cm) forward and 93 in (235.22 cm) rearward.
+
+64. Where is the weight and balance datum located?
+a. At the firewall
+*b. 78.4 inches ahead of the wing leading edge at the intersection of the straight and tapered section
+c. At the propeller spinner tip
+d. 78.4 inches aft of the wing leading edge
+Explanation: The datum is 78.4 inches ahead of the wing leading edge at the intersection of the straight and tapered section.
+
+65. For JET A-1 / JET A, what is the minimum fuel temperature in the fuel tank before T/O?
+a. -35°C
+*b. -30°C
+c. 0°C
+d. -5°C
+Explanation: Minimum fuel temp before T/O for JET A-1/JET A is -30°C.
+
+66. For JET A-1 / JET A, what is the minimum fuel temperature limit in flight?
+*a. -35°C
+b. -30°C
+c. -5°C
+d. 0°C
+Explanation: Fuel temp limit in flight for JET A-1/JET A is -35°C.
+
+67. For Diesel / Sasol GTL, what are the fuel temperature limits before T/O and in flight?
+*a. Before T/O: greater than 0°C; In flight: -5°C
+b. Before T/O: -30°C; In flight: -35°C
+c. Before T/O: -5°C; In flight: -10°C
+d. Before T/O: greater than 5°C; In flight: 0°C
+Explanation: Diesel / Sasol GTL requires > 0°C before T/O and -5°C in flight.
+
+68. When must Diesel fuel temperature limits be observed in a Diesel/JET fuel mixture?
+a. Above 50% Diesel
+*b. More than 10% Diesel (or if fuel is uncertain, assume it to be diesel)
+c. Above 25% Diesel
+d. Only if 100% Diesel
+Explanation: If the proportion of diesel is more than 10%—or if uncertain—diesel fuel temp limits must be observed.
+
+69. Which liquid fuel additive eliminates the growth of fungi in jet and diesel fuel systems?
+a. G48
+*b. Biopor JF
+c. Naphtha
+d. Glysantin
+Explanation: Biopor JF can be used in jet and diesel fuel systems to eliminate fungal growth.
+
+70. What is the minimum engine starting temperature for both oil and coolant?
+a. -30°C
+*b. -32°C
+c. -35°C
+d. -36°C
+Explanation: Minimum engine starting temp for both oil and coolant is -32°C.
+
+71. What is the minimum operating limit temperature for engine oil?
+a. -32°C
+*b. 50°C
+c. 60°C
+d. 100°C
+Explanation: Minimum operating limit temp for oil is 50°C.
+
+72. What is the maximum operating limit temperature for engine oil?
+a. 105°C
+b. 120°C
+*c. 140°C
+d. 150°C
+Explanation: Maximum operating limit temp for oil is 140°C.
+
+73. What is the minimum operating limit temperature for coolant?
+a. 50°C
+*b. 60°C
+c. -30°C
+d. -32°C
+Explanation: Minimum operating limit temp for coolant is 60°C.
+
+74. What is the maximum operating limit temperature for coolant?
+*a. 105°C
+b. 120°C
+c. 140°C
+d. 100°C
+Explanation: Maximum operating limit temp for coolant is 105°C.
+
+75. What are the minimum and maximum operating limit temperatures for the gearbox?
+*a. Min: -30°C; Max: 120°C
+b. Min: -32°C; Max: 105°C
+c. Min: -30°C; Max: 140°C
+d. Min: 50°C; Max: 115°C
+Explanation: Gearbox min operating limit is -30°C and max operating limit is 120°C.
+
+76. What is the minimum oil pressure (general)?
+a. 1.0 bar
+*b. 1.2 bar
+c. 2.3 bar
+d. 5.1 bar
+Explanation: Minimum oil pressure is 1.2 bar.
+
+77. What is the minimum oil pressure at T/O power and in flight?
+a. 1.2 bar
+*b. 2.3 bar
+c. 3.0 bar
+d. 5.1 bar
+Explanation: Minimum oil pressure at T/O power and in flight is 2.3 bar.
+
+78. What is the maximum oil pressure (normal)?
+a. 5.1 bar
+*b. 6 bar
+c. 6.5 bar
+d. 7.0 bar
+Explanation: Maximum oil pressure is 6 bar.
+
+79. What is the maximum oil pressure during cold start (< 20 sec)?
+a. 6.0 bar
+*b. 6.5 bar
+c. 7.0 bar
+d. 5.2 bar
+Explanation: Max oil pressure (cold start < 20 sec) is 6.5 bar.
+
+80. What is the maximum oil consumption?
+*a. 0.1 l/h
+b. 0.5 l/h
+c. 1.0 l/h
+d. 0.25 l/h
+Explanation: Max oil consumption is 0.1 l/h.
+
+81. In the G1000 markings table (Table 2-2b), what is the green range for Tachometer [RPM]?
+*a. 0–2300
+b. 500–2300
+c. 890–2300
+d. 0–2400
+Explanation: Tachometer green range is 0–2300 RPM.
+
+82. In the G1000 markings table, what is the red range for Tachometer [RPM]?
+a. > 2400
+*b. > 2300
+c. > 2500
+d. > 2200
+Explanation: Tachometer red range is > 2300 RPM.
+
+83. On G1000, what is the lower red range for Oil Pressure (both OFF/START/IDLE and above IDLE)?
+*a. 0–1.1 bar (0–14 psi)
+b. 0–1.2 bar (0–17.4 psi)
+c. 0–2.2 bar (0–32 psi)
+d. 0–0.5 bar (0–7 psi)
+Explanation: Lower red range for oil pressure is 0–1.1 bar (0–14 psi).
+
+84. On G1000, what is the green range for Oil Pressure during OFF, START, and IDLE?
+a. 2.3–5.1 bar (33.3–74 psi)
+*b. 1.2–5.1 bar (17.4–74 psi)
+c. 1.2–6.0 bar
+d. 0–5.1 bar
+Explanation: During OFF, START, IDLE, oil pressure green range is 1.2–5.1 bar (17.4–74 psi).
+
+85. On G1000, what is the lower amber range for Oil Pressure above IDLE?
+a. 0–1.1 bar (0–14 psi)
+*b. 1.2–2.2 bar (17.4–32 psi)
+c. 2.3–5.1 bar (33.3–74 psi)
+d. 5.2–6.5 bar (75.4–94.2 psi)
+Explanation: Above IDLE, lower amber range for oil pressure is 1.2–2.2 bar (17.4–32 psi).
+
+86. On G1000, what is the green range for Oil Pressure above IDLE?
+*a. 2.3–5.1 bar (33.3–74 psi)
+b. 1.2–5.1 bar (17.4–74 psi)
+c. 2.3–6.0 bar
+d. 5.2–6.5 bar
+Explanation: Above IDLE, green range for oil pressure is 2.3–5.1 bar (33.3–74 psi).
+
+87. On G1000, what are the upper amber and upper red ranges for Oil Pressure?
+*a. Upper amber: 5.2–6.5 bar (75.4–94.2 psi); Upper red: > 6.5 bar (> 94.2 psi)
+b. Upper amber: 5.2–6.0 bar; Upper red: > 6.0 bar
+c. Upper amber: 4.5–5.5 bar; Upper red: > 5.5 bar
+d. Upper amber: 6.0–6.5 bar; Upper red: > 6.5 bar
+Explanation: Upper amber is 5.2–6.5 bar (75.4–94.2 psi) and upper red is > 6.5 bar (> 94.2 psi).
+
+88. On G1000, what are the lower red and lower amber ranges for Coolant Temperature [°C]?
+*a. Red: < -32; Amber: -32 to +59
+b. Red: < -36; Amber: -36 to +59
+c. Red: < -30; Amber: -30 to +49
+d. Red: < 0; Amber: 0 to +59
+Explanation: Coolant temperature is red < -32°C and lower amber -32 to +59°C.
+
+89. On G1000, what are the green, upper amber, and upper red ranges for Coolant Temperature [°C]?
+*a. Green: 60–100; Amber: 101–105; Red: > 105
+b. Green: 50–129; Amber: 130–140; Red: > 140
+c. Green: 60–105; Amber: 106–110; Red: > 110
+d. Green: 50–100; Amber: 101–120; Red: > 120
+Explanation: Coolant temp is green 60–100°C, upper amber 101–105°C, and red > 105°C.
+
+90. On G1000, what are the lower red and lower amber ranges for Oil Temperature [°C]?
+*a. Red: < -32; Amber: -32 to +49
+b. Red: < -30; Amber: -30 to +49
+c. Red: < -32; Amber: -32 to +59
+d. Red: < 0; Amber: 0 to +49
+Explanation: Oil temp is red < -32°C and lower amber -32 to +49°C.
+
+91. On G1000, what are the green, upper amber, and upper red ranges for Oil Temperature [°C]?
+*a. Green: 50–129; Amber: 130–140; Red: > 140
+b. Green: 60–100; Amber: 101–105; Red: > 105
+c. Green: 50–140; Amber: none; Red: > 140
+d. Green: 40–120; Amber: 121–135; Red: > 135
+Explanation: Oil temp is green 50–129°C, upper amber 130–140°C, and red > 140°C.
+
+92. On G1000, what are the green, amber, and red ranges for Gearbox Temperature [°C]?
+*a. Green: < 115; Amber: 115–120; Red: > 120
+b. Green: < 100; Amber: 101–105; Red: > 105
+c. Green: < 120; Amber: 121–130; Red: > 130
+d. Green: 0–110; Amber: 111–120; Red: > 120
+Explanation: Gearbox temp is green < 115°C, amber 115–120°C, and red > 120°C.
+
+93. On G1000, what is the green range for Load [%]?
+a. 0–75%
+b. 0–85%
+*c. 0–100%
+d. 10–100%
+Explanation: Load [%] green range is 0–100%.
+
+94. On G1000, what are the five color bands for Fuel Temp on ground [°C]?
+*a. Red: < -30; Amber: -30 to -1; Green: 0–65; Amber: 66–75; Red: > 75
+b. Red: < -35; Amber: -35 to -6; Green: -5 to +65; Amber: 66–75; Red: > 75
+c. Red: < -30; Amber: -30 to -1; Green: 0–69; Amber: 70–75; Red: > 75
+d. Red: < 0; Green: 0–65; Red: > 65
+Explanation: G1000 Fuel Temp on ground is red < -30°C, amber -30 to -1°C, green 0–65°C, amber 66–75°C, and red > 75°C.
+
+95. On G1000, what are the five color bands for Fuel Temp in flight [°C]?
+a. Red: < -30; Amber: -30 to -1; Green: 0–65; Amber: 66–75; Red: > 75
+*b. Red: < -35; Amber: -35 to -6; Green: -5 to +65; Amber: 66–75; Red: > 75
+c. Red: < -35; Amber: -35 to -1; Green: 0–69; Amber: 70–75; Red: > 75
+d. Red: < -30; Green: -30 to +75; Red: > 75
+Explanation: G1000 Fuel Temp in flight is red < -35°C, amber -35 to -6°C, green -5 to +65°C, amber 66–75°C, and red > 75°C.
+
+96. On G1000, what are the green, amber, and red ranges for Alternator Current [A]?
+*a. Green: 0–52; Amber: 53–60; Red: > 60
+b. Green: 0–84; Amber: 85–90; Red: > 90
+c. Green: 0–70; Amber: 71–75; Red: > 75
+d. Green: 0–50; Amber: 51–65; Red: > 65
+Explanation: G1000 Alternator Current is green 0–52 A, amber 53–60 A, and red > 60 A.
+
+97. On G1000, what are the lower red, green, and upper red ranges for Electrical System Voltage [V]?
+*a. Red: 0–24.9; Green: 25–29.9; Red: >= 30
+b. Red: 0–21; Green: 25–29.4; Red: > 30
+c. Red: 0–10; Green: 12.6–14.0; Red: > 15.0
+d. Red: 0–23.3; Green: 24–28; Red: > 32
+Explanation: G1000 Electrical System Voltage is red 0–24.9 V, green 25–29.9 V, and red >= 30 V.
+
+98. In Table 2-2b (the second markings table in the PDF), what are the ranges for Fuel Temp [°C]?
+*a. Red: < -30; Amber: -30 to -1; Green: 0–69; Amber: 70–75; Red: > 75
+b. Red: < -35; Amber: -35 to -6; Green: -5 to +65; Amber: 66–75; Red: > 75
+c. Red: < 0; Green: 0–70; Red: > 70
+d. Red: < -20; Green: -20 to +60; Red: > 60
+Explanation: Table 2-2b lists Fuel Temp as red < -30°C, amber -30 to -1°C, green 0–69°C, amber 70–75°C, and red > 75°C.
+
+99. In the 14V markings table (second Table 2-2b), what are the green, amber, and red ranges for Alternator Current [A]?
+*a. Green: 0–84; Amber: 85–90; Red: > 90
+b. Green: 0–52; Amber: 53–60; Red: > 60
+c. Green: 0–70; Amber: 71–80; Red: > 80
+d. Green: 0–60; Amber: 61–75; Red: > 75
+Explanation: The table shows 0–84 A green, 85–90 A amber, and > 90 A red.
+
+100. In the 14V markings table, what are the five bands for Electrical System Voltage [V]?
+*a. Red: 0–10; Amber: 11–12.5; Green: 12.6–14.0; Amber: 15.0; Red: > 15.0
+b. Red: 0–24.9; Green: 25–29.9; Red: >= 30
+c. Red: 0–12; Green: 12.1–14.5; Red: > 14.5
+d. Red: 0–11; Amber: 11–12; Green: 12–15; Red: > 15
+Explanation: Electrical Sys Voltage is red 0–10 V, amber 11–12.5 V, green 12.6–14.0 V, amber 15.0 V, and red > 15.0 V.
+
+101. In Table 2-3 (conventional avionics), how is a FADEC Warning indicated?
+*a. FADEC A Red Light and FADEC B Red Light
+b. Amber Light on AED only
+c. Amber Light on CED only
+d. White text on black background
+Explanation: Conventional avionics displays FADEC A Red Light and FADEC B Red Light.
+
+102. In Table 2-3 (conventional avionics), how is Alternator Failure indicated?
+*a. Red Light Alt
+b. Amber Light Alt
+c. Red Light AED
+d. Amber Light CED
+Explanation: Alternator Failure is indicated by Red Light Alt.
+
+103. In Table 2-3 (conventional avionics), how is AED/CED Failure indicated?
+*a. Amber Light AED and Amber Light CED
+b. Red Light AED and Red Light CED
+c. Flashing white light
+d. Switch position only
+Explanation: AED/CED Failure is indicated by Amber Light AED and Amber Light CED.
+
+104. In Table 2-3 (conventional avionics), how is Glow Failure indicated?
+*a. Amber Light Glow
+b. Red Light Glow
+c. White Light Glow
+d. Green Light Glow
+Explanation: Glow Failure is indicated by Amber Light Glow.
+
+105. In Table 2-3 (conventional avionics), how is low Fuel Quantity indicated?
+*a. Amber Light Fuel L and Amber Light Fuel R
+b. Red Light Fuel L and Red Light Fuel R
+c. Green Light Fuel L/R
+d. Flashing white text
+Explanation: Low Fuel Quantity illuminates Amber Light Fuel L or Amber Light Fuel R.
+
+106. In Table 2-3 (conventional avionics), which instrument displays Fuel Temp?
+*a. AED
+b. CED
+c. PFD
+d. MFD only
+Explanation: Fuel Temp is displayed on the AED.
+
+107. In Table 2-3 (conventional avionics), which instrument displays Coolant Temp, Gearbox Temp, Oil Temp, and Oil Pressure?
+a. AED
+*b. CED (Green, Amber, or Red Range)
+c. Lightpanel only
+d. Annunciator panel only
+Explanation: Coolant Temp, Gearbox Temp, Oil Temp, and Oil Pressure are shown on the CED in Green, Amber, or Red Range.
+
+108. In Table 2-3 (conventional avionics), how are % Power and Propeller Speed displayed on the CED?
+*a. % Power: Green Range, Load [%]; Propeller Speed: Green or Red Range, Value [RPM]
+b. % Power: Red Range; Propeller Speed: Amber Range
+c. % Power: Value [HP]; Propeller Speed: Green Range only
+d. Both on the AED only
+Explanation: CED shows % Power as Green Range, Load [%], and Propeller Speed as Green or Red Range, Value [RPM].
+
+109. In Table 2-3 (conventional avionics), how is "FORCE B active" indicated?
+a. Red Light
+b. Amber Light
+*c. Indicated by switch position
+d. "Water Level" light
+Explanation: FORCE B active is indicated by switch position.
+
+110. In Table 2-3 (conventional avionics), how is "Engine coolant level is low" indicated?
+a. Amber Light AED
+*b. "Water Level" light illuminates
+c. Red Light Alt
+d. CED flashes
+Explanation: Low coolant illuminates the "Water Level" light.
+
+111. On G1000 CAS (Table 2-4), what are the priority and text for a FADEC Warning?
+*a. Warning — ECU A FAIL / ECU B FAIL
+b. Caution — FADEC A / FADEC B
+c. Advisory — ECU B ACTIVE
+d. Warning — ENGINE FAIL
+Explanation: FADEC Warning triggers G1000 CAS Warning text ECU A FAIL / ECU B FAIL.
+
+112. On G1000 CAS (Table 2-4), what are the priority and text when engine coolant level is low?
+a. Warning — COOL LVL
+*b. Caution — COOL LVL
+c. Advisory — COOL LVL
+d. Caution — WATER LVL
+Explanation: Low coolant triggers Caution — COOL LVL.
+
+113. On G1000 CAS (Table 2-4), what are the priority and text when the engine glow plug is active (Glow Failure)?
+*a. Advisory — GLOW ON
+b. Caution — GLOW FAIL
+c. Warning — GLOW ON
+d. Advisory — PREHEAT
+Explanation: Glow plug active triggers Advisory — GLOW ON.
+
+114. On G1000 CAS (Table 2-4), what are the priority and text when the FORCE B switch is active?
+a. Caution — FORCE B
+*b. Advisory — ECU B ACTIVE
+c. Warning — ECU B FAIL
+d. Advisory — FORCE B ON
+Explanation: FORCE B active triggers Advisory — ECU B ACTIVE.
+
+115. On G1000 CAS (Table 2-4), what are the priority and text for Alternator Failure (determined by the ALTREG)?
+*a. Warning — ALTR FAIL
+b. Caution — ALT FAIL
+c. Advisory — ALTR OFF
+d. Warning — GEN FAIL
+Explanation: Alternator Failure triggers Warning — ALTR FAIL.
+
+116. On G1000 CAS (Table 2-4), what are the priority and text when the engine starter motor is energized while the engine is running?
+*a. Warning — START ENGD
+b. Caution — START ENGD
+c. Advisory — START ON
+d. Warning — CRANK ON
+Explanation: Starter energized while engine is running triggers Warning — START ENGD.
+
+117. On the G1000 Engine Page Indication table, how is % Power displayed?
+*a. Green Range, Load [%]
+b. Green or Red Range, [HP]
+c. Amber Range, [kW]
+d. Value [%] only
+Explanation: % Power is displayed as Green Range, Load [%].
+
+118. On the G1000 Engine Page Indication table, how is Propeller Speed displayed?
+*a. Green or Red Range, Value [RPM]
+b. Green, Amber, or Red Range, Value [RPM]
+c. Green Range only, [%]
+d. Value [RPM] only
+Explanation: Propeller Speed is displayed as Green or Red Range, Value [RPM].
+
+119. On the G1000 Engine Page Indication table, how is Oil Pressure displayed?
+*a. Green, Amber or Red Range, Value [bar]
+b. Green or Red Range, Value [PSI]
+c. Green Range only, Value [bar]
+d. Value [bar] only
+Explanation: Oil Pressure is displayed as Green, Amber or Red Range, Value [bar].
+
+120. On the G1000 Engine Page Indication table, how are Oil Temp, Coolant Temp, and Gearbox Temp displayed?
+*a. Green, Amber or Red Range, Value [°C]
+b. Green or Red Range, Value [°F]
+c. Value [°C] only
+d. Amber or Red Range only
+Explanation: Oil Temp, Coolant Temp, and Gearbox Temp all display Green, Amber or Red Range, Value [°C].
+
+121. On the G1000 Engine Page Indication table, how is Fuel Temp displayed?
+*a. Value [°C]
+b. Green, Amber or Red Range, Value [°F]
+c. Green or Red Range, Value [GAL]
+d. Amber Range only
+Explanation: Fuel Temp is listed as Value [°C].
+
+122. On the G1000 Engine Page Indication table, how is Fuel Quantity (Fuel L, Fuel R) displayed?
+*a. Green, Amber or Red Range, Value [GAL]
+b. Green Range only, Value [Liters]
+c. Amber or Red Range, Value [%]
+d. Value [GAL] only
+Explanation: Fuel Quantity (Fuel L, Fuel R) displays Green, Amber or Red Range, Value [GAL].
+
+123. On G1000, how is an Advisory CAS message formatted (Info only)?
+*a. White text and black background
+b. Black text and yellow background
+c. Yellow text and black background
+d. Red text and black background
+Explanation: Advisory CAS messages show white text and black background.
+
+124. On G1000, how is a Caution CAS message formatted when NOT accepted?
+*a. Black text and yellow background
+b. Yellow text and black background
+c. White text and black background
+d. Red text and white background
+Explanation: Unaccepted Caution shows black text and yellow background.
+
+125. On G1000, how is a Caution CAS message formatted when ACCEPTED via the Master Caution switch?
+a. Black text and yellow background
+*b. Yellow text and black background
+c. White text and black background
+d. Red text and black background
+Explanation: Accepted Caution shows yellow text and black background.
+
+126. On G1000, how is a Warning CAS message formatted when NOT accepted?
+*a. Flash between white text, red background and red text, white background
+b. Steady red text and black background
+c. Black text and yellow background
+d. Flashing yellow text and black background
+Explanation: Unaccepted Warning flashes between white text/red background and red text/white background.
+
+127. On G1000, how is a Warning CAS message formatted when ACCEPTED via the Master Warning switch?
+a. Flash between white text/red background and red text/white background
+*b. Red text and black background
+c. Yellow text and black background
+d. White text and black background
+Explanation: Accepted Warning shows steady red text and black background.
+
+128. What are the fuel capacity numbers for the 2 standard tanks on the PA-28-181?
+*a. Each tank: 94.6 l; Total: 189.3 l (50 USG); Usable: 181.7 l (48 USG); Unusable: 7.6 l (2 USG)
+b. Each tank: 85.2 l; Total: 170.4 l; Usable: 162.8 l; Unusable: 7.6 l
+c. Each tank: 100 l; Total: 200 l; Usable: 190 l; Unusable: 10 l
+d. Each tank: 90 l; Total: 180 l; Usable: 170 l; Unusable: 10 l
+Explanation: Total capacity is 189.3 l (50 USG), usable is 181.7 l (48 USG), and unusable is 7.6 l (2 USG).
+
+129. What should you do as soon as the "Low Level" fuel warning illuminates?
+a. Continue until the tank runs dry
+*b. Switch to a tank with sufficient fuel or land (to prevent air from penetrating into the fuel system)
+c. Turn off the electric fuel pump
+d. Pull the fuel selector to OFF
+Explanation: Avoid running tanks dry; switch to a tank with sufficient fuel or land immediately.
+
+130. In Section 2 (Limitations), what are VNE, VNO, VO/VA (at 2550 lbs), and VFE?
+*a. Vne = 154 kts; Vno = 125 kts; Vo/Va = 113 kts; Vfe = 102 kts
+b. Vne = 163 kts; Vno = 129 kts; Vo/Va = 113 kts; Vfe = 100 kts
+c. Vne = 154 kts; Vno = 120 kts; Vo/Va = 105 kts; Vfe = 98 kts
+d. Vne = 148 kts; Vno = 121 kts; Vo/Va = 111 kts; Vfe = 102 kts
+Explanation: Vne = 154 kts, Vno = 125 kts, Vo/Va = 113 kts at 2550 lbs, Vfe = 102 kts.
+
+131. What are the ASI color arc speeds in Section 2?
+*a. Red radial: 154 kts; Yellow arc: 125–154 kts; Green arc: 50–125 kts; White arc: 45–102 kts
+b. Red radial: 154 kts; Yellow arc: 124–154 kts; Green arc: 50–124 kts; White arc: 45–104 kts
+c. Red radial: 160 kts; Yellow arc: 125–160 kts; Green arc: 55–125 kts; White arc: 40–102 kts
+d. Red radial: 150 kts; Yellow arc: 120–150 kts; Green arc: 50–120 kts; White arc: 45–100 kts
+Explanation: Red radial (Vne) = 154 kts, Yellow arc = 125–154 kts, Green arc = 50–125 kts, White arc = 45–102 kts.
+
+132. What is the entry speed for steep turns, lazy eights, and chandelles?
+a. 102 kts
+*b. 113 kts
+c. 125 kts
+d. 87 kts
+Explanation: Entry speed for steep turns, lazy eights, and chandelles is 113 kts.
+
+133. What are the Alternator rating and Emergency Battery minimum voltage in Section 2?
+*a. Alternator: 70 Amps; Emergency Battery Minimum: 23.3 V
+b. Alternator: 60 Amps; Emergency Battery Minimum: 24.0 V
+c. Alternator: 52 Amps; Emergency Battery Minimum: 20.0 V
+d. Alternator: 70 Amps; Emergency Battery Minimum: 25.0 V
+Explanation: Alternator is 70 Amps and Emergency Battery minimum is 23.3 V.
+
+134. What are the max positive and negative flight load factors in Section 2?
+*a. +3.8 g / -1.5 g
+b. +4.4 g / -1.7 g
+c. +3.8 g / -1.9 g
+d. +6.0 g / -3.0 g
+Explanation: Max positive load factor is +3.8 g; max negative load factor is -1.5 g.
+
+135. What are the stall speeds at 2550 lbs (0° flaps and full flaps) and power-off glide speed (0° flaps)?
+*a. 0° flaps stall: 50 KIAS; Full flaps stall: 45 KIAS; Power-off glide: 76 KIAS
+b. 0° flaps stall: 55 KIAS; Full flaps stall: 48 KIAS; Power-off glide: 78 KIAS
+c. 0° flaps stall: 45 KIAS; Full flaps stall: 40 KIAS; Power-off glide: 73 KIAS
+d. 0° flaps stall: 52 KIAS; Full flaps stall: 46 KIAS; Power-off glide: 65 KIAS
+Explanation: At 2550 lbs: stall 0° flaps = 50 KIAS, stall full flaps = 45 KIAS, power-off glide (0° flaps) = 76 KIAS.
+
+136. What are the proper inflation strut extensions for the main gear and nose gear?
+*a. Main gear: 114 ± 6 mm (4.50 ± 0.25 in); Nose gear: 83 ± 6 mm (3.25 ± 0.25 in)
+b. Main gear: 83 ± 6 mm (3.25 ± 0.25 in); Nose gear: 114 ± 6 mm (4.50 ± 0.25 in)
+c. Main gear: 100 ± 5 mm; Nose gear: 75 ± 5 mm
+d. Main gear: 120 ± 6 mm; Nose gear: 90 ± 6 mm
+Explanation: Main gear strut = 114 ± 6 mm (4.50 ± 0.25 in); nose gear strut = 83 ± 6 mm (3.25 ± 0.25 in).
+
+137. What are the nose wheel and main wheel tire pressures?
+*a. Nose wheel: 18 psi; Main wheel: 24 psi
+b. Nose wheel: 24 psi; Main wheel: 18 psi
+c. Nose wheel: 20 psi; Main wheel: 30 psi
+d. Nose wheel: 22 psi; Main wheel: 28 psi
+Explanation: Nose wheel tire pressure = 18 psi; main wheel tire pressure = 24 psi.
+
+138. What are the aural alerts for Master Warning, Master Caution, and Advisory in Section 3?
+*a. Master Warning: repeating 3 chime; Master Caution: non-repeating 2 chimes; Advisory: non-repeating single chime
+b. Master Warning: continuous horn; Master Caution: repeating 2 chimes; Advisory: no chime
+c. Master Warning: 2 chimes; Master Caution: 1 chime; Advisory: 1 chime
+d. Master Warning: voice alert; Master Caution: 3 chimes; Advisory: 2 chimes
+Explanation: Master warning = repeating 3 chime; Master caution = non-repeating 2 chimes; Advisory = non-repeating single chime.
+
+139. In Section 3 CAS Warnings (Red), what causes ALTR FAIL (Checklist 3-18)?
+*a. Alternator is turned ON and has failed, as determined by voltage regulator
+b. Alternator current exceeds 52 A
+c. Battery voltage drops below 24 V
+d. Alternator switch is turned OFF
+Explanation: ALTR FAIL triggers when the alternator is ON and has failed, as determined by the voltage regulator.
+
+140. In Section 3 CAS Warnings (Red), what causes CO LVL HIGH (Checklist 3-41)?
+a. CO level >= 50 PPM
+*b. CO level greater than 200 parts per million (PPM)
+c. CO level greater than 100 PPM
+d. CO level greater than 500 PPM
+Explanation: Warning CO LVL HIGH triggers when CO level > 200 PPM.
+
+141. In Section 3 CAS Warnings (Red), what causes R FUEL QTY / L FUEL QTY (Checklist 3-17)?
+*a. L FUEL QTY or R FUEL QTY less than or equal to 3 gals
+b. L FUEL QTY or R FUEL QTY less than or equal to 5 gals
+c. Total fuel quantity less than or equal to 6 gals
+d. Fuel imbalance of 10 gals
+Explanation: Red warning L/R FUEL QTY triggers at <= 3 gals.
+
+142. In Section 3 CAS Warnings (Red), what causes START ENGD (Checklist 3-38)?
+a. Engine starter engaged for more than 10 seconds
+b. Engine starter engaged for more than 20 seconds
+*c. Engine starter engaged for more than 30 seconds
+d. Engine starter engaged for more than 60 seconds
+Explanation: Section 3 table lists START ENGD as engine starter engaged for more than 30 seconds.
+
+143. In Section 3 CAS Warnings (Red), what causes USP ACTIVE (Checklist 3-34)?
+*a. Autopilot is engaged and airspeed has fallen below the USP threshold or stall warning has activated
+b. Engine RPM exceeds 2300
+c. Pitot heat is OFF
+d. Battery voltage exceeds 32 V
+Explanation: USP ACTIVE (Underspeed Protection) activates when autopilot is engaged and airspeed falls below USP threshold or stall warning activates.
+
+144. In Section 3 CAS Warnings with EIS Indications, what causes Oil Temperature Exceedance (Checklist 3-15)?
+a. Oil Temperature > 129°C
+*b. Oil Temperature > 245°F
+c. Oil Temperature > 220°F
+d. Oil Temperature > 105°C
+Explanation: The table lists Oil Temperature greater than 245°F.
+
+145. In Section 3 CAS Warnings with EIS Indications, what causes Oil Pressure Exceedance (Checklist 3-14)?
+*a. Oil Pressure less than 25 PSI or greater than 115 PSI
+b. Oil Pressure between 26 PSI and 55 PSI
+c. Oil Pressure less than 14 PSI or greater than 94 PSI
+d. Oil Pressure less than 33 PSI
+Explanation: Warning Oil Pressure Exceedance triggers at < 25 PSI or > 115 PSI.
+
+146. In Section 3 CAS Warnings with EIS Indications, what triggers Total Fuel Quantity Low?
+*a. Total fuel quantity less than or equal to 6 gals
+b. Total fuel quantity less than or equal to 10 gals
+c. Total fuel quantity less than or equal to 3 gals
+d. Total fuel quantity less than or equal to 5 gals
+Explanation: Warning Total Fuel Quantity Low triggers at <= 6 gals.
+
+147. In Section 3 CAS Warnings with EIS Indications, what triggers a Primary Battery Voltage Warning?
+*a. < 24V when RPM < 1100, < 25V when RPM > 1100, or > 32V
+b. < 20V or > 32V
+c. < 23.3V at any RPM
+d. < 24.9V or >= 30V
+Explanation: Primary battery warning triggers at < 24V (RPM < 1100), < 25V (RPM > 1100), or > 32V.
+
+148. In Section 3 CAS Warnings with EIS Indications, what triggers an Emergency Battery Voltage Warning (Checklist 3-21)?
+*a. Emergency battery voltage < 20V or > 32V
+b. Emergency battery voltage > 20V and < 23.3V
+c. Emergency battery voltage < 24V
+d. Emergency battery voltage > 30V
+Explanation: Emergency battery voltage warning triggers at < 20V or > 32V.
+
+149. In Section 3 CAS Cautions (Amber), what causes CO LVL HIGH (Checklist 3-41)?
+*a. CO level >= 50 but < 200 PPM
+b. CO level > 200 PPM
+c. CO level >= 20 but < 50 PPM
+d. CO level >= 100 PPM
+Explanation: Caution CO LVL HIGH triggers at >= 50 and < 200 PPM.
+
+150. In Section 3 CAS Cautions (Amber), what triggers L FUEL QTY / R FUEL QTY?
+a. <= 3 gals
+*b. <= 5 gals
+c. <= 6 gals
+d. <= 10 gals
+Explanation: Caution L/R FUEL QTY triggers at <= 5 gals.
+
+151. In Section 3 CAS Cautions (Amber), what are the two Pitot Heat messages and which one suppresses the double chime?
+*a. PITOT HT FAIL (ON and inoperative) and PITOT HT OFF (selected OFF; double chime is suppressed)
+b. PITOT HT ERR and PITOT HT OFF (both chime)
+c. PITOT FAIL (Warning) and PITOT OFF (Advisory)
+d. PITOT HT LOW and PITOT HT HIGH
+Explanation: PITOT HT FAIL (Checklist 3-38) and PITOT HT OFF (double chime is suppressed).
+
+152. In Section 3 CAS Cautions with EIS Indications, what triggers Oil Pressure Caution (Checklist 3-14)?
+*a. Oil Pressure between 26 PSI and 55 PSI when RPM > 1100
+b. Oil Pressure < 25 PSI or > 115 PSI
+c. Oil Pressure between 17 PSI and 32 PSI at idle
+d. Oil Pressure > 94 PSI
+Explanation: Oil Pressure Caution triggers between 26 PSI and 55 PSI when RPM > 1100.
+
+153. In Section 3 CAS Cautions with EIS Indications, what triggers Total Fuel Quantity Low and Emergency Battery Voltage Cautions?
+*a. Total fuel <= 10 gals; Emergency battery > 20V and < 23.3V
+b. Total fuel <= 6 gals; Emergency battery < 20V
+c. Total fuel <= 5 gals; Emergency battery < 24V
+d. Total fuel <= 12 gals; Emergency battery < 25V
+Explanation: Total fuel <= 10 gals and Emergency battery > 20V and < 23.3V trigger EIS Cautions.
+
+154. In Section 3 CAS Advisories (White), list the five text messages shown in the table.
+*a. AV FAN FAIL, EMERG BAT ON, FUEL IMBAL (L/R differ by 10 gals), MFD FAN FAIL, PFD FAN FAIL
+b. COOL LVL, GLOW ON, ECU B ACTIVE, PITOT HT OFF, ALTR FAIL
+c. START ENGD, USP ACTIVE, CO LVL HIGH, L FUEL QTY, R FUEL QTY
+d. PFD FAIL, MFD FAIL, AHRS FAIL, ADC FAIL, GPS FAIL
+Explanation: The five white Advisory messages are AV FAN FAIL, EMERG BAT ON, FUEL IMBAL (10 gal difference), MFD FAN FAIL, and PFD FAN FAIL.
+
+155. To avoid propeller overspeed in case of engine shutdown or FADEC failure, what airspeed is suitable, and what climb speed/power is used if propeller speed control fails?
+*a. Airspeed below 100 KIAS; climbs at 65 KIAS and 100% power
+b. Airspeed below 113 KIAS; climbs at 76 KIAS and 75% power
+c. Airspeed below 87 KIAS; climbs at 64 KIAS and 85% power
+d. Airspeed below 125 KIAS; climbs at 70 KIAS and 100% power
+Explanation: Below 100 KIAS avoids overspeed; if propeller speed control fails, climbs can be performed at 65 KIAS and 100% power.
+`);
+registerChapterText("technical-specific", "PA28-FINAL3-ALL-PART2", "PA-28-181 Archer DX (PA-28 Final_3.pdf) – Complete Bank Part 2 (Q156–Q310)", `
+156. In an engine malfunction during take-off (on ground), what is the exact sequence of actions?
+*a. (1) Thrust Lever - IDLE, (2) Brakes - APPLY, (3) Wing flaps - RETRACT, (4) Engine Master - OFF, (5) Alternator, Main Bus (except G1000) & Battery switch - OFF
+b. (1) Fuel Selector - CLOSED, (2) Brakes - APPLY, (3) Engine Master - OFF
+c. (1) Engine Master - OFF, (2) Thrust Lever - FULL, (3) Flaps - 40°
+d. (1) Battery - OFF, (2) Thrust Lever - IDLE, (3) Pitot Heat - ON
+Explanation: On-ground take-off abort: IDLE, Brakes APPLY, Flaps RETRACT, Engine Master OFF, Alternator/Main Bus (except G1000)/Battery OFF.
+
+157. In an engine malfunction immediately after take-off, what airspeeds should be maintained with wing flaps retracted versus extended?
+*a. 73 KIAS (flaps retracted) / 65 KIAS (flaps extended)
+b. 76 KIAS (flaps retracted) / 63 KIAS (flaps extended)
+c. 78 KIAS (flaps retracted) / 66 KIAS (flaps extended)
+d. 64 KIAS (flaps retracted) / 60 KIAS (flaps extended)
+Explanation: Maintain 73 KIAS (flaps retracted) or 65 KIAS (flaps extended).
+
+158. During an engine malfunction immediately after take-off, what flap setting is recommended for landing?
+a. 10°
+b. 25°
+*c. 40° (as required)
+d. 0°
+Explanation: Wing flaps — as required (40° is recommended).
+
+159. In a loss of engine power during flight, what is the first action?
+*a. Push Thrust Lever full forward (take-off position)
+b. Turn Engine Master OFF
+c. Close Fuel Selector
+d. Activate FORCE B
+Explanation: Step (1) is Push Thrust Lever full forward (take-off position).
+
+160. After a loss of engine power in flight, if normal engine performance is not achieved, which component must be checked before the next flight?
+a. Alternator belt
+*b. High-pressure pump
+c. Landing gear struts
+d. Starter motor
+Explanation: Warning: The high-pressure pump must be checked before the next flight.
+
+161. In an emergency landing with engine out, when the field can easily be reached, slow down to what speed for the shortest landing?
+a. 60 KIAS
+*b. 63 KIAS
+c. 66 KIAS
+d. 70 KIAS
+Explanation: Slow down to 63 KIAS for the shortest landing.
+
+162. During engine fire when starting on ground or during take-off (on ground), what is the switch-off sequence?
+*a. Engine Master OFF, Fuel Selector CLOSED, Electric Fuel Pump OFF, Battery Switch OFF
+b. Battery Switch OFF, Engine Master ON, Electric Fuel Pump ON
+c. Alternator OFF, Fuel Selector LEFT, Engine Master OFF
+d. Cabin Heat OPEN, Fuel Selector CLOSED, Starter ON
+Explanation: Turn Engine Master OFF, Fuel Selector CLOSED, Electric Fuel Pump OFF, Battery Switch OFF, then extinguish flames.
+
+163. In an engine fire in flight, what is done with the Cabin Heat and Defroster?
+a. FULL ON
+*b. OFF
+c. COLD only
+d. Half open
+Explanation: Step (6) of Engine Fire in Flight is Cabin heat and defroster — OFF.
+
+164. In an electrical fire in flight (PA-28-181 w. G1000 only), what is the first sign usually detected?
+a. White smoke from the fuel cap
+*b. Odour of burning or smouldering insulation
+c. Red MASTER WARNING flashing
+d. High oil temperature
+Explanation: First signs are usually the odour of burning or smouldering insulation.
+
+165. In an electrical fire in flight (PA-28-181 w. G1000), what is the checklist sequence?
+*a. EMERG BATT Verify ARM, BATT MASTR OFF, ALTR OFF, Vents OPEN, HEAT/DEF OFF, Fire Extinguisher Activate (if available)
+b. BATT MASTR ON, ALTR ON, FORCE B ON, Vents CLOSED
+c. Engine Master OFF, Fuel Selector CLOSED, Vents OPEN
+d. Pull all circuit breakers, turn on landing light
+Explanation: Verify EMERG BATT ARM, turn BATT MASTR & ALTR OFF, Vents OPEN, HEAT/DEF OFF, activate extinguisher if available.
+
+166. When BATT MASTR and ALTR are OFF during an electrical fire, what powers the engine and for how long?
+*a. FADEC backup battery (maximum 30 minutes)
+b. Emergency battery (60 minutes)
+c. Main battery (90 minutes)
+d. Alternator excitation battery (120 minutes)
+Explanation: Engine operates on FADEC backup battery for a maximum of 30 minutes.
+
+167. In loss of oil pressure (< 2.3 bar in cruise [amber] or < 1.2 bar at idle [red]), what is the first action?
+*a. Reduce power as quickly as possible
+b. Increase power to 100%
+c. Activate FORCE B
+d. Switch fuel tanks
+Explanation: Step (1) is Reduce power as quickly as possible, then check oil temperature.
+
+168. In high oil temperature (OT), what are the first two actions?
+*a. Increase airspeed and reduce power as quickly as possible
+b. Decrease airspeed and increase power
+c. Open alternate air door
+d. Close cabin heat only
+Explanation: Increase airspeed and reduce power as quickly as possible, then check oil pressure.
+
+169. In high coolant temperature (CT), what is done with Cabin Heat and Shut Off Cabin Heat?
+a. HOT, resp. OPEN
+*b. COLD, resp. CLOSED
+c. OFF only
+d. Pull circuit breaker
+Explanation: Increase airspeed & reduce power, then Cabin Heat and Shut Off Cabin Heat — COLD, resp. CLOSED.
+
+170. When "Water Level" light illuminates / Caution COOL LVL, what should you do?
+*a. Increase airspeed & reduce power as quickly as possible; check and monitor CT and OT
+b. Turn Engine Master OFF immediately
+c. Increase power to 100%
+d. Switch to FADEC B
+Explanation: Increase airspeed & reduce power, monitor CT and OT; if rising into amber/red, land as soon as practical.
+
+171. In high gearbox temperature (GT), to what power range should you reduce power as quickly as possible?
+a. 30%–50%
+*b. 55%–75%
+c. 75%–85%
+d. Idle immediately
+Explanation: Reduce power to 55%–75% as quickly as possible and land as soon as practical.
+
+172. In G1000 Alternator Failure (Master Warning, Triple Chime), what limits ensure 30 min of battery life?
+*a. Battery discharge -13 A max; Pitot heat 6 min max; Com radio 3 min max
+b. Battery discharge -20 A max; Pitot heat 10 min max; Com radio 10 min max
+c. Battery discharge -5 A max; Pitot heat 0 min; Com radio 1 min max
+d. Battery discharge -15 A max; Pitot heat 3 min max; Com radio 6 min max
+Explanation: Max discharge -13 A, pitot heat 6 min max, com radio 3 min max.
+
+173. In G1000 Alternator Failure, after 30 minutes, which circuit breaker is pulled, and how long is the PFD powered afterward?
+*a. Pull "CB BATT"; PFD is powered for approx. 30 minutes (continued engine operation time of 90 minutes demonstrated)
+b. Pull "ALTR"; PFD powers for 60 minutes
+c. Pull "FADEC"; PFD powers for 15 minutes
+d. Pull "NON ESS BUS"; PFD powers for 120 minutes
+Explanation: After 30 min, pull "CB BATT"; PFD is powered ~30 min and 90 min continued engine operation has been demonstrated.
+
+174. In a FADEC warning (one or both flashing), for how long do you press the FADEC test knob/switch?
+a. At least 1 second
+*b. At least 2 seconds
+c. At least 5 seconds
+d. At least 10 seconds
+Explanation: Press the FADEC test knob/switch for at least 2 seconds.
+
+175. After pressing the FADEC test knob for at least 2 seconds, what does an extinguished warning versus a steady warning mean?
+*a. Extinguished = LOW category warning (continue normal flight, inform service center); Steady = HIGH category warning (land as soon as practical/possible)
+b. Extinguished = HIGH category; Steady = LOW category
+c. Both require immediate engine shutdown
+d. Both mean test passed with no fault
+Explanation: Extinguished = LOW category; steady = HIGH category.
+
+176. What happens to the FADEC lights if a fuel tank is run dry?
+a. Only FADEC A turns steady
+*b. Both FADEC lights flash
+c. Only GLOW ON illuminates
+d. Only ALTR FAIL illuminates
+Explanation: Running a tank dry activates both FADEC lights flashing.
+
+177. In Propeller RPM too high (between 2300 and 2400 RPM for > 20s, or over 2400 RPM), what airspeed is used?
+a. Below 113 KIAS
+*b. Below 100 KIAS (or as appropriate to prevent overspeed)
+c. Below 125 KIAS
+d. Below 85 KIAS
+Explanation: Reduce power and reduce airspeed below 100 KIAS.
+
+178. At higher airspeeds during an overspeed, above what propeller RPM will FADEC reduce engine power?
+a. 2300 rpm
+b. 2400 rpm
+*c. 2500 rpm
+d. 2700 rpm
+Explanation: FADEC reduces engine power at higher airspeeds to avoid propeller speeds above 2500 rpm.
+
+179. If propeller RPM fluctuates by more than what value at a constant thrust lever position does the fluctuation checklist apply?
+a. ±50 RPM
+*b. ±100 RPM
+c. ±200 RPM
+d. ±250 RPM
+Explanation: Applies if propeller RPM fluctuates by more than ±100 RPM with constant thrust lever position.
+
+180. If propeller RPM fluctuations continue, what power and airspeed are used while landing as soon as practical?
+*a. 55%–75% power and below 110 KIAS
+b. 100% power and below 100 KIAS
+c. 50% power and below 90 KIAS
+d. 85% power and below 125 KIAS
+Explanation: Reduce power to 55%–75%, fly below 110 KIAS, and land as soon as practical.
+
+181. During an engine shutdown in flight, if the propeller must also be stopped (e.g., excessive vibrations), what speed stops it and what speed is used to glide afterward?
+*a. Reduce below 55 KIAS to stop prop; glide at 73 KIAS once stopped
+b. Reduce below 65 KIAS to stop prop; glide at 78 KIAS
+c. Reduce below 50 KIAS to stop prop; glide at 65 KIAS
+d. Reduce below 60 KIAS to stop prop; glide at 76 KIAS
+Explanation: Reduce below 55 KIAS to stop the propeller; continue gliding at 73 KIAS once stopped.
+
+182. On the sample EIS screenshot (page 23), what values are shown for POWER %, RPM, and FFLOW GPH?
+*a. POWER % 11; RPM 900; FFLOW GPH 0.8
+b. POWER % 75; RPM 2300; FFLOW GPH 5.8
+c. POWER % 50; RPM 1800; FFLOW GPH 3.5
+d. POWER % 0; RPM 0; FFLOW GPH 0.0
+Explanation: Sample EIS reads POWER % 11, RPM 900, FFLOW GPH 0.8.
+
+183. On the sample EIS screenshot (page 23), what values are shown for OIL BAR, OIL TEMP °C, COOLANT °C, and GEARBOX °C?
+*a. OIL BAR 3.8; OIL TEMP °C 60; COOLANT °C 65; GEARBOX °C 56
+b. OIL BAR 2.3; OIL TEMP °C 50; COOLANT °C 60; GEARBOX °C 50
+c. OIL BAR 5.0; OIL TEMP °C 90; COOLANT °C 85; GEARBOX °C 75
+d. OIL BAR 1.2; OIL TEMP °C 40; COOLANT °C 45; GEARBOX °C 35
+Explanation: Sample EIS reads OIL BAR 3.8, OIL TEMP °C 60, COOLANT °C 65, GEARBOX °C 56.
+
+184. On the sample EIS screenshot (page 23), what electrical values are shown for VOLTS, ALTR AMPS, and BATT AMPS?
+*a. VOLTS 28.5; ALTR AMPS 50; BATT AMPS 39
+b. VOLTS 24.0; ALTR AMPS 0; BATT AMPS -13
+c. VOLTS 27.5; ALTR AMPS 40; BATT AMPS 10
+d. VOLTS 28.0; ALTR AMPS 60; BATT AMPS 25
+Explanation: Sample EIS reads VOLTS 28.5, ALTR AMPS 50, BATT AMPS 39.
+
+185. In Section 4 (Normal Procedures), what is Vy @ 2550 lbs (flaps up) and best rate of climb with 10° flaps?
+*a. Vy (flaps up) = 76 KIAS; 10° flap = 65 KIAS
+b. Vy (flaps up) = 70 KIAS; 10° flap = 60 KIAS
+c. Vy (flaps up) = 79 KIAS; 10° flap = 68 KIAS
+d. Vy (flaps up) = 64 KIAS; 10° flap = 65 KIAS
+Explanation: Vy @ 2550 lbs flaps up = 76 KIAS; best rate of climb with 10° flap = 65 KIAS.
+
+186. In Section 4, what is the best angle of climb speed (Vx)?
+a. 60 KIAS
+*b. 64 KIAS
+c. 65 KIAS
+d. 76 KIAS
+Explanation: Best angle of climb speed = 64 KIAS.
+
+187. In Section 4, what is the maximum demonstrated crosswind velocity?
+a. 15 kts
+*b. 17 kts
+c. 20 kts
+d. 12 kts
+Explanation: Max demonstrated crosswind velocity = 17 kts.
+
+188. In Section 4, what are the flapless T/O speed, lift-off at 25° flap, and obstacle clearance airspeed?
+*a. Flapless T/O: 60 KIAS; Lift-off @ 25° flap: 57 KIAS; Obstacle clearance: 60 KIAS
+b. Flapless T/O: 55 KIAS; Lift-off @ 25° flap: 50 KIAS; Obstacle clearance: 65 KIAS
+c. Flapless T/O: 65 KIAS; Lift-off @ 25° flap: 60 KIAS; Obstacle clearance: 70 KIAS
+d. Flapless T/O: 58 KIAS; Lift-off @ 25° flap: 55 KIAS; Obstacle clearance: 64 KIAS
+Explanation: Flapless T/O = 60 KIAS, lift-off @ 25° flap = 57 KIAS, obstacle clearance = 60 KIAS.
+
+189. In Section 4, what climb speed is listed for better engine cooling, and what is the enroute climb range?
+*a. Better engine cooling: 87 KIAS; Enroute: 70–87 KIAS
+b. Better engine cooling: 76 KIAS; Enroute: 65–76 KIAS
+c. Better engine cooling: 95 KIAS; Enroute: 75–95 KIAS
+d. Better engine cooling: 80 KIAS; Enroute: 70–80 KIAS
+Explanation: Better engine cooling climb speed = 87 KIAS; enroute = 70–87 KIAS.
+
+190. In Section 4, what final approach speed (40° flap) is listed?
+*a. 63 KIAS (66 KIAS in actual flying)
+b. 70 KIAS (73 KIAS in actual flying)
+c. 60 KIAS (65 KIAS in actual flying)
+d. 58 KIAS (62 KIAS in actual flying)
+Explanation: Final approach speed (40° flap) is 63 KIAS (66 KIAS in actual flying).
+
+191. In Section 4, what are the gliding speed with flaps and Best Glide Speed (flaps retracted)?
+*a. With flaps: 65 KIAS; Best glide (flaps retracted): 78 KIAS
+b. With flaps: 63 KIAS; Best glide (flaps retracted): 76 KIAS
+c. With flaps: 60 KIAS; Best glide (flaps retracted): 73 KIAS
+d. With flaps: 70 KIAS; Best glide (flaps retracted): 80 KIAS
+Explanation: Gliding speed with flaps = 65 KIAS; best glide (flaps retracted) = 78 KIAS.
+
+192. What is the starter motor cranking limit, rest period between attempts, and cooling period after 6 attempts?
+*a. Max 10 sec crank; 20 sec cool; after 6 attempts, cool for 1/2 hour
+b. Max 20 sec crank; 30 sec cool; after 6 attempts, cool for 1 hour
+c. Max 15 sec crank; 15 sec cool; after 4 attempts, cool for 1/2 hour
+d. Max 10 sec crank; 60 sec cool; after 5 attempts, cool for 1 hour
+Explanation: Starter max 10 sec, cool 20 sec; after 6 attempts, cool 1/2 hour.
+
+193. After engine start, shut down the engine immediately if the minimum oil pressure of 1 bar is NOT indicated after how many seconds?
+*a. 3 seconds
+b. 10 seconds
+c. 20 seconds
+d. 30 seconds
+Explanation: Shut down immediately if min oil pressure of 1 bar is not indicated after 3 seconds.
+
+194. After engine start, if a positive oil pressure is not indicated within how many seconds should you stop it and check?
+a. 10 seconds
+*b. 30 seconds
+c. 45 seconds
+d. 60 seconds
+Explanation: Stop and check if positive oil pressure is not indicated within 30 sec (more than 30 sec in cold weather).
+
+195. Above what airspeed will the propeller normally continue to turn (windmill) in flight?
+a. 55 KIAS
+*b. 65 KIAS
+c. 73 KIAS
+d. 78 KIAS
+Explanation: Propeller normally continues to turn as long as airspeed is above 65 KIAS.
+
+196. What is the warm-up procedure for the TAE 125-02-114?
+*a. 2 min at approx 890 rpm, then increase to 1400 rpm until oil temp 50°C (122°F) and coolant temp 60°C (140°F)
+b. 5 min at 1000 rpm until oil temp 60°C
+c. 1 min at 1200 rpm until oil temp 50°C
+d. 2 min at 1400 rpm, then 890 rpm
+Explanation: Warm up 2 min at ~890 rpm, then 1400 rpm until OT 50°C (122°F) and CT 60°C (140°F).
+
+197. What is the normal take-off flap setting on the PA-28-181?
+a. 0°
+b. 10°
+*c. 25°
+d. 40°
+Explanation: T/O flap = 25°.
+
+198. How much altitude is lost in a stall depending on configuration and power?
+a. 50 to 150 feet
+*b. 100 to 350 feet
+c. 200 to 500 feet
+d. 50 to 250 feet
+Explanation: Loss of altitude in stall varies from 100 to 350 feet.
+
+199. What are the certified noise levels (14 CFR Part 36 Appendix G) with standard and optional exhaust systems?
+*a. Standard: 73.1 dB; Optional: 71.9 dB
+b. Standard: 75.0 dB; Optional: 70.0 dB
+c. Standard: 71.9 dB; Optional: 73.1 dB
+d. Standard: 78.2 dB; Optional: 74.5 dB
+Explanation: Noise level is 73.1 dB (standard exhaust) and 71.9 dB (optional exhaust).
+
+200. In Section 5 (Performance), how do headwinds and tailwinds affect ground roll and take-off distance?
+*a. Decrease 10% for each 9 kts headwind; increase 10% for each 2 kts tailwind (up to 10 kts)
+b. Decrease 10% for each 5 kts headwind; increase 10% for each 5 kts tailwind
+c. Decrease 9% for each 10 kts headwind; increase 2% for each 10 kts tailwind
+d. Decrease 15% for each 10 kts headwind; increase 15% for each 2 kts tailwind
+Explanation: Decrease 10% per 9 kts headwind; increase 10% per 2 kts tailwind up to 10 kts.
+
+201. In Section 5, by how much must distances be increased for a dry grass runway?
+a. 10% of total distance
+*b. 15% of the ground roll figure
+c. 20% of total distance
+d. 25% of the ground roll figure
+Explanation: Increase distances by 15% of the ground roll figure for dry grass runway.
+
+202. In Section 5, what minimum additional distance should be considered for a wet runway, softened ground, or snow?
+a. 10%
+b. 15%
+*c. 20%
+d. 30%
+Explanation: Consider additional distances of min 20% for wet runway, softened ground, or snow.
+
+203. In Section 5 (climb calculation), how much fuel is added for engine start, taxi, and take-off allowance?
+a. 2 L
+*b. 4 L
+c. 6 L
+d. 8 L
+Explanation: Add 4 L of fuel for engine start, taxi, and take-off allowance.
+
+204. In Section 5 (climb calculation), how do temperature deviations above standard affect climb time and distance?
+a. Increase 1% per 10°C above standard
+*b. Increase 10% for 10°C above standard temperature
+c. Increase 5% per 10°C above standard
+d. No change
+Explanation: Increase time and distances by 10% for 10°C above standard temperature.
+
+205. In Section 5 (cruise performance), how does ISA temperature deviation affect TAS and range?
+*a. Increase 1% per 10°C above ISA; decrease 1% per 10°C below ISA
+b. Increase 10% per 10°C above ISA; decrease 10% per 10°C below ISA
+c. Increase 2% per 10°C above ISA; decrease 2% per 10°C below ISA
+d. No change
+Explanation: Increase TAS and range by 1% per 10°C above ISA; decrease 1% per 10°C below ISA.
+
+206. What formulas are listed in Section 5 for Pressure Altitude and Density Altitude?
+*a. PA = Elevation + (QNE - QNH) × 30; DA = PA + (ISA deviation × 120)
+b. PA = Elevation + (QNH - QNE) × 30; DA = PA + (ISA deviation × 100)
+c. PA = Elevation - (QNE - QNH) × 27; DA = PA + (OAT × 120)
+d. PA = Elevation + (QNE - QNH) × 35; DA = PA - (ISA deviation × 120)
+Explanation: Section 5 lists PA = Elevation + (QNE - QNH) × 30 and DA = PA + (ISA deviation × 120).
+
+207. In Section 6 (Weight & Balance), what is included in the standard empty weight?
+*a. Full engine oil capacity, full gearbox oil capacity, full coolant capacity, and 8 L unusable fuel
+b. Full usable fuel and 200 lbs baggage
+c. Only dry airframe and engine
+d. 4 L oil and 2 L unusable fuel
+Explanation: Standard empty weight includes full engine oil, full gearbox oil, full coolant, and 8 L unusable fuel.
+
+208. In Section 6, what is prohibited in Utility category operation?
+a. Front seat passengers
+*b. Baggage or aft passengers
+c. Radio use
+d. Flap extension
+Explanation: In Utility category, no baggage or aft passengers are allowed.
+
+209. In Figure 7-15d (overhead panel modification), which legacy switch was completely removed?
+a. BATT MASTR
+*b. PRIME
+c. ALTR
+d. AVION MASTER
+Explanation: Figure 7-15d shows the PRIME switch removed.
+
+210. In Figure 7-15d, what replaced the legacy ALTR, FUEL PUMP, MAG LEFT, and MAG RIGHT switches?
+*a. ALTR -> FUEL PUMP; FUEL PUMP -> FADEC TEST; MAG LEFT -> ALTR; MAG RIGHT -> FORCE B
+b. All four were removed
+c. MAG LEFT -> BATT; MAG RIGHT -> START
+d. ALTR -> FORCE B; FUEL PUMP -> AVIONICS
+Explanation: Figure 7-15d explicitly labels: ALTR replaced by "FUEL PUMP", FUEL PUMP replaced by "FADEC TEST", MAG LEFT replaced by "ALTR", and MAG RIGHT replaced by "FORCE B".
+
+211. In Section 7 (Airframe), what material forms the basic airframe, engine mount, landing gear struts, and wingtips/cowling/tail?
+*a. Basic airframe: aluminum alloy; engine mount: tubular steel; gear struts: steel; wingtips/cowling/tail: fiberglass or ABS thermoplastic
+b. Basic airframe: wood; engine mount: aluminum; wingtips: steel
+c. Basic airframe: carbon fiber; gear struts: aluminum
+d. All steel construction throughout
+Explanation: Aluminum alloy airframe, tubular steel engine mount, steel gear struts, and fiberglass/ABS thermoplastic wingtips, cowling, and tail surfaces.
+
+212. What airfoil is listed in Section 7 for the semi-tapered laminar flow wings?
+*a. NACA 625-415 (listed as NACA 652-415 in POH)
+b. NACA 2412
+c. Clark Y
+d. NACA 0012
+Explanation: Section 7 PDF notes state NACA 625-415 (standard Archer III POH is NACA 652-415).
+
+213. Where is the thrust lever friction lock located?
+*a. Lower knob on the thrust lever
+b. Top of the grip
+c. Overhead panel
+d. Floor between seats
+Explanation: Thrust lever has a friction lock (lower knob).
+
+214. Where is the alternate air door control located?
+a. Left of the thrust lever
+*b. Right of the thrust lever
+c. Overhead panel
+d. Left sidewall
+Explanation: Alternate air door control is located to the right of the thrust lever.
+
+215. What type of horizontal tail does the PA-28-181 use and where is its trim wheel?
+*a. All-movable slab type (stabilator) with trim tab actuated by a control wheel on the floor between the front seats
+b. Fixed stabilizer with elevator; trim wheel on overhead panel
+c. T-tail; trim switch on throttle
+d. V-tail; trim on left sidewall
+Explanation: Stabilator with trim tab actuated by control wheel on the floor between the front seats.
+
+216. Where is the rudder trim adjustment mounted?
+a. Floor between front seats
+*b. Right side of the pedestal below the throttle quadrant
+c. Left side panel
+d. Overhead panel
+Explanation: Rudder trim is mounted on the right side of the pedestal below the throttle quadrant.
+
+217. What are the flap positions and how are the flaps operated?
+*a. Manually operated, spring-loaded to UP, past-center lock; positions: 10°, 25°, 40° (and 0° up)
+b. Electrically operated; positions: 15°, 30°, 45°
+c. Hydraulically operated; positions: 10°, 20°, 30°
+d. Manually operated; positions: 20°, 40° only
+Explanation: Manual flaps, spring-loaded to UP with past-center lock (usable as step on right side when full up); extended positions 10°, 25°, 40°.
+
+218. What wheels, tires, and brake assemblies are used on the PA-28-181?
+*a. Parker 6×6 wheels, 4-ply Type III tires with tubes; single hydraulically operated external caliper and disc brake on each main gear
+b. 8×6 6-ply tubeless tires; drum brakes on all 3 wheels
+c. 5×5 2-ply tires; nose wheel brake only
+d. 6×6 8-ply tires; pneumatic brakes
+Explanation: Parker 6×6 wheels, 4-ply Type III tires with tubes, and hydraulic disc brakes on each main gear.
+
+219. Through what arc is the nose gear steerable per Section 7, and what prevents nose wheel shimmy?
+*a. 20° arc each side of center (rudder pedals + brakes); shimmy dampener included
+b. 45° each side; no dampener
+c. 10° each side; hydraulic actuator
+d. Free-castering only
+Explanation: Section 7 states 20° arc each side of center using rudder pedals and brakes, plus a shimmy dampener.
+
+220. What type of landing gear struts are installed and what are their normal extensions?
+*a. Air-oil struts; nose 3.25 ± 0.25 in; main 4.5 ± 0.25 in
+b. Spring-steel struts; nose 4.5 in; main 3.25 in
+c. Rubber bungee struts; nose 2.5 in; main 5.0 in
+d. Hydraulic-only struts
+Explanation: Air-oil struts: nose 3.25 ± 0.25 in, main 4.5 ± 0.25 in.
+
+221. How is the parking brake actuated and released?
+*a. Actuate: pull back brake lever, depress knob on left side of handle, release lever; Release: pull back lever to disengage catch and let handle swing forward
+b. Twist handle 90° clockwise
+c. Pull knob on overhead panel
+d. Press both toe brakes and turn off master switch
+Explanation: Parking brake is incorporated into the hand lever master cylinder using the left-side knob.
+
+222. What are the 3 positions of the fuel selector valve?
+*a. LEFT, RIGHT, OFF (GUARDED)
+b. LEFT, RIGHT, BOTH
+c. MAIN, AUX, OFF
+d. OPEN, CROSSFEED, CLOSED
+Explanation: Fuel selector has 3 positions: LEFT, RIGHT, and OFF (guarded).
+
+223. When should the auxiliary electric fuel pump be ON?
+a. Cruise only
+*b. Take-off, landing, when switching tanks, and if engine-driven pump fails
+c. Taxi only
+d. Never in flight
+Explanation: Electric fuel pump should be ON for take-off, landing, switching tanks, and engine-driven pump failure.
+
+224. Where is the fuel drain located on each wing tank?
+a. Outboard wingtip
+*b. Lowest inboard corner of each wing tank
+c. Top of filler neck
+d. Center fuselage belly
+Explanation: Fuel drain is at the lowest inboard corner of each wing tank.
+
+225. Where is the thermostat pre-heater located relative to the fuel filter?
+*a. Upstream of the fuel filter
+b. Downstream of the fuel filter
+c. Inside the wing tank
+d. Behind the engine oil filter
+Explanation: Pre-heater is a thermostat upstream of the fuel filter.
+
+226. When flying continuously with one wing pointing downward, which tank should be selected?
+a. Downward-pointing tank
+*b. Upward-pointing fuel tank
+c. OFF
+d. Alternate every 5 minutes
+Explanation: Switch the fuel selector to the upward-pointing fuel tank.
+
+227. What are the components of the 28V electrical system in Section 7?
+*a. 24V primary battery, 70 A 28V alternator, and 24V emergency battery
+b. 12V battery and 50 A generator
+c. 28V dual batteries and 100 A alternator
+d. 24V single battery and 40 A alternator
+Explanation: 28V system includes 24V primary battery, 70 A 28V alternator, and 24V emergency battery.
+
+228. Where are the primary battery and emergency battery mounted?
+*a. Primary battery: shelf in aft fuselage area; Emergency battery: shelf in aft fuselage just forward of primary battery
+b. Both under the nose cowling
+c. Primary under pilot seat; emergency under copilot seat
+d. Primary in wing root; emergency in tailcone
+Explanation: Both are on a shelf in the aft fuselage, with the emergency battery just forward of the primary battery.
+
+229. How is the alternator driven, and where is the voltage regulator located?
+*a. Belt-driven by engine; voltage regulator forward of instrument panel on left side of aircraft
+b. Gear-driven; voltage regulator in aft fuselage
+c. Direct-drive; voltage regulator on overhead panel
+d. Electrically driven; voltage regulator in right wing
+Explanation: Alternator is belt-driven; voltage regulator is forward of the instrument panel on the left side.
+
+230. Above what output voltage does the voltage regulator remove the alternator from the circuit?
+a. 28 V
+b. 30 V
+*c. 32 V
+d. 35 V
+Explanation: Voltage regulator removes the alternator from the circuit if output exceeds 32 V.
+
+231. For how long does the Emergency Battery power emergency equipment, and what minimum voltage is required prior to flight?
+*a. 30 min; > 23.3 V prior to flight
+b. 60 min; > 24.0 V prior to flight
+c. 45 min; > 22.0 V prior to flight
+d. 15 min; > 25.0 V prior to flight
+Explanation: Emergency battery provides 30 min of power if voltage is > 23.3 V prior to flight.
+
+232. Why should anti-collision lights NOT be operated in cloud, fog, or haze?
+a. Overheats the lens
+*b. Reflected light can produce spatial disorientation
+c. Causes radio interference
+d. Drains the emergency battery
+Explanation: Reflected light can produce spatial disorientation.
+
+233. When should strobe lights NOT be used?
+a. Above 10,000 ft
+*b. In close proximity to the ground (taxi, take-off, or landing)
+c. During cruise
+d. During IFR flight
+Explanation: Avoid strobes in close proximity to the ground such as taxi, take-off, or landing.
+
+234. What does the Engine Master Switch control?
+*a. Two redundant FADEC components and the Alternator Excitation Battery with two independent contacts
+b. Only the starter motor
+c. Only the G1000 PFD and MFD
+d. Only the emergency battery
+Explanation: Engine Master controls both FADEC components and the Alternator Excitation Battery.
+
+235. What happens if the Engine Master is switched OFF?
+a. Only the alternator disconnects
+*b. Power supply to the FADEC is disconnected and the engine will shut down
+c. Engine switches to FADEC B automatically
+d. Nothing happens if alternator is ON
+Explanation: Warning: Engine Master OFF disconnects FADEC power and shuts down the engine.
+
+236. Why is the Alternator Excitation Battery used?
+*a. To ensure the alternator continues to function properly even if the main battery fails
+b. To run the starter motor
+c. To power cabin lights
+d. To heat the pitot tube
+Explanation: Ensures alternator continues to function if main battery fails.
+
+237. Which FADEC channel is connected to the FADEC backup battery?
+*a. Only A-FADEC
+b. Only B-FADEC
+c. Both A-FADEC and B-FADEC
+d. Neither
+Explanation: Only A-FADEC is connected to the backup battery.
+
+238. What happens if the FORCE B switch is activated while operating on FADEC backup battery only?
+a. Extends battery life to 90 minutes
+*b. Shuts down the engine
+c. Restarts the alternator
+d. Switches to Emergency Bus
+Explanation: Warning: Activating FORCE B on backup battery only will shut down the engine.
+
+239. Where is the pitot head installed, and where is its heater switch located?
+*a. Bottom of left wing; switch on instrument panel above and to the left of the throttle quadrant
+b. Bottom of right wing; switch on overhead panel
+c. Nose cowling; switch on center pedestal
+d. Left wingtip; switch on left sidewall
+Explanation: Pitot head is on bottom of left wing; switch is above and left of throttle quadrant.
+
+240. Where is the external power installation located?
+a. Left side of fuselage aft of wing
+*b. Right side of fuselage aft of wing
+c. Nose cowling left side
+d. Tailcone belly
+Explanation: External power installation is on the right side of the fuselage aft of the wing.
+
+241. What are the 3 positions of the optional overhead ventilating cabin air blower fan switch?
+*a. OFF, LOW, HIGH
+b. OFF, ON, AUTO
+c. COLD, WARM, HOT
+d. LOW, MED, HIGH
+Explanation: Three positions: OFF, LOW, HIGH.
+
+242. At what speed above stall is the stall warning aural alert ("STALL STALL") activated, and what triggers it?
+*a. 5 to 10 kts above stall speed; lift detector on the leading edge of the left wing
+b. 10 to 15 kts above stall; right wing pitot tube
+c. 2 to 5 kts above stall; stabilator vane
+d. At stall speed; nose gear sensor
+Explanation: Activated 5–10 kts above stall by a lift detector on the left wing leading edge.
+
+243. Which switch must be ON to test the stall warning system?
+*a. BATT MSTR switch
+b. ENGINE MASTER switch
+c. AVIONICS MASTER switch
+d. EMERG BATT switch
+Explanation: Test stall warning with BATT MSTR switch ON.
+
+244. Where is the ELT located and how is it accessed?
+*a. Aft portion of fuselage just below stabilator leading edge; accessible through a plate on right side of fuselage
+b. Under pilot seat; floor hatch
+c. Left wing root; panel
+d. Baggage shelf; top cover
+Explanation: Aft fuselage below stabilator leading edge, accessed via plate on right side.
+
+245. When and how should the ELT be tested, and what are its switch positions and remote switch location?
+*a. First 5 min of an hour, max 3 audio sweeps; ON, ARM/OFF, TEST; remote switch on copilot's panel
+b. Anytime, 10 sweeps; ON, OFF; remote switch on pilot yoke
+c. Last 5 min of hour, 5 sweeps; ARM, RESET; overhead panel
+d. First 10 min of hour, 1 sweep; TEST only; left sidewall
+Explanation: Test in first 5 min of an hour, max 3 sweeps; positions ON, ARM/OFF, TEST; remote switch on copilot's panel.
+
+246. Which frequencies are listed in Section 7 of PA-28 Final_3.pdf for ELT transmission?
+*a. 121.5 MHz, 243 MHz, and 403 MHz (note: standard Cospas-Sarsat is 406 MHz)
+b. 118.0 MHz and 121.5 MHz
+c. 121.5 kHz and 406 kHz
+d. 243 MHz and 400 MHz
+Explanation: Page 31 of the PDF prints "121.5 MHz, 243MHz and 403 MHz".
+
+247. In the 3-way thermostat cooling system, how does coolant flow at < 84°C, 84–94°C, and > 94°C?
+*a. < 84°C: small circuit only; 84–94°C: both small and large; > 94°C: large circuit only
+b. < 84°C: large circuit only; > 94°C: small circuit only
+c. < 60°C: small; > 105°C: both
+d. Constant flow through both at all temps
+Explanation: Thermostat routes < 84°C small, 84–94°C both, > 94°C large circuit only.
+
+248. Where is coolant temperature measured in the cooling system?
+*a. In the housing of the thermostat (passed to FADEC and CED 125)
+b. At the oil pan
+c. In the expansion tank
+d. On the radiator fin
+Explanation: Measured in the thermostat housing and passed to FADEC and CED 125.
+
+249. Which three documents must be DISPLAYED in the aircraft at all times (Section 8)?
+*a. Airworthiness Certificate, Registration Certificate, Radio Station License (if transmitters installed)
+b. POH, Weight & Balance, Equipment List
+c. Logbook, Pilot License, Medical Certificate
+d. Flight Plan, Insurance, Checklists
+Explanation: Displayed: Airworthiness Certificate, Registration Certificate, Radio Station License (if installed).
+
+250. Which three documents must be CARRIED in the aircraft at all times (Section 8)?
+*a. POH, Weight and Balance data (+ latest Repair & Alteration Form), Aircraft Equipment List
+b. Airworthiness, Registration, Radio License
+c. Only POH and maps
+d. Engine manual and spare keys
+Explanation: Carried: POH, W&B data + latest Repair & Alteration Form, Aircraft Equipment List.
+
+251. What cable angle to the ground should be maintained when mooring the PA-28?
+a. 30°
+*b. 45°
+c. 60°
+d. 90°
+Explanation: Maintain an angle of 45° of mooring cables to the ground (with head into wind and flaps retracted).
+
+252. What are the engine oil fill range, oil capacity, min safe quantity, and max oil/filter change interval in Section 8?
+*a. Fill: 4.5–6 l; Capacity: 8 qts; Min safe: 2 qts; Max change interval: 4 months
+b. Fill: 6–8 l; Capacity: 10 qts; Min safe: 4 qts; Max change interval: 6 months
+c. Fill: 3–4 l; Capacity: 6 qts; Min safe: 1 qt; Max change interval: 12 months
+d. Fill: 4–5 l; Capacity: 8 qts; Min safe: 3 qts; Max change interval: 3 months
+Explanation: 4.5–6 l fill, 8 qts capacity, 2 qts min safe, max 4 months between oil/filter change.
+
+253. After completely draining and replenishing the fuel system, how long and at what RPM must the engine run on each tank?
+*a. Minimum 3 min at 1000 rpm on each tank
+b. Minimum 1 min at 890 rpm on each tank
+c. Minimum 5 min at 1400 rpm on each tank
+d. Minimum 2 min at 1200 rpm on each tank
+Explanation: Run engine for min 3 min at 1000 rpm on each tank to ensure no air remains in fuel lines.
+
+254. What should be used to wash the airplane and remove stubborn oil and grease?
+*a. Mild soap and water; NAPHTHA on a cloth for stubborn oil/grease
+b. Kerosene and wire brush
+c. Acetone and pressure washer
+d. AVGAS 100LL
+Explanation: Wash with mild soap and water; use cloth dampened with NAPHTHA for stubborn oil/grease.
+
+255. In the Garmin G1000 section of PA-28 Final_3.pdf, what is certified as a primary navigation system?
+*a. GPS SBAS Receivers
+b. VOR/ILS Receiver
+c. ADF
+d. Reversionary Mode
+Explanation: GPS SBAS Receivers are certified as a primary navigation system.
+
+256. In the Garmin G1000 section, what two units does ADAHRS combine?
+*a. Air Data Computer (ADC) and Attitude and Heading Reference System (AHRS)
+b. PFD and MFD
+c. VHF COM and VOR/ILS
+d. FADEC A and FADEC B
+Explanation: ADAHRS combines ADC and AHRS.
+
+257. Which parameters does ADAHRS provide?
+*a. Pitch, roll, sideslip, heading, airspeed, altitude, and vertical speed
+b. Fuel flow, oil pressure, and RPM
+c. Radio frequencies and transponder code
+d. Terrain elevation contours only
+Explanation: ADAHRS provides pitch, roll, sideslip, heading, airspeed, altitude, and vertical speed.
+
+258. What happens automatically in case of an MFD display failure on the G1000?
+*a. Reversionary Mode activates automatically, showing critical engine parameters, autopilot annunciations, and limited map functions
+b. The engine shuts down
+c. The PFD goes blank
+d. Standby instruments turn off
+Explanation: Reversionary Mode activates automatically in case of MFD failure.
+
+259. In Section 7 (Fuel System), how many fuel selector positions are there?
+a. 2
+*b. 3 (LEFT, RIGHT, OFF)
+c. 4 (LEFT, RIGHT, BOTH, OFF)
+d. 1
+Explanation: Three positions: LEFT, RIGHT, OFF (guarded).
+
+260. Where is the fuel level/float selector located?
+*a. One float-type fuel sensor/selector in each wing
+b. Only in the left wing
+c. In the nose cowling
+d. On the tailcone
+Explanation: One float type in each wing tank.
+
+261. What is the purpose of the cabin heat control knob in normal operations?
+*a. Must be in OPEN position to supply warm air into the cabin
+b. Must be CLOSED at all times
+c. Only used above 10,000 ft
+d. Only used during engine start
+Explanation: In normal ops, cabin heat control knob must be OPEN.
+
+262. In Section 2, what does "Yellow arc (Caution Range)" mean on the ASI?
+*a. Smooth air only (125 to 154 kts)
+b. Flaps down range (45 to 102 kts)
+c. Normal operating range (50 to 125 kts)
+d. Never exceed (154 kts)
+Explanation: Yellow arc (125–154 kts) is Caution Range — smooth air only.
+
+263. What happens if you run the fuel tanks dry during flight?
+a. Nothing; auto-restart occurs
+*b. Air penetrates fuel system, both FADEC lights flash, and high-pressure pump must be checked before next flight
+c. Only left FADEC fails
+d. Alternator trips offline
+Explanation: Running a tank dry allows air in, flashes both FADEC lights, and requires high-pressure pump check before next flight.
+
+264. What is the recommended climb speed for better engine cooling in Section 4?
+a. 64 KIAS
+b. 76 KIAS
+*c. 87 KIAS
+d. 100 KIAS
+Explanation: Better engine cooling climb speed = 87 KIAS.
+
+265. What is the normal cruise power recommended in Section 4?
+a. 100%
+b. 85%
+*c. 75% or less
+d. 50% or less
+Explanation: 75% or less is recommended.
+
+266. On G1000, what is the colour of the Oil Pressure amber range above idle?
+a. Red
+*b. Amber (1.2–2.2 bar and 5.2–6.5 bar)
 c. Green
-d. Amber
-Explanation: As shown in Figures 2-1, 2-8, and 2-12, the Heading Bug, Selected Heading readout, Selected Altitude Bug, and Barometric Minimums Bug are cyan (light blue).
-
-31. What colour is the Selected Course (CRS) readout box text when GPS is active versus when VOR/LOC is active?
-a. Always white
-*b. Magenta when GPS is active; green when VOR/LOC is active
-c. Cyan in all modes
-d. Yellow when GPS is active
-Explanation: As shown in Figures 2-1/2-12 (GPS active -> magenta CRS) and Figure 2-2/2-28 (LOC1/VOR1 active -> green CRS), Selected Course matches the active navigation source colour.
-
-32. What colour is the aircraft symbol on the Attitude Indicator versus the aircraft symbol in the center of the HSI?
-a. Both are white
-*b. Yellow on the Attitude Indicator; white in the center of the HSI
-c. Green on the Attitude Indicator; magenta on the HSI
-d. White on the Attitude Indicator; yellow on the HSI
-Explanation: Figures 2-6 and 2-12 show a yellow aircraft symbol on the Attitude Indicator and a white aircraft symbol in the center of the HSI.
-
-33. Which major Line Replaceable Units (LRUs) are shown in the G1000 System Overview diagram (Figure 1-9)?
-*a. PFD and MFD (GDU 1040 or GDU 1044B), GMA 1347 Audio Panel, No. 1 & No. 2 GIA 63/63W Integrated Avionics Units, GDC 74A Air Data Computer, GRS 77 AHRS, GMU 44 Magnetometer, GTX 33 Transponder, and GEA 71 Engine/Airframe Unit
-b. Only PFD, MFD, and a single GPS antenna
-c. Only vacuum gyro instruments and a mechanical HSI
-d. Only a single GIA 63 unit with no magnetometer or transponder
-Explanation: Figure 1-9 illustrates the GDU displays, GMA 1347, dual GIA 63/63W units, GDC 74A, GRS 77, GMU 44, GTX 33, GEA 71, and autopilot/traffic/data-link interfaces.
-
-34. Which unit in the G1000 system architecture (Figure 1-9) supplies OAT, Airspeed, Altitude, and Vertical Speed?
-a. GMU 44 Magnetometer
-*b. GDC 74A Air Data Computer
-c. GMA 1347 Audio Panel
-d. GTX 33 Transponder
-Explanation: Figure 1-9 shows the GDC 74A Air Data Computer providing OAT, Airspeed, Altitude, and Vertical Speed.
-
-35. Which units in the G1000 system architecture provide Attitude, Rate of Turn, Slip/Skid, and Heading?
-a. GDC 74A and GEA 71
-*b. GRS 77 AHRS (Attitude, Rate of Turn, Slip/Skid) and GMU 44 Magnetometer (Heading)
-c. GTX 33 and GMA 1347
-d. GIA 63W only
-Explanation: Figure 1-9 shows GRS 77 AHRS providing Attitude, Rate of Turn, and Slip/Skid, and GMU 44 Magnetometer providing Heading.
-
-36. Which unit interfaces engine and airframe sensors into the G1000 system in Figure 1-9?
-a. GMU 44
-*b. GEA 71 Engine/Airframe Unit
-c. GRS 77
-d. GMA 1347
-Explanation: Figure 1-9 shows the GEA 71 Engine/Airframe Unit connected to the GIA 63/63W units.
-
-37. What functions are housed inside each GIA 63/63W Integrated Avionics Unit in Figure 1-9?
-*a. System integration processors, I/O processors, VHF COM, VHF NAV/LOC, GPS/WAAS, glideslope, and GFC 700 flight director (where applicable)
-b. Attitude gyro and magnetic compass only
-c. Audio amplification and marker beacon lights only
-d. Fuel pump control and cabin pressurization
-Explanation: Each GIA 63/63W integrates system/I/O processors, VHF COM, VHF NAV/LOC, GPS/WAAS, glideslope, and flight director interfaces.
-
-38. How does the GMA 1347 Audio Panel connect to the PFD and MFD in Reversionary Mode (Figure 1-9)?
-a. It does not connect to the displays
-*b. It provides Reversionary Control lines to both the PFD and MFD (via the red Display Backup button at the bottom of the audio panel)
-c. It only connects to the transponder
-d. It powers the engine starter
-Explanation: Figure 1-9 shows Reversionary Control links from the GMA 1347 Audio Panel to both the PFD and MFD.
-
-39. How are numeric labels, major tick marks, and minor tick marks spaced on the PFD Airspeed Indicator tape?
-a. Major every 20 kt; minor every 2 kt
-*b. Numeric labels and major tick marks every 10 knots; minor tick marks every 5 knots (starting at 20 knots with 60 knots viewable at a time)
-c. Major every 5 kt; minor every 1 kt
-d. Major every 50 kt; minor every 10 kt
-Explanation: Numeric labels and major tick marks appear every 10 knots, minor tick marks every 5 knots, starting at 20 knots with 60 knots viewable at once.
-
-40. For any constant rate of acceleration or deceleration, where does the moving end of the Airspeed Trend Vector point?
-a. The airspeed in 2 seconds
-*b. Approximately the indicated airspeed value that will be reached in six seconds
-c. The airspeed in 30 seconds
-d. The stall speed
-Explanation: The moving end of the Airspeed Trend Vector shows approximately what indicated airspeed will be reached in six seconds at a constant rate.
-
-41. Under what two conditions is the Airspeed Trend Vector absent from the Airspeed Indicator?
-a. Whenever flaps are extended or gear is down
-*b. If the speed remains constant OR if any data needed to calculate airspeed is not available due to a system failure
-c. Above 10,000 feet MSL
-d. When flying in GPS mode
-Explanation: The trend vector is absent if speed remains constant or if airspeed calculation data is unavailable due to a system failure.
-
-42. Which V-speeds can be changed and have their reference flags turned on/off from the Timer/References Window?
-a. VNE and VNO only
-*b. Glide, VR, VX, and VY (displayed to the right of the airspeed scale when active)
-c. VA and VFE only
-d. VLO and VLE only
-Explanation: V-speeds (Glide, VR, VX, and VY) can be adjusted and toggled on/off in the Timer/References Window and appear to the right of the airspeed scale.
-
-43. How are pitch marks and numeric labels spaced on the Attitude Indicator?
-a. Major every 5°; minor every 1°
-*b. Major pitch marks and labels every 10° up to 80°; minor pitch marks every 5° (up to 25° below and 45° above horizon), and every 2.5° between 20° below and 20° above the horizon
-c. Major every 20°; minor every 10°
-d. Major every 15°; minor every 5°
-Explanation: The Attitude Indicator shows major pitch marks/labels every 10° up to 80°, minor marks every 5° (to -25° and +45°), and 2.5° minor marks between -20° and +20°.
-
-44. What are the major and minor tick marks on the Attitude Indicator roll scale?
-a. Major at 15° and 45°; minor at 5° and 30°
-*b. Zero marked by inverted white triangle; major tick marks at 30° and 60°; minor tick marks at 10°, 20°, and 45° left and right of zero
-c. Major at 20° and 40°; minor at 10°
-d. Major at 45° and 90°; minor at 15°
-Explanation: Roll scale zero is an inverted white triangle, with major marks at 30° and 60° and minor marks at 10°, 20°, and 45°.
-
-45. How does the Slip/Skid Indicator behave on the Attitude Indicator?
-a. It stays fixed in the center of the sky
-*b. It sits beneath the roll pointer, moves with the roll pointer, and shifts laterally away from the pointer to indicate slip (inside turn) or skid (outside turn)
-c. It only appears during steep turns
-d. It rotates opposite to the compass card
-Explanation: One bar displacement equals one ball displacement on a traditional inclinometer, moving laterally away from the roll pointer to indicate slip or skid.
-
-46. How much barometric altitude is displayed at one time on the PFD Altimeter tape, and at what intervals are major and minor tick marks placed?
-a. 1000 ft total; major every 500 ft, minor every 100 ft
-*b. 600 ft of altitude at a time; numeric labels and major tick marks every 100 ft, minor tick marks every 20 ft
-c. 500 ft total; major every 50 ft, minor every 10 ft
-d. 1200 ft total; major every 200 ft, minor every 50 ft
-Explanation: The Altimeter displays 600 feet at a time with major tick marks/labels every 100 feet and minor tick marks every 20 feet.
-
-47. Where does the Selected Altitude bug appear if the Selected Altitude is outside the 600-foot range currently shown on the Altimeter tape?
-a. It disappears completely
-*b. It appears at the upper or lower edge of the tape
-c. It moves to the VSI scale
-d. It flashes in the center of the attitude display
-Explanation: If Selected Altitude exceeds the visible tape range, the bug sits at the upper or lower edge of the altitude tape.
-
-48. On the Vertical Speed Indicator (VSI), where are labels and minor tick marks placed, and when do digits appear inside the pointer?
-a. Labels every 500 fpm; digits appear above 500 fpm
-*b. Labels at 1000 and 2000 fpm with minor tick marks every 500 fpm; digits appear in the pointer when climb/descent rate is > 100 fpm (and pointer sits at the edge with rate inside if > 2000 fpm)
-c. Labels every 2000 fpm; digits always visible
-d. Labels every 100 fpm; digits appear above 200 fpm
-Explanation: VSI has labels at 1000 and 2000 fpm, minor marks every 500 fpm, and displays digits inside the pointer when vertical speed exceeds 100 fpm (or at the edge if > 2000 fpm).
-
-49. What is full-scale deflection (two dots) on the Glideslope / Glidepath scale?
-a. 200 feet
-*b. 1000 feet
-c. 500 feet
-d. 2500 feet
-Explanation: Full-scale deflection of two dots equals 1000 feet.
-
-50. Which two display formats are available for the HSI, and what is the softkey sequence to change them?
-a. Rose and Map; press MFD -> HSI -> ROSE
-*b. 360° compass rose and 140° arc; press PFD Softkey -> HSI FRMT Softkey -> 360 HSI or ARC HSI Softkey
-c. North-up and South-up; press OBS -> FMT
-d. Arc only; cannot be changed
-Explanation: The HSI offers a 360° compass rose and a 140° arc, selected via PFD Softkey -> HSI FRMT Softkey -> 360 HSI or ARC HSI Softkey.
-
-51. What are the compass card label and tick mark intervals on the HSI?
-a. Labels every 45°; major every 15°, minor every 5°
-*b. Cardinal letters with numeric labels every 30°, major tick marks every 10°, and minor tick marks every 5° in a heading-up orientation
-c. Labels every 10°; major every 5°, minor every 1°
-d. Labels every 60°; major every 20°, minor every 10°
-Explanation: The rotating heading-up compass card shows cardinal letters, numeric labels every 30°, major ticks every 10°, and minor ticks every 5°.
-
-52. What are the two GDU display unit models listed in the G1000 System Overview (Figure 1-9) for the PFD and MFD?
-a. GDU 620 and GDU 700
-*b. GDU 1040 or GDU 1044B
-c. GNS 430 and GNS 530
-d. GTN 650 and GTN 750
-Explanation: Figure 1-9 identifies the PFD and MFD hardware as GDU 1040 or GDU 1044B.
-
-53. Which LRU provides transponder functions in the G1000 System Overview (Figure 1-9)?
-*a. GTX 33 Transponder
-b. GTS 800
-c. GDL 90
-d. GMU 44
-Explanation: Figure 1-9 shows the GTX 33 Transponder interfaced between No. 1 and No. 2 GIA 63/63W units.
-
-54. Which optional traffic and data-link LRUs are shown in the G1000 System Overview (Figure 1-9)?
-a. GFC 700 and KAP 140
-*b. GTS 800 TAS or GDL 90 Data Link (ADS-B Traffic Data)
-c. GDC 74A and GRS 77
-d. GMA 1347 and GEA 71
-Explanation: Figure 1-9 lists GTS 800 TAS or GDL 90 Data Link (ADS-B Traffic Data) connected to the GIA 63/63W units.
-
-55. Which autopilot systems/servos are depicted in the G1000 System Overview (Figure 1-9)?
-*a. GSA 81 Pitch, Pitch Trim, and Roll Servos (GFC 700 Flight Director) or Honeywell KAP 140 Autopilot
-b. S-TEC 55X only
-c. Century IIB only
-d. Bendix/King KFC 225 only
-Explanation: Figure 1-9 shows GSA 81 Pitch, Pitch Trim, and Roll Servos (for GFC 700) as well as the Honeywell KAP 140 Autopilot.
-
-56. Which G1000 unit receives GPS Output directly from both No. 1 and No. 2 GIA 63/63W units in Figure 1-9?
-a. GMA 1347 Audio Panel
-*b. GRS 77 AHRS
-c. GMU 44 Magnetometer
-d. GEA 71 Engine/Airframe Unit
-Explanation: Figure 1-9 shows "GPS Output" arrows from both No. 1 and No. 2 GIA 63/63W units feeding into the GRS 77 AHRS.
-
-57. Where are the NAV, HDG, and ALT knobs located on the GDU bezel (Figure 1-9 / Page 1)?
-*a. Along the left side of the PFD/MFD bezel (NAV at top left, HDG below NAV, ALT at bottom left)
-b. Along the right side of the PFD/MFD bezel
-c. Along the bottom row of softkeys
-d. On the GMA 1347 audio panel
-Explanation: Page 1 and Figure 1-9 show NAV (top left), HDG (upper-middle left), and ALT (bottom left) knobs on the left bezel column.
-
-58. Where are the COM, CRS/BARO, RANGE/PAN, and FMS knobs located on the GDU bezel (Page 1)?
-a. Along the left side of the PFD/MFD bezel
-*b. Along the right side of the PFD/MFD bezel (COM at top right, CRS/BARO below COM, RANGE/PAN joystick in middle right, FMS at bottom right)
-c. Along the top edge of the screen
-d. On the GMA 1347 audio panel
-Explanation: Page 1 shows COM, CRS/BARO, RANGE/PAN, and FMS along the right side of each GDU bezel.
-
-59. Where are the softkeys located on the PFD and MFD?
-a. Along the top edge above the frequency boxes
-*b. Along the bottom edge of the display (item 8 in Figure 2-1: INSET, PFD, OBS, CDI, DME, XPDR, IDENT, TMR/REF, NRST, ALERTS)
-c. Down the center between PFD and MFD
-d. On the left side of the airspeed tape
-Explanation: Figure 2-1 shows the row of 12 softkeys along the bottom edge of the PFD.
-
-60. Which four items are listed under the Timer/References Window on the PFD overview (Page 2)?
-a. Fuel flow, oil pressure, EGT, and CHT
-*b. Generic timer, V-speed values, Barometric Minimum Descent Altitude (MDA), and Wind data
-c. Active flight plan, nearest airports, traffic list, and terrain profile
-d. COM1, COM2, NAV1, and NAV2 frequencies
-Explanation: Page 2 states the Timer/References Window shows: Generic timer, V-speed values, Barometric Minimum Descent Altitude (MDA), and Wind data.
-
-61. What three items are shown in the Transponder Data Box at the bottom right of the PFD (Page 2 & Figure 2-1)?
-a. Squawk code, altitude, and groundspeed
-*b. Transponder Mode, Code (e.g., 1200), and Ident/Reply indicator (plus time mode LCL/UTC adjacent)
-c. Active COM frequency, volume, and squelch
-d. Outside air temperature, density altitude, and TAS
-Explanation: Page 2 specifies Transponder Mode, Code, and Ident/Reply in the Transponder Data Box.
-
-62. In Figure 2-2 (Additional PFD Information), where is the Inset Map located when enabled?
-a. Upper right corner of the PFD
-*b. Lower left corner of the PFD (above the OAT box and softkeys)
-c. Center of the Attitude Indicator
-d. Right of the Altimeter
-Explanation: Figure 2-2 shows the Inset Map (item 5) in the lower left corner of the PFD.
-
-63. In Figure 2-2, where is the Minimum Descent Altitude / Decision Height (BARO MIN) box displayed?
-a. Above the Airspeed Indicator
-*b. Below the Altimeter / to the upper right of the HSI (item 8)
-c. In the top header bar
-d. Inside the Transponder Data Box
-Explanation: Figure 2-2 labels item 8 ("BARO MIN 250 FT") just to the upper right of the HSI / below the left edge of the Altimeter.
-
-64. In Figure 2-2, where are Selected Heading (HDG) and Selected Course (CRS) digital boxes located?
-a. At the very top of the PFD above the Attitude Indicator
-*b. Just above the upper left (HDG) and upper right (CRS) of the HSI compass card
-c. Below the HSI
-d. Next to System Time
-Explanation: Figure 2-1 (item 4) and Figure 2-2 (items 3 and 11) show HDG to the upper left of the HSI and CRS to the upper right of the HSI.
-
-65. In Figure 2-2, where is Current Vertical Speed displayed on the VSI?
-a. At the top of the Altimeter
-*b. Inside the black pointer on the right side of the VSI scale (item 12)
-c. Below the Airspeed tape
-d. Inside the Navigation Status Box
-Explanation: Figure 2-2 labels item 12 as Current Vertical Speed inside the VSI pointer.
-
-66. On the Airspeed Indicator (Figure 2-3), at what airspeed does the moving tape start, and how many knots of airspeed are viewable at any time?
-a. Starts at 0 knots; 100 knots viewable
-*b. Starts at 20 knots; 60 knots of airspeed viewable at any time
-c. Starts at 30 knots; 80 knots viewable
-d. Starts at 40 knots; 50 knots viewable
-Explanation: Page 5 states speed indication starts at 20 knots, with 60 knots of airspeed viewable at any time.
-
-67. Where is the Airspeed Trend Vector located relative to the color-coded speed range strip on the Airspeed Indicator?
-a. To the left of the white/green/yellow speed strip
-*b. To the right of the color-coded speed range strip (with one end anchored to the tip of the airspeed pointer)
-c. Inside the black indicated airspeed box
-d. Below the TAS box
-Explanation: The Airspeed Trend Vector appears to the right of the color-coded speed range strip, anchored to the tip of the airspeed pointer.
-
-68. Where are active V-speed reference flags (such as R, X, Y, G) displayed on the Airspeed Indicator?
-a. To the left of the airspeed numbers
-*b. To the right of the airspeed scale
-c. Inside the Attitude Indicator
-d. Above the white arc
-Explanation: When active (on), V-speed flags are displayed to the right of the airspeed scale (Figure 2-3).
-
-69. On the Attitude Indicator (Figure 2-6), which numbered callouts correspond to the Roll Pointer, Roll Scale, and Roll Scale Zero?
-a. 3, 4, and 5
-*b. 1 (Roll Pointer), 2 (Roll Scale), and 9 (Roll Scale Zero)
-c. 6, 7, and 8
-d. 2, 5, and 7
-Explanation: Figure 2-6 labels 1 = Roll Pointer, 2 = Roll Scale, and 9 = Roll Scale Zero.
-
-70. On the Attitude Indicator (Figure 2-6), where is the Slip/Skid Indicator located and what does one bar displacement represent?
-a. Above the Roll Scale Zero; equals 10° of bank
-*b. Beneath the roll pointer; one bar displacement equals one ball displacement on a traditional inclinometer
-c. On the horizon line; equals 500 fpm climb
-d. Inside the aircraft symbol; equals 1 G load factor
-Explanation: The Slip/Skid Indicator is the bar beneath the roll pointer, where one bar displacement equals one ball displacement on a traditional inclinometer.
-
-71. On the Attitude Indicator, how do you distinguish a slip from a skid using the Slip/Skid Indicator bar?
-a. The bar turns red in a skid and green in a slip
-*b. Slip is indicated when the bar shifts to the inside of the turn relative to the roll pointer; skid is indicated when the bar shifts to the outside of the turn
-c. The bar flashes in a slip
-d. The bar disappears in a skid
-Explanation: Page 6 notes that slip (inside the turn) or skid (outside the turn) is indicated by the location of the bar relative to the roll pointer.
-
-72. What is the function of the magenta Altitude Trend Vector on the Altimeter, and when is it hidden?
-a. Shows altitude in 1 minute; hidden above 10,000 ft
-*b. Extends up or down the left of the altitude tape to show approximate altitude in 6 seconds; not shown if altitude remains constant or if data is unavailable due to system failure
-c. Shows terrain clearance; hidden in VFR
-d. Shows selected altitude; hidden when autopilot is off
-Explanation: The magenta Altitude Trend Vector shows approximate altitude in 6 seconds and disappears when altitude is constant or altitude data fails.
-
-73. On the Altimeter (Figure 2-8), what colour and shape is the Barometric Minimums Bug?
-a. Magenta diamond
-*b. Cyan (light blue) bracket/bug on the left side of the altitude tape
-c. Red triangle
-d. Yellow circle
-Explanation: Figure 2-8 illustrates the Barometric Minimums Bug in cyan alongside the Selected Altitude Bug on the left side of the altitude tape.
-
-74. When does the Required Vertical Speed Indication (RVSI) magenta chevron appear on the VSI?
-a. Whenever the aircraft climbs above 500 fpm
-*b. Once the "TOD [Top of Descent] within 1 minute" alert has been generated for reaching a VNV Target Altitude
-c. Whenever an ILS frequency is tuned
-d. Only during missed approach
-Explanation: Page 8 states a magenta chevron is displayed as the RVSI once the "TOD within 1 minute" alert has been generated.
-
-75. When does the Vertical Deviation Indicator (VDI) appear and when is it removed?
-a. Appears on takeoff; removed at cruise altitude
-*b. Appears in conjunction with the "TOD within 1 minute" alert when baro-VNV is used; removed if vertical deviation becomes invalid
-c. Appears whenever GPS is selected; never removed
-d. Appears only when glideslope is captured
-Explanation: The magenta chevron VDI appears with the "TOD within 1 minute" alert during VNV and is removed if vertical deviation becomes invalid.
-
-76. Under what conditions does the green diamond Glideslope Indicator appear to the left of the Altimeter?
-a. Whenever GPS is active in ENR mode
-*b. Whenever an ILS frequency is tuned in the active NAV field AND the aircraft heading and selected course are within 107°
-c. Whenever a VOR frequency is tuned
-d. Only when the autopilot APR mode is armed
-Explanation: The Glideslope Indicator appears to the left of the Altimeter when an ILS frequency is in the active NAV field and aircraft heading and selected course are within 107°.
-
-77. What is displayed in place of the green glideslope diamond if a localizer frequency is tuned that has no glideslope?
-a. "NO GP"
-*b. "NO GS"
-c. "LOC ONLY"
-d. "GS FAIL"
-Explanation: Page 8 states: "If a localizer frequency is tuned and there is no glideslope, 'NO GS' is displayed in place of the diamond."
-
-78. What is displayed in place of the magenta glidepath diamond if a GPS SBAS approach downgrades past the Final Approach Fix (FAF)?
-a. "NO GS"
-*b. "NO GP"
-c. "LNAV ONLY"
-d. "VDI FAIL"
-Explanation: Page 9 states: "If the approach type downgrades past the final approach fix (FAF), 'NO GP' is displayed in place of the diamond."
-
-79. Which GPS approach types support SBAS vertical guidance with the magenta Glidepath Indicator?
-a. LNAV and VOR/DME only
-*b. LNAV+V, L/VNAV, and LPV (when loaded into the flight plan and GPS is the selected navigation source)
-c. NDB and LOC-BC only
-d. Visual approaches only
-Explanation: Page 8 specifies LNAV+V, L/VNAV, and LPV approaches supporting SBAS vertical guidance.
-
-80. On the HSI (Figure 2-12), what is the Lubber Line (item 17) and where is it located?
-a. A magenta diamond at the bottom of the HSI
-*b. A white index line at the top center of the HSI compass card directly below the Current Heading readout box
-c. A green bar inside the CDI
-d. A cyan triangle on the left edge
-Explanation: Figure 2-12 shows the Lubber Line (item 17) at the top center of the HSI right below the Current Heading box (item 16).
-
-81. On the HSI (Figure 2-12), what is item 15 at the top of the compass card?
-a. Glideslope scale
-*b. Turn Rate and Heading Trend Vector (curved magenta arc/line along the top of the compass rose)
-c. Wind direction arrow
-d. DME distance bar
-Explanation: Figure 2-12 labels item 15 as the Turn Rate and Heading Trend Vector along the top of the HSI.
-
-82. On the HSI (Figure 2-12), what does item 13 ("TERM") indicate?
-a. Terminal weather active
-*b. Flight Phase (e.g., ENR, TERM, APR) displayed inside the HSI
-c. Terrain warning active
-d. Timer running
-Explanation: Figure 2-12 labels item 13 ("TERM") as the Flight Phase annunciation inside the HSI.
-
-83. When is the To/From arrow displayed on the 360° HSI?
-a. At all times, even when no station is tuned
-*b. It rotates with the course pointer and is displayed when the active NAVAID is received
-c. Only when in OBS mode
-d. Only when GPS is selected
-Explanation: Page 10 states the To/From arrow rotates with the course pointer and is displayed when the active NAVAID is received.
-
-84. In what temperature units can Outside Air Temperature (OAT) be displayed on the PFD?
-a. Degrees Celsius (°C) only
-*b. Degrees Celsius (°C) or Fahrenheit (°F) as selected by the pilot
-c. Kelvin (K) only
-d. Degrees Celsius (°C) on PFD and Fahrenheit (°F) on MFD only
-Explanation: Page 10 states OAT is displayed in degrees Celsius (°C) or Fahrenheit (°F) as selected by the pilot.
-
-85. When the G1000 is switched to Reversionary Mode (Figure 2-28), what three major layout changes occur on the display?
-a. The display turns black and white
-*b. The Engine Indication System (EIS) strip appears on the left side, OAT moves below True Airspeed, and a mini navigation inset map appears in the lower right corner
-c. The Attitude Indicator disappears and only the MFD map is shown
-d. COM and NAV frequency boxes move to the bottom of the screen
-Explanation: Figure 2-28 (Reversionary Mode) shows the EIS strip on the left edge, OAT directly under TAS, and the inset map in the lower right corner.
-
-86. In Figure 2-30 (Wind Data), what does "Option 1" display?
-a. Wind direction arrow with magnetic bearing in degrees and speed in mph
-*b. Headwind/tailwind and crosswind components relative to the aircraft symbol (orthogonal arrows showing crosswind and head/tailwind speeds in knots)
-c. A single arrow pointing toward the wind with speed in knots
-d. True wind direction in degrees (e.g., 315°T) and speed in knots
-Explanation: Option 1 in Figure 2-30 displays headwind/tailwind and crosswind component arrows relative to the aircraft symbol (e.g., 19 kt crosswind, 4 kt headwind).
-
-87. In Figure 2-30 (Wind Data), what does "Option 2" display?
-a. Headwind and crosswind components separately
-*b. A single relative wind arrow showing wind direction relative to aircraft heading alongside total wind speed in knots (e.g., arrow + 20)
-c. True wind direction in degrees and speed in knots
-d. "NO WIND DATA" at all times
-Explanation: Option 2 in Figure 2-30 shows a single relative wind direction arrow and wind speed in knots.
-
-88. In Figure 2-30 (Wind Data), what does "Option 3" display?
-a. Headwind/tailwind components only
-*b. A wind direction arrow with true wind direction in degrees and wind speed in knots (e.g., 315°T / 4KT)
-c. Magnetic wind direction only
-d. Density altitude and TAS
-Explanation: Option 3 in Figure 2-30 displays a directional arrow alongside true wind direction in degrees (315°T) and speed in knots (4KT).
-
-89. What message is displayed in the Wind Data window when the window is selected for display but wind information is invalid or unavailable?
-a. "WIND FAIL"
-*b. "NO WIND DATA"
-c. "--- KT"
-d. "OAT INVALID"
-Explanation: Page 11 states that when wind information is invalid or unavailable, the window displays "NO WIND DATA".
-
-90. What are the three softkeys shown at the bottom left of the PFD in Figure 2-30 when configuring Wind Data?
-a. WIND 1, WIND 2, WIND 3
-*b. OPTN 1, OPTN 2, OPTN 3
-c. TRUE, MAG, REL
-d. HDG, CRS, BRG
-Explanation: Figure 2-30 shows the softkeys OPTN 1, OPTN 2, and OPTN 3 at the bottom left of the PFD.
-
-91. Which colour are the active NAV and COM frequencies versus the standby NAV and COM frequencies in the top PFD header boxes (Figures 2-1, 2-2, 2-28)?
-a. Active are white; standby are cyan
-*b. Active frequencies (inner columns next to the transfer arrows) are cyan (light blue) or green (for active NAV when tuned/selected); standby frequencies (outer columns) are white
-c. Both active and standby are yellow
-d. Active are red; standby are green
-Explanation: In the PFD frequency boxes (Figures 2-1, 2-2, 2-28), the outer standby frequencies are white while the inner active frequencies are highlighted in cyan/green.
-
-92. In Figure 2-1, what colour is the active leg arrow and waypoint text (e.g., KORD / HIVAK fof -> RW30L) in the Navigation Status Box at the top of the PFD?
-a. Green
-*b. Magenta
-c. Cyan
-d. Yellow
-Explanation: The active waypoint/leg and transfer arrow in the Navigation Status Box are displayed in magenta.
-
-93. In Figure 2-2, what colours are the AFCS, TRAFFIC, TERRAIN, and Marker Beacon ("M") annunciations at the top of the PFD?
-a. All four are white on black
-*b. AFCS is amber text on black; TRAFFIC is black text on yellow/amber; TERRAIN is black text on yellow; Marker Beacon "M" is black text on yellow/amber
-c. All four are red on black
-d. All four are green on black
-Explanation: Figure 2-2 displays AFCS in amber text, TRAFFIC on a yellow/amber background, TERRAIN on a yellow background, and the middle marker "M" on an amber/yellow background.
-
-94. In Figure 2-2, what colour are the "LOW FUEL R" and "LOW FUEL L" alerts in the Annunciation Window at the lower right of the PFD?
-a. White text on black background
-*b. Black text on yellow/amber background (caution alerts)
-c. Green text on black background
-d. Cyan text on black background
-Explanation: Figure 2-2 shows LOW FUEL R and LOW FUEL L highlighted in black text on a yellow/amber background in the Annunciation Window.
-
-95. What are the two letter codes shown inside the Glideslope and Glidepath vertical scale header boxes in Figure 2-11?
-a. "ILS" for both
-*b. "G" in green for the Glideslope Indicator, and "G" in magenta for the Glidepath Indicator
-c. "GS" in white and "GP" in cyan
-d. "V" in yellow for both
-Explanation: Figure 2-11 shows a green "G" at the top of the Glideslope scale and a magenta "G" at the top of the Glidepath scale (and a magenta "V" for VNV VDI).
-
-96. What are the four circles/dots along the vertical deviation / glideslope / glidepath scale in Figure 2-11?
-a. Four solid green squares
-*b. Two dots above and two dots below the center index line (representing 1000 feet for full-scale two-dot deflection)
-c. Three dots above and one dot below
-d. Five dots spaced every 100 feet
-Explanation: Figure 2-11 shows two circular dots above and two below the center reference mark on the vertical deviation/glideslope/glidepath scale.
-
-97. On the Airspeed Indicator (Figure 2-3), what is the colour of the low-speed awareness range at the bottom of the speed strip (below ~40 kt)?
-a. White
-*b. Red
-c. Yellow
+d. White
+Explanation: Lower amber = 1.2–2.2 bar; upper amber = 5.2–6.5 bar.
+
+267. On G1000, what is the Oil Temperature amber range (cold and hot)?
+*a. Cold: -32 to +49°C; Hot: 130–140°C
+b. Cold: -32 to +59°C; Hot: 101–105°C
+c. Cold: -30 to -1°C; Hot: 66–75°C
+d. Hot only: 115–120°C
+Explanation: Oil temp amber = -32 to +49°C and 130–140°C.
+
+268. On G1000, what is the Coolant Temperature amber range (cold and hot)?
+*a. Cold: -32 to +59°C; Hot: 101–105°C
+b. Cold: -32 to +49°C; Hot: 130–140°C
+c. Cold: -30 to -1°C; Hot: 115–120°C
+d. Hot only: > 105°C
+Explanation: Coolant temp amber = -32 to +59°C and 101–105°C.
+
+269. On G1000, what is the Gearbox Temperature amber range?
+a. 101–105°C
+*b. 115–120°C
+c. 130–140°C
+d. 66–75°C
+Explanation: Gearbox temp amber = 115–120°C.
+
+270. On G1000, what is the Fuel Temperature upper amber and upper red range (both on ground and in flight)?
+*a. Upper amber: 66–75°C; Upper red: > 75°C
+b. Upper amber: 70–75°C; Upper red: > 75°C
+c. Upper amber: 60–70°C; Upper red: > 70°C
+d. Upper amber: 55–65°C; Upper red: > 65°C
+Explanation: Both on-ground and in-flight G1000 Fuel Temp have upper amber 66–75°C and upper red > 75°C.
+
+271. On G1000, what is the Alternator Current amber and red range?
+*a. Amber: 53–60 A; Red: > 60 A
+b. Amber: 85–90 A; Red: > 90 A
+c. Amber: 60–70 A; Red: > 70 A
+d. Amber: 50–55 A; Red: > 55 A
+Explanation: G1000 Alternator Current: amber 53–60 A, red > 60 A.
+
+272. On G1000, what is the Electrical System Voltage green range?
+a. 12.6–14.0 V
+*b. 25–29.9 V
+c. 24–28 V
+d. 22–28 V
+Explanation: G1000 Electrical System Voltage green range is 25–29.9 V.
+
+273. In Table 2-3 (conventional avionics), what happens when both AED and CED fail?
+*a. Amber Light AED and Amber Light CED illuminate
+b. Red Light Alt illuminates
+c. FADEC A/B Red Lights illuminate
+d. Master Warning sounds
+Explanation: Amber Light AED and Amber Light CED illuminate.
+
+274. In Table 2-3, what color are the Fuel L and Fuel R warning lights on conventional avionics?
+*a. Amber
+b. Red
+c. White
 d. Green
-Explanation: Figure 2-3 and Page 5 show a red range at the bottom of the airspeed strip for low-speed awareness.
+Explanation: Fuel L and Fuel R are Amber lights.
 
-98. In Figure 2-1, what colour is the transponder squawk code ("1200") and mode ("ALT") when active/replying in the Transponder Data Box?
-a. White
-*b. Green
-c. Magenta
-d. Red
-Explanation: Figures 2-1 and 2-28 show the active transponder code (1200 / 6717) and mode (ALT) in green.
+275. In Table 2-3, what color is the Alt warning light on conventional avionics?
+*a. Red
+b. Amber
+c. White
+d. Yellow
+Explanation: Alt is a Red light.
 
-99. On the Attitude Indicator (Figure 2-6), which numbered callouts represent the Horizon Line, Aircraft Symbol, Pitch Scale, and Slip/Skid Indicator?
-a. 1, 2, 8, and 9
-*b. 3 (Horizon Line), 4 (Aircraft Symbol), 6 (Pitch Scale), and 7 (Slip/Skid Indicator)
-c. 2, 5, 7, and 9
-d. 1, 4, 5, and 8
-Explanation: Figure 2-6 identifies 3 = Horizon Line, 4 = Aircraft Symbol, 6 = Pitch Scale, and 7 = Slip/Skid Indicator.
+276. In Table 2-3, what color is the Glow warning light on conventional avionics?
+*a. Amber
+b. Red
+c. White
+d. Blue
+Explanation: Glow is an Amber light.
 
-100. Which two LRUs in the G1000 System Overview (Figure 1-9) are duplicated (No. 1 and No. 2) for redundancy?
-a. GDC 74A Air Data Computer and GMU 44 Magnetometer
-*b. GIA 63/63W Integrated Avionics Units (No. 1 and No. 2) and GDU 1040/1044B displays (PFD and MFD)
-c. GTX 33 Transponder and GMA 1347 Audio Panel
-d. GEA 71 Engine/Airframe Unit and GRS 77 AHRS
-Explanation: Figure 1-9 shows dual GDU displays (PFD and MFD) and dual Integrated Avionics Units (No. 1 GIA 63/63W and No. 2 GIA 63/63W).
+277. On G1000 CAS, what priority is ECU A FAIL?
+*a. Warning
+b. Caution
+c. Advisory
+d. Info
+Explanation: ECU A FAIL is a Warning.
+
+278. On G1000 CAS, what priority is ECU B FAIL?
+*a. Warning
+b. Caution
+c. Advisory
+d. Info
+Explanation: ECU B FAIL is a Warning.
+
+279. On G1000 CAS, what priority is COOL LVL?
+a. Warning
+*b. Caution
+c. Advisory
+d. Info
+Explanation: COOL LVL is a Caution.
+
+280. On G1000 CAS, what priority is GLOW ON?
+a. Warning
+b. Caution
+*c. Advisory
+d. Info
+Explanation: GLOW ON is an Advisory.
+
+281. On G1000 CAS, what priority is ECU B ACTIVE?
+a. Warning
+b. Caution
+*c. Advisory
+d. Info
+Explanation: ECU B ACTIVE is an Advisory.
+
+282. On G1000 CAS, what priority is ALTR FAIL?
+*a. Warning
+b. Caution
+c. Advisory
+d. Info
+Explanation: ALTR FAIL is a Warning.
+
+283. On G1000 CAS, what priority is START ENGD?
+*a. Warning
+b. Caution
+c. Advisory
+d. Info
+Explanation: START ENGD is a Warning.
+
+284. On G1000 CAS, what priority is AV FAN FAIL?
+a. Warning
+b. Caution
+*c. Advisory
+d. None
+Explanation: AV FAN FAIL is a white Advisory.
+
+285. On G1000 CAS, what priority is EMERG BAT ON?
+a. Warning
+b. Caution
+*c. Advisory
+d. None
+Explanation: EMERG BAT ON is a white Advisory.
+
+286. On G1000 CAS, what priority is FUEL IMBAL?
+a. Warning
+b. Caution
+*c. Advisory
+d. None
+Explanation: FUEL IMBAL (L/R differ by 10 gals) is a white Advisory.
+
+287. On G1000 CAS, what priority is MFD FAN FAIL?
+a. Warning
+b. Caution
+*c. Advisory
+d. None
+Explanation: MFD FAN FAIL is a white Advisory.
+
+288. On G1000 CAS, what priority is PFD FAN FAIL?
+a. Warning
+b. Caution
+*c. Advisory
+d. None
+Explanation: PFD FAN FAIL is a white Advisory.
+
+289. On G1000 CAS, what priority is PITOT HT FAIL?
+a. Warning
+*b. Caution
+c. Advisory
+d. None
+Explanation: PITOT HT FAIL is an amber Caution.
+
+290. On G1000 CAS, what priority is PITOT HT OFF?
+a. Warning
+*b. Caution (double chime suppressed)
+c. Advisory
+d. None
+Explanation: PITOT HT OFF is an amber Caution with double chime suppressed.
+
+291. On G1000 CAS, what priority is USP ACTIVE?
+*a. Warning
+b. Caution
+c. Advisory
+d. None
+Explanation: USP ACTIVE is a red Warning.
+
+292. On G1000 CAS, what is the checklist page reference for ALTR FAIL?
+*a. 3-18
+b. 3-17
+c. 3-38
+d. 3-41
+Explanation: ALTR FAIL checklist page is 3-18.
+
+293. On G1000 CAS, what is the checklist page reference for CO LVL HIGH (both Warning and Caution)?
+a. 3-18
+b. 3-17
+*c. 3-41
+d. 3-31
+Explanation: CO LVL HIGH checklist page is 3-41.
+
+294. On G1000 CAS, what is the checklist page reference for R/L FUEL QTY Warning?
+*a. 3-17
+b. 3-18
+c. 3-14
+d. 3-15
+Explanation: L/R FUEL QTY Warning checklist page is 3-17.
+
+295. On G1000 CAS, what is the checklist page reference for START ENGD and PITOT HT FAIL?
+*a. 3-38
+b. 3-34
+c. 3-31
+d. 3-20
+Explanation: Both START ENGD and PITOT HT FAIL reference checklist page 3-38.
+
+296. On G1000 CAS, what is the checklist page reference for USP ACTIVE?
+a. 3-38
+*b. 3-34
+c. 3-31
+d. 3-21
+Explanation: USP ACTIVE checklist page is 3-34.
+
+297. On G1000 CAS, what is the checklist page reference for Oil Temperature Exceedance?
+*a. 3-15
+b. 3-14
+c. 3-21
+d. 3-20
+Explanation: Oil Temperature Exceedance checklist page is 3-15.
+
+298. On G1000 CAS, what is the checklist page reference for Oil Pressure Exceedance (both Warning and Caution)?
+*a. 3-14
+b. 3-15
+c. 3-17
+d. 3-18
+Explanation: Oil Pressure Exceedance checklist page is 3-14.
+
+299. On G1000 CAS, what is the checklist page reference for Emergency Battery Voltage Warning?
+a. 3-20
+*b. 3-21
+c. 3-31
+d. 3-18
+Explanation: Emergency Battery Voltage Warning checklist page is 3-21.
+
+300. On G1000 CAS, what is the checklist page reference for EMERG BAT ON?
+*a. 3-20
+b. 3-21
+c. 3-31
+d. 3-38
+Explanation: EMERG BAT ON checklist page is 3-20.
+
+301. On G1000 CAS, what is the checklist page reference for AV FAN FAIL, MFD FAN FAIL, and PFD FAN FAIL?
+a. 3-20
+b. 3-21
+*c. 3-31
+d. 3-34
+Explanation: All three cooling fan fail advisories reference checklist page 3-31.
+
+302. Which G1000 CAS messages have "N/A" as their checklist page?
+*a. Propeller Overspeed, Total Fuel Quantity Low (Warning & Caution), Primary Battery Voltage, Alternator Amperage Exceedance, L/R FUEL QTY Caution, PITOT HT OFF, Emergency Battery Voltage Caution, FUEL IMBAL
+b. ALTR FAIL and CO LVL HIGH
+c. START ENGD and USP ACTIVE
+d. AV FAN FAIL and EMERG BAT ON
+Explanation: Those EIS/advisory/caution rows list N/A for checklist page in the Section 3 table.
+
+303. What is the difference between white text/black background and yellow text/black background on the G1000 CAS?
+*a. White text/black = Advisory (info only); Yellow text/black = Caution (accepted via Master Caution)
+b. White text/black = Accepted Warning; Yellow text/black = Unaccepted Caution
+c. Both are Advisories
+d. Both are Warnings
+Explanation: White/black is Advisory; yellow/black is accepted Caution.
+
+304. What is the difference between black text/yellow background and yellow text/black background on the G1000 CAS?
+*a. Black/yellow = NOT accepted Caution; Yellow/black = ACCEPTED Caution
+b. Black/yellow = ACCEPTED Caution; Yellow/black = NOT accepted Caution
+c. Black/yellow = Warning; Yellow/black = Advisory
+d. No difference
+Explanation: Unaccepted Caution is black text on yellow background; accepted Caution is yellow text on black background.
+
+305. What is the exact visual behavior of an unaccepted Warning on the G1000 CAS?
+*a. Flash between white text, red background and red text, white background
+b. Steady red text on black background
+c. Flash between black text, yellow background and yellow text, black background
+d. Steady white text on red background
+Explanation: Unaccepted Warning flashes between white text/red background and red text/white background.
+
+306. In a PA-28-181 with G1000, what does the Emergency Bus provide power for, and how long is it available?
+*a. Emergency equipment for 30 minutes (provided emergency battery > 23.3 V prior to flight)
+b. Landing light for 60 minutes
+c. Both PFD and MFD indefinitely
+d. Engine starter for 10 attempts
+Explanation: Emergency battery provides 30 min power to emergency equipment if > 23.3 V prior to flight.
+
+307. In Section 7, what is the warning regarding the right-side flap being used as a step?
+*a. It will only support a step load in the full UP position, so it must be completely retracted when used as a step
+b. It can be stepped on at 10° flap
+c. It can be stepped on at 40° flap
+d. It must never be used as a step
+Explanation: Flap must be completely retracted (full UP) to support a step load.
+
+308. In Section 8, where must the airplane be parked and moored relative to the wind?
+*a. Head into the wind if possible
+b. Tail into the wind
+c. Crosswind
+d. Angle does not matter
+Explanation: Park and moor head into the wind if possible (with flaps retracted when mooring).
+
+309. In Section 8, what should be avoided when towing the airplane?
+*a. Towing when the controls are secured
+b. Towing with a tow bar
+c. Power towing
+d. Towing on paved surfaces
+Explanation: Don't tow the airplane when the controls are secured.
+
+310. In Section 8, what caution applies when setting the parking brake?
+*a. Care should be taken when brakes are overheated or during cold weather when accumulated moisture may freeze a brake
+b. Parking brake can only be set in hangars
+c. Always set parking brake while towing
+d. Parking brake disconnects the battery
+Explanation: Avoid setting overheated brakes or in cold weather where moisture may freeze a brake.
 `);
